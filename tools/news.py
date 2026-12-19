@@ -1,6 +1,6 @@
 """Prava.Go kanal postlari: kuniga 3 ta qoralama -> admin tasdiqlaydi -> @PravaPro_Uz kanaliga.
 
-Vaqtlar (Toshkent): 09:00 kun savoli, 14:00 qoida/maslahat, 19:00 yangilik yoki bot haqida.
+Vaqtlar (Toshkent): 09:00 va 14:00 hayotiy foydali maslahat, 19:00 yangilik yoki bot haqida.
 Admin «👎 Yoqmadi» desa — 2 soatdan keyin yaxshiroq yangi variant yuboriladi.
 cron_hourly har soatda tick() ni chaqiradi; admin /post buyrug'i bilan darhol qoralama oladi.
 """
@@ -23,7 +23,7 @@ from config import ADMIN_IDS, BASE, TZ
 log = logging.getLogger("news")
 CHANNEL = os.environ.get("NEWS_CHANNEL", "@PravaPro_Uz")
 BOT_USER = "@PravaPro_UzBot"
-SLOTS = {9: "quiz", 14: "tip", 19: "evening"}
+SLOTS = {9: "life", 14: "life", 19: "evening"}
 RETRY_SEC = 2 * 3600
 FONTS = BASE / "fonts"
 OUT = BASE / "news_img"
@@ -38,6 +38,29 @@ PROMOS = [
     ("⚔️ Do'stingiz bilan bellashing", ["Jang 1×1 — real vaqtda", "Kim tezroq va to'g'riroq", "Reytingda birinchi bo'ling"]),
     ("🎬 22 ta video dars — bepul", ["Ketma-ket, tushunarli", "Har darsdan keyin savollar", "Telefon va kompyuterda"]),
     ("📊 Imtihonga tayyormisiz?", ["Tayyorlik foizi va zaif mavzular", "Imtihon sanasi bo'yicha kunlik reja", "O'tish ehtimoli (VIP)"]),
+]
+
+LIFE = [
+    ("❄️ Qishda mashinani qanday qizdirish kerak?", ["Dvigatelni 1–2 daqiqa ishlatib, keyin sekin yo'lga chiqing", "Uzoq joyida qizdirish yoqilg'ini behuda yoqadi", "Birinchi kilometrlarda keskin gaz bermang"]),
+    ("🛞 Shina bosimini oyiga bir marta tekshiring", ["Past bosim yoqilg'i sarfini oshiradi", "Shina tez yeyiladi, boshqaruv yomonlashadi", "Me'yor odatda haydovchi eshigi ochilgan joyda yozilgan"]),
+    ("⛽ Yoqilg'ini tejashning oddiy usullari", ["Keskin tezlanish va tormozdan qoching", "Bagajdagi keraksiz yukni olib tashlang", "Shina bosimini me'yorda saqlang"]),
+    ("📵 Rulda telefon — eng xavfli odat", ["Bir necha soniya ekranga qarash — ko'r-ko'rona o'nlab metr yurish", "Muhim qo'ng'iroq bo'lsa — to'xtab gaplashing", "Navigatorni yo'lga chiqishdan oldin sozlang"]),
+    ("😴 Uzoq yo'lda charchoqni yengish", ["Har 2 soatda to'xtab, 10–15 daqiqa dam oling", "Esnash va ko'z og'irlashishi — to'xtash vaqti", "Kofe qisqa yordam beradi, uyquni almashtirmaydi"]),
+    ("👶 Bola xavfsizligi: avtokreslo shart", ["Bolani hech qachon qo'lda ushlab o'tirmang", "Kreslo yoshiga va vazniga mos bo'lsin", "Old o'rindiqda xavfsizlik yostig'i bolaga xavfli bo'lishi mumkin"]),
+    ("🔒 Orqa o'rindiqda ham kamar taqing", ["Avariyada kamarsiz yo'lovchi oldingilarga zarba beradi", "Kamar hayotni saqlab qolishning eng oddiy usuli", "Qisqa masofada ham taqish odatini qiling"]),
+    ("🌫 Tumanda qanday haydash kerak?", ["Tezlikni sezilarli pasaytiring", "Yaqin chiroq va tuman chiroqlarini yoqing", "Uzoq chiroq tumanda ko'rinishni yomonlashtiradi"]),
+    ("🧯 Mashinangizda shular bormi?", ["Aptechka — dorilar muddatini tekshiring", "O't o'chirgich va avariya to'xtash belgisi", "Qishda — qo'lqop, cho'tka va muz qirg'ich"]),
+    ("🚶 Piyodalar o'tish joyiga yaqinlashganda", ["Tezlikni oldindan pasaytiring", "Qo'shni qatordagi mashina to'xtasa — sabab bo'lishi mumkin", "Kechqurun qorong'i kiyimdagi piyodani kech ko'rasiz"]),
+    ("🌧 Yomg'irdan keyingi birinchi soat eng sirpanchiq", ["Yo'ldagi chang va moy suv bilan aralashadi", "Masofani odatdagidan kattaroq tuting", "Keskin burilish va tormozdan saqlaning"]),
+    ("🧊 Muzli yo'lda tormoz qanday bosiladi?", ["Pedalni silliq va oldindan bosing", "Burilishdan oldin tezlikni kamaytiring", "Masofani bir necha baravar uzaytiring"]),
+    ("🔋 Akkumulyator qishda tez o'tiradi", ["Qisqa yurishlarda u to'liq zaryadlanmaydi", "Mashinani uzoq qoldirsangiz — vaqti-vaqti bilan yurgizing", "Klemmalar toza va mahkam bo'lsin"]),
+    ("🪟 Oyna yuvish suyuqligini qishga almashtiring", ["Oddiy suv muzlab, idishni yorib yuborishi mumkin", "Qishki suyuqlik oynani tez tozalaydi", "Cho'tkalar (dvorniklar) holatini ham tekshiring"]),
+    ("🚗 Oldingi mashinagacha masofa — sizning vaqtingiz", ["Masofa kichik bo'lsa, to'xtashga ulgurmaysiz", "Tezlik oshgani sari masofa ham oshishi kerak", "Yomon ob-havoda masofani ikki baravar oshiring"]),
+    ("🍷 Ichib rulga o'tirmang — hatto «ozgina» ham", ["Reaksiya sekinlashadi, xavf noto'g'ri baholanadi", "Taksi yoki hushyor haydovchi — eng to'g'ri tanlov", "Ertalab ham organizmda alkogol qolishi mumkin"]),
+    ("🅿️ To'g'ri to'xtab turish — qo'shnilarga hurmat", ["Darvoza va chiqish yo'lini to'smang", "Piyodalar yo'lagida to'xtamang", "Avariya chiroqlari to'xtab turishga ruxsat bermaydi"]),
+    ("🛣 Uzoq safarga chiqishdan oldin tekshiring", ["Shinalar, moy va sovutish suyuqligi", "Chiroqlar va tormoz", "Hujjatlar va zaxira g'ildirak"]),
+    ("👀 Ko'zgularni to'g'ri sozlang", ["Yon ko'zguda o'z mashinangiz kam ko'rinsin", "«O'lik zona»ni yelka orqali tekshiring", "Qator almashishdan oldin har doim qarang"]),
+    ("🚦 Sariq chiroq — tezlash emas, to'xtashga tayyorlanish", ["Xavfsiz to'xtay olsangiz — to'xtang", "Chorrahada sariqqa «ulgurish» avariyalarning ko'p sababi", "Svetofor oldidan tezlikni oldindan pasaytiring"]),
 ]
 
 
@@ -271,6 +294,28 @@ def make_tip(better=False):
     return "tip", cap, img, q["id"]
 
 
+def make_life(better=False):
+    used = [r["ref"] for r in db.q("SELECT ref FROM news WHERE kind='life' ORDER BY id DESC LIMIT 15")]
+    pool = [x for x in LIFE if x[0] not in used] or LIFE
+    t, pts = random.choice(pool)
+    prompt = ("Sen o'zbek tilidagi avto Telegram kanali muharririsan. O'quvchilar — oddiy kattalar, ko'pi haydovchilik bilan "
+              "qiziqmaydi. Quyidagi mavzuda ularni qiziqtiradigan, hayotda foydali, juda qisqa post yoz. Qo'rqitma, ma'ruza o'qima, "
+              "do'stona va jonli yoz. Aniq jarima summalari, qonun moddalari yoki statistik raqamlarni to'qima. Lotin yozuvida. JSON: "
+              '{"title":"emoji bilan boshlanuvchi qiziq sarlavha (5-9 so\'z)","points":["2-3 ta qisqa band, har biri 14 so\'zgacha"],'
+              '"hook":"bitta qisqa jonli gap yoki savol, o\'quvchini o\'ylatadigan"}'
+              + ("\nOldingi variant yoqmadi — boshqacha, qiziqroq yondashuv bilan yoz." if better else "")
+              + f"\n\nMavzu: {t}\nAsosiy fikrlar: " + "; ".join(pts))
+    j = _json(_gem(prompt, temp=0.95 if better else 0.8)[0]) or {}
+    title = _clean(j.get("title") or t, 90)
+    p2 = [p for p in (j.get("points") or []) if isinstance(p, str)][:3] or pts
+    hook = _clean(j.get("hook") or "", 160)
+    cap = (f"<b>{e(title)}</b>\n\n" + (f"{e(hook)}\n\n" if hook else "") + "<blockquote>"
+           + "\n".join(f"✔️ {e(_clean(p, 150))}" for p in p2) + "</blockquote>"
+           + f"\n\n🚗 Foydali bo'lsa — yaqinlaringizga ulashing\n📲 {BOT_USER}")
+    img = card("FOYDALI", re.sub(r"^\W+\s*", "", title), _clean(p2[0], 110))
+    return "life", cap, img, t
+
+
 def make_news(better=False):
     prompt = ("O'zbekistonda so'nggi 10 kun ichida chiqqan bitta HAQIQIY yangilikni top: yo'l harakati qoidalari, "
               "haydovchilik guvohnomasi, imtihon, jarimalar, YHXBB yoki avtomobil yo'llari haqida. Faqat ishonchli manbadan "
@@ -308,10 +353,10 @@ def make_promo(better=False):
 
 def build(kind: str, better=False):
     if kind == "evening":
-        return (make_news(better) if random.random() < 0.6 else None) or make_promo(better)
+        return make_news(better) or (make_promo(better) if random.random() < 0.4 else make_life(better))
     if kind == "news":
         return make_news(better) or make_promo(better)
-    return {"quiz": make_quiz, "tip": make_tip, "promo": make_promo}.get(kind, make_promo)(better)
+    return {"quiz": make_quiz, "tip": make_tip, "promo": make_promo, "life": make_life}.get(kind, make_life)(better)
 
 
 # ---------- yuborish ----------
@@ -331,7 +376,7 @@ def draft(slot: int, kind: str, parent: int | None = None, tries: int = 1, to=No
         nid = db.one("SELECT MAX(id) i FROM news")["i"]
     path = OUT / f"n{nid}.jpg"
     path.write_bytes(img)
-    head = f"📝 <i>Kanal uchun qoralama · {slot:02d}:00" + (f" · {tries}-variant" if tries > 1 else "") + "</i>\n\n"
+    head = ""
     msgs, fid = [], None
     for a in (to or ADMIN_IDS):
         try:
@@ -415,7 +460,7 @@ def tick() -> None:
 def manual(chat_id: int, args: list) -> None:
     kind = (args[0] if args else "").lower()
     kind = {"savol": "quiz", "quiz": "quiz", "maslahat": "tip", "tip": "tip", "yangilik": "news", "news": "news",
-            "bot": "promo", "promo": "promo"}.get(kind) or random.choice(["quiz", "tip", "promo"])
-    tg.safe("sendMessage", chat_id=chat_id, text="⏳ Qoralama tayyorlanmoqda… (/post savol | maslahat | yangilik | bot)")
+            "bot": "promo", "promo": "promo", "foydali": "life", "life": "life"}.get(kind) or "life"
+    tg.safe("sendMessage", chat_id=chat_id, text="⏳ Qoralama tayyorlanmoqda… (/post foydali | savol | maslahat | yangilik | bot)")
     import threading
     threading.Thread(target=lambda: draft(_now().hour, kind, parent=0, to=[chat_id]), daemon=True).start()
