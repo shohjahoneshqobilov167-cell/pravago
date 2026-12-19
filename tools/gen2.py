@@ -1,0 +1,124 @@
+# PRAVA.GO: chorraha savollari va yo'l belgilari uchun AI ovozli izohni oldindan tayyorlash.
+# Bazaga (bot.db) TEGMAYDI: natija site/img/ai/*.mp3 va site/img/ai/manifest.json ga yoziladi.
+# Ishga tushirish:  cd ~/prava-bot && nohup python3.10 gen2.py > gen2.log 2>&1 &
+import os, re, json, time, base64, hashlib, threading, requests
+
+BASE = os.path.dirname(os.path.abspath(__file__))
+ENV = dict(re.findall(r"^(\w+)=(.*)$", open(os.path.join(BASE, ".env")).read(), re.M))
+KEY = ENV.get("GEMINI_API_KEY", "").strip().strip('"')
+MODEL = ENV.get("GEMINI_MODEL", "gemini-flash-latest").strip().strip('"') or "gemini-flash-latest"
+TTS = ENV.get("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts").strip().strip('"')
+OUT = os.path.join(BASE, "site", "img", "ai"); os.makedirs(OUT, exist_ok=True)
+MAN = os.path.join(OUT, "manifest.json")
+JOBS = json.load(open(os.path.join(BASE, "gen_jobs.json")))
+LOCK = threading.Lock(); IDX = [0]
+SYS = ("Sen PRAVA.GO ilovasining ovozli o'qituvchisisan. O'zbek tilida (lotin), og'zaki nutq uslubida, "
+       "markdown, yulduzcha, ro'yxat belgilari va qavslarsiz, oddiy gaplar bilan gapir. "
+       "O'zbekiston Yo'l harakati qoidalariga tayan. Band raqamini aniq bilmasang aytma.")
+try:
+    MANIFEST = json.load(open(MAN))
+except Exception:
+    MANIFEST = {}
+
+
+def key(j):
+    rid = "".join(ch for ch in str(j.get("id") or "") if ch.isalnum() or ch in "._-")[:40]
+    return f"sign_{rid}" if j["kind"] == "sign" else f"q_{rid}_x2"
+
+
+def gem(model, parts, sys_text=None, cfg=None, max_tokens=2500):
+    body = {"contents": [{"role": "user", "parts": parts}]}
+    if sys_text:
+        body["systemInstruction"] = {"parts": [{"text": sys_text}]}
+    body["generationConfig"] = cfg or {"maxOutputTokens": max_tokens, "temperature": 0.4}
+    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                      json=body, headers={"x-goog-api-key": KEY}, timeout=180)
+    if r.status_code != 200:
+        raise RuntimeError(f"{model} {r.status_code} {r.text[:120]}")
+    return r.json()
+
+
+def prompt(j):
+    if j["kind"] == "sign":
+        return [{"text": f"Yo'l belgisi: {j.get('name')} ({j.get('code')}), turkumi: {j.get('cat')}. Ma'lumot: {j.get('m') or ''}\n"
+                         "Shu belgini o'quvchiga 3-4 gapda tushuntir: nomi, nimani bildiradi, haydovchi nima qilishi kerak "
+                         "va imtihonda qanday chalg'itish bo'lishi mumkin. 70 so'zdan oshmasin."}]
+    p = [{"text": f"Imtihon savoli: {j['q']}\nVariantlar: " + "; ".join(j["o"]) + f"\nTo'g'ri javob: {j['ok']}\n"
+                  "Avval savolni ovoz chiqarib o'qib ber, variantlarni qisqa ayt. Keyin rasmdagi vaziyatni tasvirla: qaysi transport "
+                  "qayerda turibdi, qayerga ketyapti, svetofor yoki belgi bormi. So'ng aniq ayt: transport vositalari qaysi tartibda o'tadi, "
+                  "har biri nega aynan shu navbatda o'tadi (svetofor, belgi, asosiy yo'l, o'ng qo'l qoidasi, tramvay ustunligi va h.k.) "
+                  "va qaysi qoidaga asoslanadi. Javob to'g'ri javobga mos bo'lsin. Oxirida to'g'ri javob qaysi variant ekanini ayt. 170 so'zdan oshmasin."}]
+    im = j.get("img") or ""
+    path = os.path.join(BASE, "site", im)
+    if re.match(r"^img/(q|cq)/[\w.-]+$", im) and os.path.exists(path):
+        mime = "image/png" if im.endswith(".png") else "image/jpeg"
+        p.insert(0, {"inlineData": {"mimeType": mime, "data": base64.b64encode(open(path, "rb").read()).decode()}})
+    return p
+
+
+def text_of(d):
+    return "".join(x.get("text", "") for x in d["candidates"][0]["content"]["parts"]).strip()
+
+
+def mp3(pcm):
+    import lameenc
+    e = lameenc.Encoder(); e.set_bit_rate(40); e.set_in_sample_rate(24000); e.set_channels(1); e.set_quality(5)
+    return bytes(e.encode(pcm) + e.flush())
+
+
+def one(j):
+    parts = prompt(j)
+    last = None
+    for m in (MODEL, "gemini-flash-lite-latest"):
+        try:
+            t = text_of(gem(m, parts, SYS)); break
+        except Exception as ex:
+            last = ex; t = ""
+    if not t:
+        raise RuntimeError(f"text: {last}")
+    t = re.sub(r"[*#_`]", "", t).strip()
+    d = gem(TTS, [{"text": "Quyidagi matnni o'zbek tilida, tushunarli va xotirjam o'qituvchi ovozida o'qi: " + t[:1200]}],
+            cfg={"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Kore"}}}})
+    pcm = base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+    k = key(j); name = hashlib.sha1(k.encode()).hexdigest()[:16] + ".mp3"
+    with open(os.path.join(OUT, name), "wb") as f:
+        f.write(mp3(pcm))
+    return k, {"text": t, "audio": "img/ai/" + name}
+
+
+def save():
+    tmp = MAN + ".tmp"
+    json.dump(MANIFEST, open(tmp, "w"), ensure_ascii=False)
+    os.replace(tmp, MAN)
+
+
+def worker(n):
+    while True:
+        with LOCK:
+            if IDX[0] >= len(JOBS):
+                return
+            i = IDX[0]; IDX[0] += 1
+        j = JOBS[i]; k = key(j)
+        m = MANIFEST.get(k)
+        if m and os.path.exists(os.path.join(BASE, "site", m["audio"])):
+            continue
+        wait = 60
+        for attempt in range(10):
+            t0 = time.time()
+            try:
+                k, v = one(j)
+                with LOCK:
+                    MANIFEST[k] = v; save()
+                print(f"[{n}] {i + 1}/{len(JOBS)} {k} OK {round(time.time() - t0)}s", flush=True)
+                break
+            except Exception as ex:
+                print(f"[{n}] {i + 1}/{len(JOBS)} {k} XATO {round(time.time() - t0)}s {str(ex)[:140]}", flush=True)
+                time.sleep(wait); wait = min(wait * 2, 3600)
+
+
+ths = [threading.Thread(target=worker, args=(x,)) for x in range(int(os.environ.get("GEN_WORKERS", "2")))]
+for t in ths:
+    t.start(); time.sleep(3)
+for t in ths:
+    t.join()
+print(f"TUGADI: manifestda {len(MANIFEST)} ta / {len(JOBS)}", flush=True)
