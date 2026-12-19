@@ -736,7 +736,7 @@ img.sgi{display:block;object-fit:contain;filter:drop-shadow(0 4px 16px color-mix
 body{background:var(--bg)}
 .btn.acc,.btn.y{background:var(--acc)!important;color:var(--acc-ink)!important;border-color:var(--acc)!important}
 .tbrand .mk{background:linear-gradient(145deg,#3E5A3F,#1E3A2E)!important}.tbrand .mk::before{color:#C7CBB8}
-.tnav button.on,.tnav a.on,.nav button.on,.bnav .on .ic,.tabbar .on .ic{background:var(--acc)!important;color:var(--acc-ink)!important}
+.tnav button.on,.tnav a.on,.nav button.on,.bnav .on .ic,.tabbar .on .ic,nav.tabs button.on .ic{background:var(--acc)!important;color:var(--acc-ink)!important}
 .aplay{background:#0F1F17;border:1px solid #3D4337}.apb{background:#C7CBB8;border-color:#C7CBB8;color:#0F1F17;box-shadow:0 0 0 4px rgba(199,203,184,.18)}.apw i.on{background:#C7CBB8}.apsp{border-color:rgba(15,31,23,.25);border-top-color:#0F1F17}
 .pln2 .ppro{background:linear-gradient(180deg,color-mix(in srgb,#3E5A3F 12%,var(--card)),var(--card));border-color:color-mix(in srgb,#3E5A3F 40%,var(--line))}
 .pln2 .ppro .pi,.pln2 .ppro .pbtn{background:#3E5A3F;color:#fff;border-color:#3E5A3F}.pln2 .ppro li svg{color:#3E5A3F}.cmp .cp{color:#3E5A3F}.subnow.vip>span{background:#3E5A3F}.rdh span{color:var(--p2)}
@@ -769,13 +769,34 @@ body{background:var(--bg)}
 .bcard{background:linear-gradient(150deg,rgba(62,90,63,.16),var(--card) 70%)!important}.bcard .bci{background:rgba(62,90,63,.16)!important;color:var(--p2)!important}
 .bk2{background:linear-gradient(150deg,rgba(107,127,103,.18),var(--card) 70%)!important}.bk2 .bci{background:rgba(107,127,103,.18)!important;color:var(--p3)!important}
 @media(max-width:560px){.pr{padding:10px 12px;min-height:48px}.tlist .row{padding:8px 10px}.bcard{padding:12px 14px}}
+
+/* ===== v57: 6 rang to'liq — #0F1F17 #1E3A2E #3E5A3F #6B7F67 #C7CBB8 #3D4337 ===== */
+:root{--bg:light-dark(#C7CBB8,#0F1F17);--card:light-dark(#EEF0E7,#1E3A2E);--soft:light-dark(#DCE0CF,#3D4337);
+ --ink:light-dark(#0F1F17,#EEF0E7);--mut:light-dark(#3D4337,#C7CBB8);--line:light-dark(rgba(107,127,103,.45),rgba(107,127,103,.38));
+ --acc:light-dark(#1E3A2E,#C7CBB8);--acc-ink:light-dark(#EEF0E7,#0F1F17);--p2c:light-dark(#3E5A3F,#6B7F67)}
+body{background:var(--bg)!important}
+.card,.pg2,.dl2,.ex2,.all2,.qt6,.row,.pr{border-color:var(--line)!important}
+.hhd{background:#0F1F17;color:#EEF0E7;margin:-4px -4px 0;padding:16px 16px 14px;border-radius:20px;border:1px solid #3D4337}.hhd p{color:#6B7F67}.hhd h1{color:#C7CBB8}.stk{background:#1E3A2E!important;color:#C7CBB8;border:1px solid #3E5A3F}
+.pg2{background:linear-gradient(135deg,#1E3A2E,#3E5A3F)!important;color:#EEF0E7;border:0!important}.pg2 .pgk2 .m,.pg2 small{color:#C7CBB8!important}.pg2 .pring{background:radial-gradient(closest-side,#1E3A2E 76%,transparent 78%),conic-gradient(#C7CBB8 var(--p),#3D4337 0)!important}.pg2 .pring b{color:#C7CBB8}
+.dl2{background:var(--card)!important;border-left:5px solid #6B7F67!important}.dl2 .prog{background:#C7CBB8}.dl2 .prog i,.dl2 .prog>*{background:#3E5A3F!important}
+.ex2{background:#3D4337!important;color:#EEF0E7;border:0!important}.ex2 small{color:#C7CBB8!important}.ex2 .exi{background:#6B7F67!important;color:#0F1F17}
+.all2{background:#6B7F67!important;color:#0F1F17;border:0!important;font-weight:800}.all2 small{color:#1E3A2E!important}
+.qt6.k1 .qi{background:#0F1F17}.qt6.k2 .qi{background:#1E3A2E}.qt6.k3 .qi{background:#3E5A3F}.qt6.k4 .qi{background:#6B7F67}.qt6.k5 .qi{background:#3D4337}.qt6.k6 .qi{background:#C7CBB8;color:#0F1F17}
+.qt6:nth-child(3n+1){border-top:3px solid #3E5A3F!important}.qt6:nth-child(3n+2){border-top:3px solid #6B7F67!important}.qt6:nth-child(3n){border-top:3px solid #3D4337!important}
+.prog{background:var(--soft)}.prog>i,.bar>i{background:linear-gradient(90deg,#3E5A3F,#6B7F67)!important}
+.btn.ghost,.btn.sec{background:#3E5A3F!important;color:#EEF0E7!important;border-color:#3E5A3F!important}
+.chip,.tag{background:#3D4337;color:#C7CBB8}
+
+.bnav,.tabbar,nav.nav,nav.tabs{background:light-dark(#1E3A2E,#0F1F17)!important;border-top:1px solid #3E5A3F!important}.bnav button,.tabbar button,nav.nav button,nav.tabs button{color:#6B7F67!important}.bnav .on,.tabbar .on,nav.nav .on,nav.tabs button.on{color:#C7CBB8!important}.bnav .on .ic,.tabbar .on .ic,nav.tabs button.on .ic{background:#C7CBB8!important;color:#0F1F17!important}
+.opt{border-color:var(--line)!important}.opt:hover{border-color:#6B7F67!important}
+.qhead{color:var(--mut)}.apwrap{background:#0F1F17;border:1px solid #3D4337;border-radius:18px;padding:10px}.aph{color:#C7CBB8}
 </style>
 </head>
 <body>
 <div id="root"><p style="padding:24px">Yuklanmoqda…</p></div>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
-<script src="bank.js?v=56"></script>
-<script src="data.js?v=56"></script>
-<script src="app.js?v=56"></script>
+<script src="bank.js?v=57"></script>
+<script src="data.js?v=57"></script>
+<script src="app.js?v=57"></script>
 </body>
 </html>

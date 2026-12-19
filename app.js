@@ -1129,7 +1129,7 @@ SECS.push(['cup','Reyting','#ffc21a','tab','lb'],['medal','Yutuqlar','#ff7a1a','
 {const _m=vMe;vMe=function(){let h=_m();h=h.replace('<p class="pg">Sizning tarifingiz</p>',statCard()+'<p class="pg">Sizning tarifingiz</p>');
  const row=(ic,c,l,v,a)=>pr(IC[ic],c,l,v,'tab',a);
  return h.replace('<p class="pg">Umumiy</p>',`<p class="pg">Imkoniyatlar</p><div class="pgr pgx">${row('ai','#8a4dff','AI yordamchi','','ai')}${row('medal','#ff7a1a','Yutuqlar',ACH().filter(a=>a[3]).length+' ta','ach')}${row('cup','#ffb800','Reyting','','lb')}${row('gift','#12b76a',"Do'stlarni taklif",'+7 kun','ref')}</div><p class="pg">Umumiy</p>`)}}
-{const _q=vQuiz;vQuiz=function(){const h=_q();if(!quiz||quiz.picked==null||quiz.mode==='real'||h.indexOf('class="fb ')<0)return h;return h.replace('<div class="next nav2">','<button class="aib" data-act="aiq">'+IC.ai+' AI tushuntirsin</button><div class="next nav2">')}}
+/* v57: AI tushuntirsin tugmasi olib tashlandi — faqat audio */
 function vAIq(){return `<div class="grab"></div><h2 style="display:flex;gap:8px;align-items:center"><span style="color:var(--acc)">${IC.ai}</span> AI izohi</h2><div class="aiq">${AIQ.busy?'<div class="aidots"><i></i><i></i><i></i></div>':AIQ.err?`<p style="color:#ff6b6b">${esc(AIQ.err)}</p>`:mdx(AIQ.text)+AIWARN}</div><button class="btn full" data-act="close">Yopish</button>`}
 let AIQ={};
 Object.assign(acts,{
@@ -1173,7 +1173,7 @@ const qPlayer=q=>aplayer('q_'+q.id,{kind:'q',id:q.id,q:q.q,o:q.o,ok:q.o[0],img:q
 const sPlayer=s=>aplayer('s_'+s.f,{kind:'sign',id:s.f,name:s.n,code:s.code,cat:s.c,m:s.m||''},'Belgi izohi');
 {const _q=vQuiz;vQuiz=function(){let h=_q();if(!quiz||quiz.mode==='real')return h;const it=quiz.items[quiz.v??quiz.i];const q=it&&QI[it.id];if(!q)return h;
  const ans2=quiz.v!=null||quiz.picked!=null;if(!ans2&&!isCross(q))return h;
- const ix=quiz.v??quiz.i,pk=quiz.picks[ix],wr=pk!=null&&it.opts[pk]!==q.o[0],cr=isCross(q);if(q.t!==13&&cr){const pl=`<div class="apwrap"><div class="aph">${IC.ai} ${cr?"AI o'qituvchi — savolni o'qib, kim birinchi o'tishini tushuntiradi":"AI ovozli izoh — nega aynan shu javob to'g'ri"}</div>${qPlayer(q)}</div>`;
+ const ix=quiz.v??quiz.i,pk=quiz.picks[ix],wr=pk!=null&&it.opts[pk]!==q.o[0],cr=isCross(q);if(q.t!==13&&cr){const pl=`<div class="apwrap"><div class="aph">${IC.ai} Ovozli izoh — kim birinchi o'tadi</div>${qPlayer(q)}</div>`;
   h=h.includes('class="pic')?h.replace(/(<div class="pic[^"]*">[\s\S]*?)(<\/div>)/,'$1'+pl+'$2'):h.replace('<div class="next nav2">',pl+'<div class="next nav2">')}
  else{const s=sgOf(q);if(s)h=h.replace(/(<div class="pic[^"]*">[\s\S]*?)(<\/div>)/,'$1'+`<div class="apwrap">${sPlayer(s)}</div>`+'$2')}
  return h}}
