@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shohjahoneshqobilov167-cell.github.io/pravago/sitemap.xml
