@@ -63,11 +63,12 @@ async function pullPlan(){const h=authH();if(!h||!TGAPI)return;try{const r=await
 let syncReady=false,pT=null;
 const snap=()=>({ans,marks:[...marks],streak,days,best,daily,bil,usage:st.get('usage',{}),srs,exD,passed});
 const applySnap=d=>{ans=d.ans||{};marks=new Set(d.marks||[]);streak=d.streak||{n:0,last:''};days=d.days||[];best=d.best==null?null:d.best;daily=d.daily||null;bil=d.bil||{};if(d.usage)st.set('usage',d.usage);if(d.srs){srs=d.srs;st.set('srs',srs)}if(d.exD!==undefined){exD=d.exD;st.set('exd',exD)}if(d.passed){passed=1;st.set('passed',1)}};
-function pushProg(){if(!syncReady||!TGAPI)return;const h=authH();if(!h)return;clearTimeout(pT);pT=setTimeout(()=>{const ts=Date.now();st.set('pts',ts);fetch(TGAPI+'/api/progress',{method:'POST',headers:{...h,'Content-Type':'application/json'},body:JSON.stringify({data:snap(),ts})}).catch(()=>{})},2000)}
+function pushProg(){if(!syncReady||!TGAPI)return;const h=authH();if(!h)return;clearTimeout(pT);pT=setTimeout(()=>{const ts=Date.now();st.set('pts',ts);fetch(TGAPI+'/api/progress',{method:'POST',headers:{...h,'Content-Type':'application/json'},body:JSON.stringify({data:snap(),ts,reset:!!window.__rst})}).then(r=>{if(r.ok)window.__rst=false}).catch(()=>{})},2000)}
 async function pullProg(){const h=authH();if(!h||!TGAPI){syncReady=true;return}
- try{const r=await fetch(TGAPI+'/api/progress',{headers:h});if(r.ok){const j=await r.json(),lt=st.get('pts',0);
+ let ok=false;try{const r=await fetch(TGAPI+'/api/progress',{headers:h});if(r.ok){ok=true;const j=await r.json(),lt=st.get('pts',0);
   if(j.data&&j.ts>lt){applySnap(j.data);st.set('pts',j.ts);saveLocal();if(tab!=='quiz')render()}
   else if(lt>(j.ts||0)||(!j.data&&Object.keys(ans).length)){syncReady=true;pushProg()}}}catch(e){}
+ if(!ok){pullProg.n=(pullProg.n||0)+1;if(pullProg.n<6)setTimeout(pullProg,4000*pullProg.n)}
  syncReady=true}
 let loginErr=null,loginBusy=false,loginV={};
 async function doLogin(name,phone){
@@ -774,7 +775,7 @@ const acts={
  install:()=>{try{if(INTG&&TGW.addToHomeScreen){TGW.addToHomeScreen();return}}catch(e){}if(window._bip){window._bip.prompt();window._bip=null;return}toast("Brauzer menyusidan «Bosh ekranga qo'shish»ni tanlang")},
  guide:()=>{st.set('guide',0);gd=0;render()},
  gnext:()=>{gd=Math.min(gd+1,GUIDE.length-1);render()},
- gdone:()=>{st.set('guide',1);gd=0;render()},
+ gdone:()=>{st.set('guide',1);csSet('guide',1);gd=0;render()},
  openbot:()=>{try{if(INTG){TGW.openTelegramLink(BOT);return}}catch(e){}window.open(BOT,'_blank','noopener')},
  tab:v=>{clearInterval(timer);sheet=null;lesson=null;if(tab===v){scrollTo({top:0,behavior:'smooth'});return}tab=v;scrollTo(0,0);render()},
  start:(v,el)=>start(v,el.dataset.a),pick:v=>pick(+v),next,
@@ -798,7 +799,7 @@ const acts={
  goal:v=>{prof.goal=+v;if(daily&&daily.date===today()&&daily.i===0)daily=null;save();pushSettings();render()},
  edit:()=>openSheet(vEdit),
  reset:()=>openSheet(vConfirm),
- resetok:()=>{ans={};marks=new Set();streak={n:0,last:''};days=[];best=null;daily=null;save();sheet=null;render();toast('Natijalar tozalandi')},
+ resetok:()=>{window.__rst=true;ans={};marks=new Set();streak={n:0,last:''};days=[];best=null;daily=null;save();sheet=null;render();toast('Natijalar tozalandi')},
  logout:()=>{prof=null;ob=0;obData={};loginErr=null;ans={};marks=new Set();streak={n:0,last:''};days=[];best=null;daily=null;bil={};st.set('pts',0);st.set('usage',{});syncReady=false;saveLocal();render()},
  yt:()=>{ytOn=true;ytCur=null;render();scrollTo(0,0)},
  ytx:()=>{clearInterval(vcT);try{vcP&&vcP.destroy&&vcP.destroy()}catch(e){}vcP=null;if(ytCur!=null){ytCur=null}else ytOn=false;render()},
@@ -1283,11 +1284,19 @@ let RGS=st.get('reg',null),RGCHK=RGS?'done':'idle',WELC=null;
 const regFmt=v=>{let d=String(v||'').replace(/\D/g,'');if(d.startsWith('998'))d=d.slice(3);d=d.slice(0,9);return [d.slice(0,2),d.slice(2,5),d.slice(5,7),d.slice(7,9)].filter(Boolean).join(' ')};
 const tgFirst=()=>{try{return (INTG&&TGW.initDataUnsafe.user&&TGW.initDataUnsafe.user.first_name)||''}catch(e){return ''}};
 function regNeeded(){return !!(authH()&&TGAPI)&&!RGS}
+const CS=(()=>{try{return INTG&&TGW.CloudStorage&&TGW.isVersionAtLeast&&TGW.isVersionAtLeast('6.9')?TGW.CloudStorage:null}catch(e){return null}})();
+function csSet(k,v){try{CS&&CS.setItem(k,String(v),()=>{})}catch(e){}}
+let RGASK=false;
 async function regCheck(){if(RGCHK!=='idle')return;RGCHK='pending';
- const to=setTimeout(()=>{if(RGCHK==='pending'){RGCHK='done';render()}},3000);
- try{const r=await fetch(TGAPI+'/api/profile',{headers:authH()});const j=await r.json();
-  if(r.ok&&j.registered){RGS={region:j.region,name:j.name};st.set('reg',RGS)}else if(r.ok){regPre={name:j.name||'',phone:j.phone||''}}}catch(e){}
- clearTimeout(to);if(RGCHK==='pending'){RGCHK='done';render()}}
+ const fin=()=>{if(RGCHK==='pending'){RGCHK='done';render()}};
+ const to=setTimeout(fin,6000);
+ if(CS){try{CS.getItem('reg',(e,v)=>{if(!e&&v&&!RGS){RGS={region:'',name:''};st.set('reg',RGS);clearTimeout(to);fin()}})}catch(e){}}
+ for(let i=0;i<3&&!RGS;i++){try{const r=await fetch(TGAPI+'/api/profile',{headers:authH()});const j=await r.json();
+  if(r.ok&&j.registered){RGS={region:j.region,name:j.name};st.set('reg',RGS);csSet('reg',1);break}
+  if(r.ok){regPre={name:j.name||'',phone:j.phone||''};RGASK=true;break}
+  if(r.status===401)break}catch(e){}
+  await new Promise(z=>setTimeout(z,1500))}
+ clearTimeout(to);fin()}
 let regPre={},regLoc=null;
 function vReg(){const nm=regPre.name||(prof&&prof.name)||tgFirst()||'',ph=regFmt(regPre.phone||(prof&&prof.phone)||'');
  return `<div class="auth" data-reg="1">
@@ -1329,7 +1338,7 @@ async function regSubmit(form){const btn=form.querySelector('.abtn');if(btn.clas
   if(!r.ok){btn.classList.remove('busy');btn.innerHTML=`<span>Qayta urinish</span>${ICR.arr}`;const m={name:'n',phone:'p',region:'r'}[j.error];return m?regErr(m,j.message||'Xato'):toast(j.message||"Server javob bermadi, qayta urinib ko'ring")}
   btn.classList.remove('busy');btn.classList.add('done');btn.innerHTML=ICR.ok;const s=root.querySelector('#rgs');if(s)s.style.setProperty('--s',1);root.querySelector('#rgs2')?.classList.add('on');
   try{TGW&&TGW.HapticFeedback&&TGW.HapticFeedback.notificationOccurred('success')}catch(e){}
-  RGS={region,name};st.set('reg',RGS);if(prof){prof.name=name;if(!prof.phone)prof.phone='+998'+tel;saveLocal()}
+  RGS={region,name};st.set('reg',RGS);csSet('reg',1);if(prof){prof.name=name;if(!prof.phone)prof.phone='+998'+tel;saveLocal()}
   setTimeout(()=>{WELC={name,fresh:1,t:Date.now()};render();setTimeout(()=>{WELC=null;render()},1700)},650);
  }catch(e){btn.classList.remove('busy');btn.innerHTML=`<span>Qayta urinish</span>${ICR.arr}`;toast("Internet aloqasini tekshiring")}}
 root.addEventListener('submit',e=>{if(e.target.dataset.form==='reg'){e.preventDefault();regSubmit(e.target)}});
@@ -1359,7 +1368,7 @@ vLogin=function(){const e=loginErr,d=loginV;const ph=regFmt(d.phone||'');
  if(st.get('guide',0)&&(INTG||(prof&&prof.tok))&&regNeeded()){
   if(RGCHK==='idle')regCheck();
   if(RGCHK==='pending'){if(!root.querySelector('.welc'))root.innerHTML=`<div class="welc"><div><div class="av" style="animation:none">${esc((tgFirst()||'P')[0].toUpperCase())}</div><p>Yuklanmoqda…</p></div></div>`;return}
-  if(!RGS){if(!root.querySelector('.auth[data-reg]'))root.innerHTML=vReg();return}}
+  if(!RGS&&RGASK){if(!root.querySelector('.auth[data-reg]'))root.innerHTML=vReg();return}}
  _r();
  const nav=root.querySelector('nav.tabs');if(nav){const btns=[...nav.querySelectorAll('button')],i=btns.findIndex(b=>b.classList.contains('on'));
   const b=document.createElement('i');b.className='bub';b.style.setProperty('--x',navX==null||i<0?Math.max(i,0):navX);nav.insertBefore(b,nav.firstChild);if(i<0)b.style.opacity=0;
@@ -1397,9 +1406,15 @@ function toRu(el){if(LANG!=='ru'||!el)return;document.documentElement.lang='ru';
 function vLang(){const o=[['lat',"O'zbekcha (lotin)",'🇺🇿'],['cyr','Ўзбекча (кирилл)','🇺🇿'],['ru','Русский','🇷🇺']];
  return `<div class="grab"></div><h2 data-nocyr>${LANG==='ru'?'Выберите язык':LANG==='cyr'?'Тилни танланг':'Tilni tanlang'}</h2><div class="list" style="margin-top:14px" data-nocyr>${o.map(x=>`<button class="row" data-act="setlang" data-v="${x[0]}" style="${LANG===x[0]?'border-color:var(--sky)!important':''}"><span style="font-size:22px">${x[2]}</span><span class="tx"><b>${x[1]}</b></span>${LANG===x[0]?'<span style="color:var(--sky)">✓</span>':''}</button>`).join('')}</div>`}
 acts.lang=()=>openSheet(vLang);
-acts.setlang=v=>{if(!['lat','cyr','ru'].includes(v))return;const was=LANG;LANG=v;st.set('lang',v);sheet=null;root.innerHTML='';render();toast(v==='cyr'?'Кирилл ёзуви':v==='ru'?'Русский язык':'Lotin yozuvi')};
+acts.setlang=v=>{if(!['lat','cyr','ru'].includes(v))return;const was=LANG;LANG=v;st.set('lang',v);csSet('lang',v);sheet=null;root.innerHTML='';render();toast(v==='cyr'?'Кирилл ёзуви':v==='ru'?'Русский язык':'Lotin yozuvi')};
 {const _r3=render;render=function(){_r3();if(LANG==='ru')toRu(root);else if(LANG==='cyr'&&root.querySelector('.auth,.welc'))toCyr(root)}}
 if(LANG==='ru'){ruLoad()}
+if(CS){try{CS.getItems(['guide','reg','lang'],(e,v)=>{if(e||!v)return;let ch=false;
+ if(v.guide&&!st.get('guide',0)){st.set('guide',1);gd=0;ch=true}
+ if(v.reg&&!RGS){RGS={region:'',name:''};st.set('reg',RGS);ch=true}
+ if(v.lang&&['lat','cyr','ru'].includes(v.lang)&&!localStorage.getItem('pp2_lang')){LANG=v.lang;st.set('lang',v.lang);ch=true;if(LANG==='ru')ruLoad()}
+ if(ch){root.innerHTML='';render()}})}catch(e){}}
+if(RGS)csSet('reg',1);if(st.get('guide',0))csSet('guide',1);
 try{if(INTG){TGW.setHeaderColor&&TGW.setHeaderColor('#0B132B');TGW.setBackgroundColor&&TGW.setBackgroundColor('#0B132B')}}catch(e){}
 render();
 
