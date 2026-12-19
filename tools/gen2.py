@@ -66,24 +66,26 @@ def mp3(pcm):
     return bytes(e.encode(pcm) + e.flush())
 
 
-def one(j):
-    parts = prompt(j)
-    last = None
+def make_text(j):
+    parts = prompt(j); last = None
     for m in (MODEL, "gemini-flash-lite-latest"):
         try:
-            t = text_of(gem(m, parts, SYS)); break
+            t = text_of(gem(m, parts, SYS))
+            if t:
+                return re.sub(r"[*#_`]", "", t).strip()
         except Exception as ex:
-            last = ex; t = ""
-    if not t:
-        raise RuntimeError(f"text: {last}")
-    t = re.sub(r"[*#_`]", "", t).strip()
+            last = ex
+    raise RuntimeError(f"text: {last}")
+
+
+def make_audio(k, t):
     d = gem(TTS, [{"text": "Quyidagi matnni o'zbek tilida, tushunarli va xotirjam o'qituvchi ovozida o'qi: " + t[:1200]}],
             cfg={"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Kore"}}}})
     pcm = base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-    k = key(j); name = hashlib.sha1(k.encode()).hexdigest()[:16] + ".mp3"
+    name = hashlib.sha1(k.encode()).hexdigest()[:16] + ".mp3"
     with open(os.path.join(OUT, name), "wb") as f:
         f.write(mp3(pcm))
-    return k, {"text": t, "audio": "img/ai/" + name}
+    return "img/ai/" + name
 
 
 def save():
@@ -92,33 +94,44 @@ def save():
     os.replace(tmp, MAN)
 
 
-def worker(n):
+def has_audio(m):
+    return bool(m and m.get("audio") and os.path.exists(os.path.join(BASE, "site", m["audio"])))
+
+
+def run(phase, n):
+    """phase 1: hamma savollar uchun matn; phase 2: ovoz."""
     while True:
         with LOCK:
             if IDX[0] >= len(JOBS):
                 return
             i = IDX[0]; IDX[0] += 1
-        j = JOBS[i]; k = key(j)
-        m = MANIFEST.get(k)
-        if m and os.path.exists(os.path.join(BASE, "site", m["audio"])):
+        j = JOBS[i]; k = key(j); m = MANIFEST.get(k) or {}
+        if (phase == 1 and m.get("text")) or (phase == 2 and has_audio(m)):
             continue
         wait = 60
         for attempt in range(400):  # kunlik limit tugasa, ertasiga davom etadi
             t0 = time.time()
             try:
-                k, v = one(j)
+                if phase == 1:
+                    v = {"text": make_text(j), "audio": ""}
+                else:
+                    v = {"text": m.get("text") or make_text(j)}
+                    v["audio"] = make_audio(k, v["text"])
                 with LOCK:
                     MANIFEST[k] = v; save()
-                print(f"[{n}] {i + 1}/{len(JOBS)} {k} OK {round(time.time() - t0)}s", flush=True)
+                print(f"[{phase}.{n}] {i + 1}/{len(JOBS)} {k} OK {round(time.time() - t0)}s", flush=True)
                 break
             except Exception as ex:
-                print(f"[{n}] {i + 1}/{len(JOBS)} {k} XATO {round(time.time() - t0)}s {str(ex)[:140]}", flush=True)
-                time.sleep(3600 if '429' in str(ex) else wait); wait = min(wait * 2, 3600)
+                e = str(ex)
+                print(f"[{phase}.{n}] {i + 1}/{len(JOBS)} {k} XATO {round(time.time() - t0)}s {e[:140]}", flush=True)
+                time.sleep((3600 if phase == 2 else 900) if "429" in e else wait); wait = min(wait * 2, 3600)
 
 
-ths = [threading.Thread(target=worker, args=(x,)) for x in range(int(os.environ.get("GEN_WORKERS", "2")))]
-for t in ths:
-    t.start(); time.sleep(3)
-for t in ths:
-    t.join()
-print(f"TUGADI: manifestda {len(MANIFEST)} ta / {len(JOBS)}", flush=True)
+for phase in (1, 2):
+    IDX[0] = 0
+    ths = [threading.Thread(target=run, args=(phase, x)) for x in range(int(os.environ.get("GEN_WORKERS", "2")))]
+    for t in ths:
+        t.start(); time.sleep(3)
+    for t in ths:
+        t.join()
+    print(f"BOSQICH {phase} TUGADI: matn {sum(1 for v in MANIFEST.values() if v.get('text'))}, ovoz {sum(1 for v in MANIFEST.values() if has_audio(v))} / {len(JOBS)}", flush=True)

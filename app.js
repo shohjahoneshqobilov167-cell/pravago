@@ -1018,7 +1018,7 @@ function lgal(list){return `<div class="lgal">${list.map(n=>{if(n==='@svetofor')
 
 /* --- mavzularga rasmlar --- */
 const RAZM='<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect x="8" y="4" width="84" height="92" rx="10" fill="#3a3f47"/><path d="M50 10v80" stroke="#fff" stroke-width="5" stroke-dasharray="12 9"/><path d="M18 10v80M82 10v80" stroke="#fff" stroke-width="4"/><path d="M28 70h44" stroke="#fff" stroke-width="6"/><path d="M34 44l-6-10 6 0v-12h8v12h6z" fill="#ffd400"/></svg>';
-const TIMG={0:"Yo'l bering",1:"To'xtash taqiqlangan",2:"To'g'riga yoki o'ngga harakatlanish",3:'@razm',4:"Tirkama bilan harakatlanish taqiqlangan",5:'@svet',6:'@far',7:"Avariya to'xtash belgisi",8:"Maksimal tezlik cheklovi",9:"Quvib o'tish taqiqlangan",10:"Piyodalar o'tish joyi (ogohlantiruvchi)",12:"Teng ahamiyatli yo'llar chorrahasi"};
+const TIMG={0:"Yo'l bering",1:"To'xtash taqiqlangan",2:"To'g'riga yoki o'ngga harakatlanish",3:'@razm',4:"Tirkama bilan harakatlanish taqiqlangan",5:'@svet',6:'@far',7:"Avariya to'xtash belgisi",8:"Maksimal tezlik cheklovi",9:"Quvib o'tish taqiqlangan",10:"Piyodalar o'tish joyi (ogohlantiruvchi)",12:"Teng ahamiyatli yo'llar chorrahasi",11:"Birinchi tibbiy yordam punkti",14:"To'siqli temir yo'l kesishmasi",15:"Yo'l patrul xizmati"};
 const timg=i=>{const n=TIMG[i];if(n==='@razm')return RAZM;if(n==='@svet')return SVET;if(n==='@far')return FARS;const s=SGBYN[n];return s?s.svg:''};
 const tcol=i=>{const s=SGBYN[TIMG[i]];return s?s.col:'#ffd400'};
 const topicPics=h=>h.replace(/data-act="start" data-v="(topic|seq)" data-a="(\d+)"><span class="dot" style="background:([^"]+)">(\d+)<\/span>/g,(m,v,i,c,n)=>`data-act="start" data-v="${v}" data-a="${i}"><span class="tim" style="--g:${tcol(+i)}"><span class="sgw">${timg(+i)}</span><i>${n}</i></span>`);
@@ -1164,8 +1164,8 @@ function apSync(){const k=AVk;if(!k||!AVa)return;const p=AVa.duration?AVa.curren
 async function apPlay(key){const a=AV[key];if(!a)return;
  if(AVk===key&&AVa){if(AVa.paused){AVa.play()}else{AVa.pause()}render();return}
  if(AVa){AVa.pause();AVa=null}
- if(!a.audio&&!a.text){a.loading=1;render();try{const r=await fetch(TGAPI+'/api/ai/voice',{method:'POST',headers:{...authH(),'Content-Type':'application/json'},body:JSON.stringify(a.req)});const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Xato '+r.status);a.text=j.text;a.audio=j.audio}catch(e){a.err=e.message;a.open=1;toast(e.message||"AI bilan bog'lanib bo'lmadi")}a.loading=0;render()}
- if(!a.audio){if(a.text){a.open=1;render();toast("Ovoz tayyor bo'lmadi — matnini o'qing")}return}
+ if(!a.audio&&!a.text){a.loading=1;render();try{const r=await fetch(TGAPI+'/api/ai/voice',{method:'POST',headers:{...authH(),'Content-Type':'application/json'},body:JSON.stringify(a.req)});const j=await r.json().catch(()=>({}));if(!r.ok||j.pending)throw new Error(j.error||'Xato '+r.status);a.text=j.text;a.audio=j.audio;a.err=''}catch(e){a.err=e.message;a.open=1;toast(e.message||"AI bilan bog'lanib bo'lmadi")}a.loading=0;render()}
+ if(!a.audio){if(a.text){a.open=1;render();toast("Ovoz tez orada qo'shiladi — hozircha matnini o'qing")}return}
  AVk=key;AVa=new Audio(TGAPI+'/w/'+a.audio);AVa.addEventListener('timeupdate',apSync);AVa.addEventListener('loadedmetadata',()=>{a.dur=AVa.duration;apSync()});AVa.addEventListener('ended',()=>{render()});AVa.addEventListener('pause',()=>render());AVa.addEventListener('play',()=>render());
  try{await AVa.play()}catch(e){toast("Ovozni ijro etib bo'lmadi")}}
 const qImgPath=q=>{const m=(q.img||'').match(/src="(img\/(?:q|cq)\/[^"]+)"/);return m?m[1]:''};
@@ -1173,7 +1173,7 @@ const qPlayer=q=>aplayer('q_'+q.id,{kind:'q',id:q.id,q:q.q,o:q.o,ok:q.o[0],img:q
 const sPlayer=s=>aplayer('s_'+s.f,{kind:'sign',id:s.f,name:s.n,code:s.code,cat:s.c,m:s.m||''},'Belgi izohi');
 {const _q=vQuiz;vQuiz=function(){let h=_q();if(!quiz||quiz.mode==='real')return h;const it=quiz.items[quiz.v??quiz.i];const q=it&&QI[it.id];if(!q)return h;
  const ans2=quiz.v!=null||quiz.picked!=null;if(!ans2&&!isCross(q))return h;
- const ix=quiz.v??quiz.i,pk=quiz.picks[ix],wr=pk!=null&&it.opts[pk]!==q.o[0],cr=isCross(q);if(q.t!==13&&(cr||wr)){const pl=`<div class="apwrap"><div class="aph">${IC.ai} ${cr?"AI o'qituvchi — savolni o'qib, kim birinchi o'tishini tushuntiradi":"AI ovozli izoh — nega aynan shu javob to'g'ri"}</div>${qPlayer(q)}</div>`;
+ const ix=quiz.v??quiz.i,pk=quiz.picks[ix],wr=pk!=null&&it.opts[pk]!==q.o[0],cr=isCross(q);if(q.t!==13&&cr){const pl=`<div class="apwrap"><div class="aph">${IC.ai} ${cr?"AI o'qituvchi — savolni o'qib, kim birinchi o'tishini tushuntiradi":"AI ovozli izoh — nega aynan shu javob to'g'ri"}</div>${qPlayer(q)}</div>`;
   h=h.includes('class="pic')?h.replace(/(<div class="pic[^"]*">[\s\S]*?)(<\/div>)/,'$1'+pl+'$2'):h.replace('<div class="next nav2">',pl+'<div class="next nav2">')}
  else{const s=sgOf(q);if(s)h=h.replace(/(<div class="pic[^"]*">[\s\S]*?)(<\/div>)/,'$1'+`<div class="apwrap">${sPlayer(s)}</div>`+'$2')}
  return h}}
@@ -1195,13 +1195,13 @@ const vipLock=(t,x)=>openSheet(()=>vLockF('max',t,x));
 {const _q=acts.aiq;acts.aiq=(...a)=>{if(!isVip())return vipLock('AI izohi','Savolni AI batafsil tushuntirib beradi: nega aynan shu javob to\'g\'ri va qaysi qoida asosida.');return _q(...a)}}
 {const _ap=aplayer;aplayer=function(key,req,label){if(isVip())return _ap(key,req,label);return `<div class="aplay lk" data-k="${key}"><button class="apb" data-act="viplock" aria-label="VIP">${IC.lock||'🔒'}</button><div class="apw">${Array.from({length:34},(_,i)=>`<i style="height:${30+((i*37)%60)}%"></i>`).join('')}</div><span class="apt">👑 VIP · ${esc(label||'AI izoh')}</span></div>`}}
 acts.viplock=()=>vipLock('AI ovozli izoh','AI savolni o\'qib beradi va kim birinchi o\'tishini, qaysi qoida asosida ekanini ovozda tushuntiradi.');
-function readiness(){const tot=BANK.length,an=BANK.filter(q=>q.id in ans),ok=an.filter(q=>ans[q.id]===1).length,cov=tot?an.length/tot:0,acc=an.length?ok/an.length:0;
+function readiness2(){const tot=BANK.length,an=BANK.filter(q=>q.id in ans),ok=an.filter(q=>ans[q.id]===1).length,cov=tot?an.length/tot:0,acc=an.length?ok/an.length:0;
  const T={};for(const q of an){const x=T[q.t]||(T[q.t]=[0,0]);x[1]++;if(ans[q.id]===1)x[0]++}
  const weak=Object.entries(T).filter(([t,x])=>x[1]>=5).map(([t,x])=>[+t,x[0]/x[1],x[1]]).sort((a,b)=>a[1]-b[1]).slice(0,3);
  // ko'rilmagan savollarda 50% deb taxmin qilinadi
  const p=Math.min(.99,cov*acc+(1-cov)*.5);let pp=0;const C=(n,k)=>{let r=1;for(let i=1;i<=k;i++)r=r*(n-k+i)/i;return r};for(let k=18;k<=20;k++)pp+=C(20,k)*Math.pow(p,k)*Math.pow(1-p,20-k);
  return {cov,acc,ready:Math.round(100*(.45*cov+.55*acc*Math.min(1,an.length/60))),weak,prob:Math.round(pp*100),n:an.length}}
-function readyCard(){const r=readiness();
+function readyCard(){const r=readiness2();
  if(!isPro())return `<button class="rdc lk" data-act="pro"><div><b>Imtihonga tayyorlik tahlili</b><small>Qaysi mavzular zaif va imtihonga qanchalik tayyorsiz — PRO</small></div><span class="tag">🔒 PRO</span></button>`;
  return `<div class="rdc"><div class="rdh"><b>Imtihonga tayyorlik</b><span>${r.ready}%</span></div><div class="vcbar"><i style="width:${r.ready}%"></i></div>
  <small class="mut">${r.n} / ${BANK.length} savol yechilgan · aniqlik ${Math.round(r.acc*100)}%</small>
@@ -1209,6 +1209,37 @@ function readyCard(){const r=readiness();
  ${isVip()?`<div class="rdp"><span>👑 Imtihondan o'tish ehtimoli</span><b>${r.n<40?'—':r.prob+'%'}</b></div><small class="mut">${r.n<40?'Hisoblash uchun kamida 40 ta savol yeching.':'Taxminiy: javoblaringiz aniqligidan, ko\'rilmagan savollarda 50% deb olinadi. 20 tadan 18 ta to\'g\'ri kerak.'}</small>`:`<button class="rdp lk" data-act="viplock2"><span>👑 Imtihondan o'tish ehtimoli</span><b>VIP</b></button>`}</div>`}
 acts.viplock2=()=>vipLock("O'tish ehtimoli","Javoblaringiz asosida haqiqiy imtihondan o'tish ehtimolini hisoblab beradi.");
 {const _m=vMe;vMe=function(){return _m().replace('<p class="pg">Sizning tarifingiz</p>','<p class="pg">Tahlil</p>'+readyCard()+'<p class="pg">Sizning tarifingiz</p>')}}
+
+/* ===== v56: ixcham bosh sahifa (telefon), barcha bo'limlar oynasi ===== */
+function vAllSec(){return `<div class="grab"></div><h2 style="margin:0 0 14px">Barcha bo'limlar</h2><div class="sec13">${SECS.map(s=>`<button class="s13" data-act="${s[3]}" data-v="${s[4]}" style="--c:${s[2]}"><span class="i13">${IC[s[0]]||IC.star}</span><b>${s[1]}</b></button>`).join('')}</div>`}
+acts.allsec=()=>openSheet(vAllSec);
+vToday=function(){
+ const ids=dailyIds(),done=daily&&daily.date===today()?daily.i:0,n=ids.length||1,d=today(),allDone=!ids.length;
+ const right=daily&&daily.date===d?daily.res.filter(x=>x).length:0,complete=done>=n;
+ const tot=BANK.length,s=BANK.filter(q=>ans[q.id]===1).length,wr=wrongIds().length,left=BANK.filter(q=>!(q.id in ans)).length,pc=tot?Math.round(s/tot*100):0;
+ const nm=prof&&prof.name?esc(cleanNm(prof.name).split(' ')[0]):'',p=exPlan(),sn=streak.last===d||streak.last===addDays(d,-1)?streak.n:0,sd=srsDue().length;
+ const T=(act,v,a,ic,b,sm,cls,nb)=>`<button class="qt6 ${cls}" data-act="${act}" ${v!=null?`data-v="${v}"`:''} ${a!=null?`data-a="${a}"`:''}><span class="qi">${ic}</span><b>${b}</b><small>${sm}</small>${nb?`<i class="nb">${nb}</i>`:''}</button>`;
+ return `${nyBanner()}<div class="wrap hm hm2">
+ <div class="hhd"><div><p class="mut">${greet()}${nm?', '+nm:''}</p><h1>Bugun yana bir qadam</h1></div>${sn?`<span class="stk" title="Ketma-ket kunlar">🔥 ${sn}</span>`:''}</div>
+ <div class="card pg2">
+  <div class="pring" style="--p:${pc*3.6}deg"><b>${pc}%</b></div>
+  <div class="pgi"><b>${s} / ${tot} savol</b><div class="pgk2"><span class="g">✓ ${s}</span><span class="r">✗ ${wr}</span><span class="m">${left} qoldi</span></div></div>
+ </div>
+ <div class="card dl2"><div><b>Kunlik topshiriq</b><small>${allDone?'Hammasi yechildi — xatolar ustida ishlang':done+' / '+n+' savol bugun'+(complete?' · '+right+' to\'g\'ri':'')}</small><div class="prog"><i style="width:${Math.min(100,done/n*100)}%"></i></div></div>
+  ${allDone?'<button class="btn acc sm" data-act="start" data-v="wrong">Xatolarim</button>':`<button class="btn acc sm" data-act="start" data-v="daily">${complete?'Natija':done?'Davom etish':'Boshlash'}</button>`}</div>
+ <button class="card ex2" data-act="exset"><span class="exi">${IC.cal}</span><span class="tx"><b>${p?'Imtihongacha '+p.left+' kun':'Imtihon sanasini belgilang'}</b><small>${p?(p.per?'Kuniga '+p.per+' ta savol'+(!isPro()&&p.per>FREE_Q?' · bepulda '+FREE_Q+' ta':''):'Barcha savollar yechildi'):'Kunlik reja shunga qarab hisoblanadi'}</small></span>${IC.chev}</button>
+ <div class="qg6">
+  ${T('tab','bilets',null,IC.ticket,'Biletlar',BILETS.length+' ta','k1')}
+  ${T('start','exam',null,IC.cap,'Imtihon','20 savol','k2')}
+  ${T('start','topic','12',IC.cross,'Chorrahalar','AI ovoz bilan','k3')}
+  ${T('start','srs',null,IC.redo,'Takrorlash',sd?sd+' ta bugun':'Aqlli','k4',sd)}
+  ${T('start','wrong',null,IC.xc,'Xatolarim',wr+' ta','k5',wr)}
+  ${T('tab','signs',null,IC.warn,'Belgilar',SG.length+' ta','k6')}
+ </div>
+ <button class="card all2" data-act="allsec"><span class="tx"><b>Barcha bo'limlar</b><small>AI ustoz, video darslar, bellashuv, reyting, qoidalar va yana ${Math.max(0,SECS.length-6)} ta</small></span>${IC.chev}</button>
+ ${PLAN==='free'?`<button class="card pr2" data-act="pro"><span class="tx"><b>PRO bilan cheklovsiz</b><small>1235 savol · 62 bilet · haqiqiy imtihon — 59 000 so'm / 30 kun</small></span><span class="btn acc sm" style="pointer-events:none">Olish</span></button>`:''}
+ ${vReady()}
+ </div>`};
 /* --- admin qo'shgan savollar --- */
 function addCQ(list){if(!Array.isArray(list))return;let n=0;for(const c of list){const id='c'+c.id;if(QI[id]||!c.q||!Array.isArray(c.o)||c.o.length<2)continue;
  const q={id,t:+c.t||0,q:c.q,o:c.o,n:100000+c.id,e:c.e||'',rule:null,img:c.im?`<img src="${esc(/^https?:/.test(c.im)?c.im:TGAPI+'/w/'+String(c.im).replace(/^\/?(w\/)?/,''))}" alt="Savol rasmi" loading="lazy" decoding="async">`:''};QS.push(q);QI[id]=q;BANK.push(q);n++}
