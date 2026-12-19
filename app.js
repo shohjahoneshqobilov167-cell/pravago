@@ -423,26 +423,26 @@ const pr=(ic,c,t,v,act,a='',extra='')=>`<button class="pr" data-act="${act}" dat
 const THN={auto:'Avtomatik',light:"Yorug'",dark:"Qorong'i"};
 function vMe(){
  const tot=BANK.filter(q=>q.id in ans).length,s=BANK.filter(q=>ans[q.id]===1).length,acc=tot?Math.round(s/tot*100):0,p=prof||{},P=PLN[PLAN]||PLN.free,id=myId();
- const ph=p.phone?pr(IC.phone,'#12b76a',esc(maskPh(p.phone)),'','noop','','<span class="ok">✔</span>'):(INTG?pr(IC.phone,'#12b76a','Telefon raqamini ulash','Ulash','linkph'):'');
+ const ph=p.phone?pr(IC.phone,'#3E5A3F',esc(maskPh(p.phone)),'','noop','','<span class="ok">✔</span>'):(INTG?pr(IC.phone,'#6B7F67','Telefon raqamini ulash','Ulash','linkph'):'');
  return `<div class="wrap narrow">
  <div class="ph"><div class="avatar">${tgPhoto()?`<img src="${esc(tgPhoto())}" alt="" referrerpolicy="no-referrer">`:esc((cleanNm(p.name)||'P')[0].toUpperCase())}</div><h2>${esc(cleanNm(p.name)||'Mehmon')}</h2>${id?`<button class="idc" data-act="copyid" data-v="${esc(id)}">ID ${esc(id)} ⧉</button>`:''}</div>
  ${IS_ADMIN?'<button class="btn full" style="margin-bottom:16px" data-act="adminp">📊 Admin panel</button>':''}
  <div class="stats4" style="margin-bottom:18px"><div><b>${s}</b><span>to'g'ri yechilgan</span></div><div><b>${acc}%</b><span>aniqlik</span></div><div><b>${streak.n}</b><span>kunlik seriya</span></div><div><b>${best==null?'—':best+'/20'}</b><span>eng yaxshi imtihon</span></div></div>
  <p class="pg">Sizning tarifingiz</p><div class="pgr">
   <div class="tarif"><span class="tc">${P[0]}</span><div><b>${PLAN==='free'?'Bepul tarif':P[1]+' tarif'}</b><small>${PLAN!=='free'&&PUNTIL?subTxt():P[2]}</small></div>${PLAN==='max'?'':`<button class="btn acc sm" data-act="pro"><span class="ai">${IC.bolt}</span>${PLAN==='vip'?'VIP olish':'Yaxshilash'}</button>`}</div>
-  ${ph}${pr(IC.receipt,'#ff8a00',"To'lovlar tarixi",'','payhist')}</div>
+  ${ph}${pr(IC.receipt,'#1E3A2E',"To'lovlar tarixi",'','payhist')}</div>
  <p class="pg">Umumiy</p><div class="pgr">
-  ${pr(IC.target,'#2f5bff','Kunlik maqsad',goal()+' ta savol'+(!isPro()?' · bepul '+FREE_Q+' ta':''),'goalc')}
-  ${pr(IC.cal,'#ff4a3d','Imtihon sanasi',exD?esc(exD.split('-').reverse().join('.')):(isPro()?'Belgilash':'🔒 Pro'),'exset')}
-  ${pr(IC.archive,'#8a4dff','Natijalar arxivi',Object.keys(bil).length+' ta bilet','hist')}
-  ${pr(IC.bell,'#12b76a','Eslatma vaqti','Botda','openbot')}
+  ${pr(IC.target,'#3D4337','Kunlik maqsad',goal()+' ta savol'+(!isPro()?' · bepul '+FREE_Q+' ta':''),'goalc')}
+  ${pr(IC.cal,'#3E5A3F','Imtihon sanasi',exD?esc(exD.split('-').reverse().join('.')):(isPro()?'Belgilash':'🔒 Pro'),'exset')}
+  ${pr(IC.archive,'#6B7F67','Natijalar arxivi',Object.keys(bil).length+' ta bilet','hist')}
+  ${pr(IC.bell,'#1E3A2E','Eslatma vaqti','Botda','openbot')}
   <button class="pr" data-act="tog" data-v="vib"><span class="pi" style="background:#ff4a9d">📳</span><b>Tebranish</b><span class="sw ${p.vib!==false?'on':''}"></span></button>
-  ${pr(IC.theme,'#a64dff','Mavzu',THN[st.get('theme','auto')],'thm')}
-  ${pr(IC.reset,'#ff4a3d','Progressni qaytadan boshlash','','reset')}</div>
+  ${pr(IC.theme,'#3D4337','Mavzu',THN[st.get('theme','auto')],'thm')}
+  ${pr(IC.reset,'#3E5A3F','Progressni qaytadan boshlash','','reset')}</div>
  <p class="pg">Yordam</p><div class="pgr">
   ${pr('🎧','#12b76a',"Biz bilan bog'lanish",'@'+ADMIN_TG,'contact')}
-  ${pr(IC.send,'#2aa3ef','Telegram bot','@PravaPro_UzBot','openbot')}
-  ${pr(IC.share,'#e0428f','Ulashish',"Do'stlarga yuborish",'share')}
+  ${pr(IC.send,'#6B7F67','Telegram bot','@PravaPro_UzBot','openbot')}
+  ${pr(IC.share,'#1E3A2E','Ulashish',"Do'stlarga yuborish",'share')}
   ${pr('📲','#0ea5e9',"Ilovani o'rnatish","Bosh ekranga qo'shish",'install')}
   ${pr('📖','#ffb800',"Qo'llanmani qayta ko'rish",'','guide')}</div>
  <p class="pg">Seriya nishonlari</p><div class="card">${vBadges()}</div>
@@ -1128,7 +1128,7 @@ SECS.push(['cup','Reyting','#ffc21a','tab','lb'],['medal','Yutuqlar','#ff7a1a','
 {const _t=vToday;vToday=function(){return nyBanner()+_t()}}
 {const _m=vMe;vMe=function(){let h=_m();h=h.replace('<p class="pg">Sizning tarifingiz</p>',statCard()+'<p class="pg">Sizning tarifingiz</p>');
  const row=(ic,c,l,v,a)=>pr(IC[ic],c,l,v,'tab',a);
- return h.replace('<p class="pg">Umumiy</p>',`<p class="pg">Imkoniyatlar</p><div class="pgr pgx">${row('ai','#8a4dff','AI yordamchi','','ai')}${row('medal','#ff7a1a','Yutuqlar',ACH().filter(a=>a[3]).length+' ta','ach')}${row('cup','#ffb800','Reyting','','lb')}${row('gift','#12b76a',"Do'stlarni taklif",'+7 kun','ref')}</div><p class="pg">Umumiy</p>`)}}
+ return h.replace('<p class="pg">Umumiy</p>',`<p class="pg">Imkoniyatlar</p><div class="pgr pgx">${row('ai','#1E3A2E','AI yordamchi','','ai')}${row('medal','#3E5A3F','Yutuqlar',ACH().filter(a=>a[3]).length+' ta','ach')}${row('cup','#6B7F67','Reyting','','lb')}${row('gift','#3D4337',"Do'stlarni taklif",'+7 kun','ref')}</div><p class="pg">Umumiy</p>`)}}
 /* v57: AI tushuntirsin tugmasi olib tashlandi — faqat audio */
 function vAIq(){return `<div class="grab"></div><h2 style="display:flex;gap:8px;align-items:center"><span style="color:var(--acc)">${IC.ai}</span> AI izohi</h2><div class="aiq">${AIQ.busy?'<div class="aidots"><i></i><i></i><i></i></div>':AIQ.err?`<p style="color:#ff6b6b">${esc(AIQ.err)}</p>`:mdx(AIQ.text)+AIWARN}</div><button class="btn full" data-act="close">Yopish</button>`}
 let AIQ={};
