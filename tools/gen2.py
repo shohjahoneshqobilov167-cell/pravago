@@ -103,7 +103,7 @@ def worker(n):
         if m and os.path.exists(os.path.join(BASE, "site", m["audio"])):
             continue
         wait = 60
-        for attempt in range(10):
+        for attempt in range(400):  # kunlik limit tugasa, ertasiga davom etadi
             t0 = time.time()
             try:
                 k, v = one(j)
@@ -113,7 +113,7 @@ def worker(n):
                 break
             except Exception as ex:
                 print(f"[{n}] {i + 1}/{len(JOBS)} {k} XATO {round(time.time() - t0)}s {str(ex)[:140]}", flush=True)
-                time.sleep(wait); wait = min(wait * 2, 3600)
+                time.sleep(3600 if '429' in str(ex) else wait); wait = min(wait * 2, 3600)
 
 
 ths = [threading.Thread(target=worker, args=(x,)) for x in range(int(os.environ.get("GEN_WORKERS", "2")))]
