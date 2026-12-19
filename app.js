@@ -1119,8 +1119,8 @@ const NY=(()=>{const n=new Date(),m=n.getMonth(),d=n.getDate();return (m===11&&d
 const nyLeft=()=>{const n=new Date(),t=new Date(n.getFullYear()+(n.getMonth()===11?1:0),0,1);return Math.max(0,Math.ceil((t-n)/864e5))};
 const nyBanner=()=>NY?`<div class="nyb"><div class="nyg">${Array.from({length:14},(_,i)=>`<i style="--d:${i*.18}s;--c:${['#ff4d4d','#F4D6B0','#3A506B','#5BC0DE'][i%4]}"></i>`).join('')}</div><span class="nyt">🎄</span><div><b>${nyLeft()?`Yangi yilga ${nyLeft()} kun qoldi!`:'Yangi yil muborak! 🎉'}</b><small>2027-yilni haydovchilik guvohnomasi bilan kutib oling — har kuni oz-ozdan tayyorlaning.</small></div></div>`:'';
 function snowOn(){if(!NY||document.getElementById('snow')||matchMedia('(prefers-reduced-motion: reduce)').matches)return;const c=document.createElement('canvas');c.id='snow';document.body.appendChild(c);const x=c.getContext('2d');let W,H;const fit=()=>{W=c.width=innerWidth;H=c.height=innerHeight};fit();addEventListener('resize',fit);
- const F=Array.from({length:Math.min(60,Math.round(innerWidth/22))},()=>({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*2.6,v:.35+Math.random()*.9,w:Math.random()*6}));
- (function f(){if(!document.hidden&&tab!=='quiz'){x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.85)';for(const p of F){p.y+=p.v;p.w+=.02;p.x+=Math.sin(p.w)*.4;if(p.y>H){p.y=-5;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}}else if(tab==='quiz')x.clearRect(0,0,W,H);requestAnimationFrame(f)})()}
+ const F=Array.from({length:Math.min(28,Math.round(innerWidth/28))},()=>({x:Math.random()*W,y:Math.random()*H,r:1+Math.random()*2.6,v:.35+Math.random()*.9,w:Math.random()*6}));
+ let fr=0,clr=false;(function f(){fr++;if(!document.hidden&&tab==='today'&&!sheet){clr=false;if(fr%2){requestAnimationFrame(f);return}x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.85)';for(const p of F){p.y+=p.v*2;p.w+=.04;p.x+=Math.sin(p.w)*.8;if(p.y>H){p.y=-5;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}}else if(!clr){x.clearRect(0,0,W,H);clr=true}if(document.hidden||tab!=='today'){setTimeout(()=>requestAnimationFrame(f),400);return}requestAnimationFrame(f)})()}
 snowOn();
 /* --- bo'limlar, sahifalar va tugmalar --- */
 SECS.splice(1,0,['ai','AI yordamchi','#3A506B','tab','ai']);
@@ -1284,7 +1284,7 @@ const regFmt=v=>{let d=String(v||'').replace(/\D/g,'');if(d.startsWith('998'))d=
 const tgFirst=()=>{try{return (INTG&&TGW.initDataUnsafe.user&&TGW.initDataUnsafe.user.first_name)||''}catch(e){return ''}};
 function regNeeded(){return !!(authH()&&TGAPI)&&!RGS}
 async function regCheck(){if(RGCHK!=='idle')return;RGCHK='pending';
- const to=setTimeout(()=>{if(RGCHK==='pending'){RGCHK='done';render()}},4500);
+ const to=setTimeout(()=>{if(RGCHK==='pending'){RGCHK='done';render()}},3000);
  try{const r=await fetch(TGAPI+'/api/profile',{headers:authH()});const j=await r.json();
   if(r.ok&&j.registered){RGS={region:j.region,name:j.name};st.set('reg',RGS)}else if(r.ok){regPre={name:j.name||'',phone:j.phone||''}}}catch(e){}
  clearTimeout(to);if(RGCHK==='pending'){RGCHK='done';render()}}
@@ -1365,7 +1365,7 @@ vLogin=function(){const e=loginErr,d=loginV;const ph=regFmt(d.phone||'');
   const b=document.createElement('i');b.className='bub';b.style.setProperty('--x',navX==null||i<0?Math.max(i,0):navX);nav.insertBefore(b,nav.firstChild);if(i<0)b.style.opacity=0;
   if(i>=0&&navX!==i){requestAnimationFrame(()=>requestAnimationFrame(()=>b.style.setProperty('--x',i)))}if(i>=0)navX=i}}}
 /* xush kelibsiz — sessiyada bir marta */
-try{if(RGS&&!sessionStorage.getItem('pv_w')&&st.get('guide',0)){sessionStorage.setItem('pv_w','1');WELC={name:RGS.name,t:Date.now()};setTimeout(()=>{WELC=null;render()},1500)}}catch(e){}
+try{if(RGS&&!sessionStorage.getItem('pv_w')&&st.get('welc_d','')!==today()&&st.get('guide',0)){sessionStorage.setItem('pv_w','1');st.set('welc_d',today());WELC={name:RGS.name,t:Date.now()};setTimeout(()=>{WELC=null;render()},1100)}}catch(e){}
 /* to'lqin (ripple) effekti */
 root.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn,.abtn,.qt6,.opt,.pr,.ex2,.all2,.pr2,.tbb,.chip,.row');if(!b||b.disabled)return;
  const r=b.getBoundingClientRect(),s=Math.max(r.width,r.height)*2,sp=document.createElement('span');sp.className='rip';

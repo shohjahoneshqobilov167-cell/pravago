@@ -773,15 +773,15 @@ body{background:var(--bg)}
 /* ===== v58: navy · sky · peach · amber — #0B132B #1C2541 #3A506B #5BC0DE #F4D6B0 #D97706 ===== */
 @property --p{syntax:'<angle>';inherits:true;initial-value:0deg}
 :root{--n0:#0B132B;--n1:#1C2541;--n2:#3A506B;--sky:#5BC0DE;--peach:#F4D6B0;--amber:#D97706;
- --bg:light-dark(#FBF1E4,#0B132B);--card:light-dark(#FFFFFF,rgba(28,37,65,.78));--soft:light-dark(#F4E3CC,#1C2541);
+ --bg:light-dark(#FBF1E4,#0B132B);--card:light-dark(#FFFFFF,#16213D);--soft:light-dark(#F4E3CC,#1C2541);
  --ink:light-dark(#0B132B,#F7F1E8);--mut:light-dark(#3A506B,#9DB0C9);--line:light-dark(rgba(58,80,107,.16),rgba(91,192,222,.14));
  --acc:light-dark(#1C2541,#5BC0DE);--acc-ink:light-dark(#F7F1E8,#0B132B);--blue:#5BC0DE;
  --grad:linear-gradient(100deg,#5BC0DE 0%,#F4D6B0 52%,#D97706 100%);--grad2:linear-gradient(135deg,#3A506B,#1C2541);
  --glow:0 24px 60px -24px rgba(91,192,222,.45);--spring:cubic-bezier(.34,1.56,.64,1);--ease-out:cubic-bezier(.22,1,.36,1);
  --go:light-dark(#0E9F6E,#34D399);--go-bg:light-dark(#E3F7EE,rgba(52,211,153,.12));--no:light-dark(#DC2626,#F87171);--no-bg:light-dark(#FDECEC,rgba(248,113,113,.12))}
-body{background:radial-gradient(ellipse 80% 45% at 0% 0%,light-dark(rgba(91,192,222,.22),rgba(91,192,222,.20)),transparent 70%),radial-gradient(ellipse 70% 40% at 100% 100%,light-dark(rgba(217,119,6,.16),rgba(217,119,6,.18)),transparent 70%),radial-gradient(ellipse 60% 35% at 100% 30%,light-dark(rgba(244,214,176,.5),rgba(58,80,107,.35)),transparent 70%),var(--bg)!important;background-attachment:fixed!important;color:var(--ink)}
+body{background:radial-gradient(ellipse 80% 45% at 0% 0%,light-dark(rgba(91,192,222,.22),rgba(91,192,222,.20)),transparent 70%),radial-gradient(ellipse 70% 40% at 100% 100%,light-dark(rgba(217,119,6,.16),rgba(217,119,6,.18)),transparent 70%),radial-gradient(ellipse 60% 35% at 100% 30%,light-dark(rgba(244,214,176,.5),rgba(58,80,107,.35)),transparent 70%),var(--bg)!important;background-attachment:scroll!important;background-repeat:no-repeat!important;color:var(--ink)}
 /* kartalar — shisha */
-.card,.pg2,.dl2,.ex2,.all2,.qt6,.pr,.row,.bcard,.bk2,.bt3,.st,.stat,.tile{background:var(--card);border:1px solid var(--line)!important;-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.card,.pg2,.dl2,.ex2,.all2,.qt6,.pr,.row,.bcard,.bk2,.bt3,.st,.stat,.tile{background:var(--card);border:1px solid var(--line)!important}
 /* tugmalar */
 .btn{position:relative;overflow:hidden;transition:transform .18s var(--spring),box-shadow .2s,filter .2s}
 .btn:not(.ghost):not(.sec):not(.lite){background:var(--grad)!important;color:#0B132B!important;border:0!important;box-shadow:0 12px 30px -14px rgba(217,119,6,.7)}
@@ -795,7 +795,7 @@ body{background:radial-gradient(ellipse 80% 45% at 0% 0%,light-dark(rgba(91,192,
 .tbb:active,.tav:active,.iconbtn:active{transform:scale(.9)}
 .tbrand .mk{background:var(--grad)!important}.tbrand .mk::before{color:#0B132B!important}
 /* pastki menyu — shisha, ko'tariluvchi pufak */
-nav.tabs{left:12px!important;right:12px!important;bottom:calc(10px + env(safe-area-inset-bottom))!important;padding:8px 6px!important;border-radius:26px;border:1px solid rgba(91,192,222,.22)!important;background:light-dark(rgba(28,37,65,.92),rgba(28,37,65,.72))!important;-webkit-backdrop-filter:blur(20px) saturate(1.4);backdrop-filter:blur(20px) saturate(1.4);box-shadow:0 20px 50px -20px rgba(0,0,0,.6);overflow:visible}
+nav.tabs{left:12px!important;right:12px!important;bottom:calc(10px + env(safe-area-inset-bottom))!important;padding:8px 6px!important;border-radius:26px;border:1px solid rgba(91,192,222,.22)!important;background:light-dark(#1C2541,#1C2541)!important;box-shadow:0 20px 50px -20px rgba(0,0,0,.6);overflow:visible}
 nav.tabs .brand{display:none!important}
 nav.tabs button{position:relative;z-index:1;color:#9DB0C9!important;min-height:50px!important;font-size:11.5px!important;gap:2px!important;background:none!important}
 nav.tabs button .ic{width:44px;height:30px;background:none!important;box-shadow:none!important;transition:transform .45s var(--spring),color .3s}
@@ -833,7 +833,7 @@ main.anim .hm2>*:nth-child(n+7){animation-delay:.3s}
 .pr2{background:linear-gradient(120deg,#1C2541,#3A506B 60%,#D97706)!important;color:#F7F1E8!important}.pr2 small{color:#F4D6B0!important}.pr2 .btn{background:#F4D6B0!important;color:#0B132B!important}
 .qt6{transition:transform .25s var(--spring),border-color .2s}.qt6:active{transform:scale(.95)}
 .qt6 .qi{color:#fff}.qt6.k1 .qi{background:linear-gradient(135deg,#3A506B,#1C2541)}.qt6.k2 .qi{background:linear-gradient(135deg,#D97706,#b45309)}.qt6.k3 .qi{background:linear-gradient(135deg,#5BC0DE,#3A506B)}.qt6.k4 .qi{background:linear-gradient(135deg,#F4D6B0,#D97706);color:#0B132B}.qt6.k5 .qi{background:linear-gradient(135deg,#1C2541,#0B132B);color:#F4D6B0}.qt6.k6 .qi{background:linear-gradient(135deg,#5BC0DE,#F4D6B0);color:#0B132B}
-.qt6 .nb{background:var(--amber)!important;animation:pulse 2s infinite}
+.qt6 .nb{background:var(--amber)!important}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(217,119,6,.55)}50%{box-shadow:0 0 0 6px rgba(217,119,6,0)}}
 .hero{background:radial-gradient(ellipse 90% 60% at 10% 0%,rgba(91,192,222,.35),transparent 70%),radial-gradient(ellipse 80% 60% at 100% 100%,rgba(217,119,6,.35),transparent 70%),#0B132B!important;border:1px solid rgba(91,192,222,.2)!important;color:#F7F1E8!important}
 /* savollar */
@@ -850,7 +850,7 @@ main.anim .hm2>*:nth-child(n+7){animation-delay:.3s}
 .sw{background:var(--soft)!important;border:1px solid var(--line)}.sw::after{transition:transform .4s var(--spring),width .2s!important}
 .sw.on{background:linear-gradient(90deg,#5BC0DE,#3A506B)!important}
 /* bildirishnoma */
-.toast{top:calc(14px + env(safe-area-inset-top))!important;bottom:auto!important;background:rgba(28,37,65,.94)!important;color:#F7F1E8!important;border:1px solid rgba(91,192,222,.3);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);border-radius:99px!important;padding:11px 18px 11px 14px!important;display:flex;gap:9px;align-items:center;box-shadow:0 16px 40px -16px rgba(0,0,0,.6);animation:toastIn .5s var(--spring)}
+.toast{top:calc(14px + env(safe-area-inset-top))!important;bottom:auto!important;background:rgba(28,37,65,.94)!important;color:#F7F1E8!important;border:1px solid rgba(91,192,222,.3);border-radius:99px!important;padding:11px 18px 11px 14px!important;display:flex;gap:9px;align-items:center;box-shadow:0 16px 40px -16px rgba(0,0,0,.6);animation:toastIn .5s var(--spring)}
 .toast::before{content:"";width:9px;height:9px;flex:none;border-radius:50%;background:var(--sky);box-shadow:0 0 0 4px rgba(91,192,222,.2)}
 @keyframes toastIn{from{transform:translate(-50%,-30px) scale(.9);opacity:0}}
 /* oyna (sheet) */
@@ -876,7 +876,7 @@ main.anim .hm2>*:nth-child(n+7){animation-delay:.3s}
 .steps b{width:20px;height:20px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.08);font-size:11px}
 .steps .on{color:#F7F1E8}.steps .on b{background:var(--grad);color:#0B132B}
 .steps i{flex:1;height:2px;border-radius:2px;background:rgba(255,255,255,.1);position:relative;overflow:hidden}.steps i::after{content:"";position:absolute;inset:0;background:var(--grad);transform:scaleX(var(--s,0));transform-origin:left;transition:transform .6s var(--ease-out)}
-.acard{background:linear-gradient(160deg,rgba(28,37,65,.85),rgba(11,19,43,.85));border:1px solid rgba(91,192,222,.2);border-radius:26px;padding:20px 18px;-webkit-backdrop-filter:blur(20px);backdrop-filter:blur(20px);box-shadow:0 30px 70px -30px rgba(0,0,0,.8);animation:cardIn .6s var(--ease-out) backwards}
+.acard{background:linear-gradient(160deg,rgba(28,37,65,.85),rgba(11,19,43,.85));border:1px solid rgba(91,192,222,.2);border-radius:26px;padding:20px 18px;box-shadow:0 30px 70px -30px rgba(0,0,0,.8);animation:cardIn .6s var(--ease-out) backwards}
 @keyframes cardIn{from{opacity:0;transform:translateY(24px) scale(.97)}}
 .acard.shake{animation:shake .45s}
 .alogo{width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--grad);color:#0B132B;margin-bottom:14px;box-shadow:0 10px 24px -8px rgba(217,119,6,.6)}.alogo svg{width:22px;height:22px}
@@ -919,13 +919,19 @@ main.anim .hm2>*:nth-child(n+7){animation-delay:.3s}
 .steps span{display:flex;align-items:center;gap:6px;white-space:nowrap}
 .sheet .sec13{grid-template-columns:repeat(2,1fr)!important}
 
+/* v59: tezlik — og'ir effektlar o'chirildi */
+*{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.tbar{background:var(--bg)!important}
+.auth::before,.auth::after{animation:none!important;will-change:auto}
+@media(min-width:760px){.nyb{max-width:980px;margin-left:auto!important;margin-right:auto!important}}
+
 </style>
 </head>
 <body>
 <div id="root"><p style="padding:24px">Yuklanmoqda…</p></div>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
-<script src="bank.js?v=58"></script>
-<script src="data.js?v=58"></script>
-<script src="app.js?v=58"></script>
+<script src="bank.js?v=59"></script>
+<script src="data.js?v=59"></script>
+<script src="app.js?v=59"></script>
 </body>
 </html>
