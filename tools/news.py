@@ -41,26 +41,26 @@ PROMOS = [
 ]
 
 LIFE = [
-    ("❄️ Qishda mashinani qanday qizdirish kerak?", ["Dvigatelni 1–2 daqiqa ishlatib, keyin sekin yo'lga chiqing", "Uzoq joyida qizdirish yoqilg'ini behuda yoqadi", "Birinchi kilometrlarda keskin gaz bermang"]),
-    ("🛞 Shina bosimini oyiga bir marta tekshiring", ["Past bosim yoqilg'i sarfini oshiradi", "Shina tez yeyiladi, boshqaruv yomonlashadi", "Me'yor odatda haydovchi eshigi ochilgan joyda yozilgan"]),
-    ("⛽ Yoqilg'ini tejashning oddiy usullari", ["Keskin tezlanish va tormozdan qoching", "Bagajdagi keraksiz yukni olib tashlang", "Shina bosimini me'yorda saqlang"]),
-    ("📵 Rulda telefon — eng xavfli odat", ["Bir necha soniya ekranga qarash — ko'r-ko'rona o'nlab metr yurish", "Muhim qo'ng'iroq bo'lsa — to'xtab gaplashing", "Navigatorni yo'lga chiqishdan oldin sozlang"]),
-    ("😴 Uzoq yo'lda charchoqni yengish", ["Har 2 soatda to'xtab, 10–15 daqiqa dam oling", "Esnash va ko'z og'irlashishi — to'xtash vaqti", "Kofe qisqa yordam beradi, uyquni almashtirmaydi"]),
-    ("👶 Bola xavfsizligi: avtokreslo shart", ["Bolani hech qachon qo'lda ushlab o'tirmang", "Kreslo yoshiga va vazniga mos bo'lsin", "Old o'rindiqda xavfsizlik yostig'i bolaga xavfli bo'lishi mumkin"]),
-    ("🔒 Orqa o'rindiqda ham kamar taqing", ["Avariyada kamarsiz yo'lovchi oldingilarga zarba beradi", "Kamar hayotni saqlab qolishning eng oddiy usuli", "Qisqa masofada ham taqish odatini qiling"]),
-    ("🌫 Tumanda qanday haydash kerak?", ["Tezlikni sezilarli pasaytiring", "Yaqin chiroq va tuman chiroqlarini yoqing", "Uzoq chiroq tumanda ko'rinishni yomonlashtiradi"]),
-    ("🧯 Mashinangizda shular bormi?", ["Aptechka — dorilar muddatini tekshiring", "O't o'chirgich va avariya to'xtash belgisi", "Qishda — qo'lqop, cho'tka va muz qirg'ich"]),
-    ("🚶 Piyodalar o'tish joyiga yaqinlashganda", ["Tezlikni oldindan pasaytiring", "Qo'shni qatordagi mashina to'xtasa — sabab bo'lishi mumkin", "Kechqurun qorong'i kiyimdagi piyodani kech ko'rasiz"]),
-    ("🌧 Yomg'irdan keyingi birinchi soat eng sirpanchiq", ["Yo'ldagi chang va moy suv bilan aralashadi", "Masofani odatdagidan kattaroq tuting", "Keskin burilish va tormozdan saqlaning"]),
-    ("🧊 Muzli yo'lda tormoz qanday bosiladi?", ["Pedalni silliq va oldindan bosing", "Burilishdan oldin tezlikni kamaytiring", "Masofani bir necha baravar uzaytiring"]),
-    ("🔋 Akkumulyator qishda tez o'tiradi", ["Qisqa yurishlarda u to'liq zaryadlanmaydi", "Mashinani uzoq qoldirsangiz — vaqti-vaqti bilan yurgizing", "Klemmalar toza va mahkam bo'lsin"]),
-    ("🪟 Oyna yuvish suyuqligini qishga almashtiring", ["Oddiy suv muzlab, idishni yorib yuborishi mumkin", "Qishki suyuqlik oynani tez tozalaydi", "Cho'tkalar (dvorniklar) holatini ham tekshiring"]),
-    ("🚗 Oldingi mashinagacha masofa — sizning vaqtingiz", ["Masofa kichik bo'lsa, to'xtashga ulgurmaysiz", "Tezlik oshgani sari masofa ham oshishi kerak", "Yomon ob-havoda masofani ikki baravar oshiring"]),
-    ("🍷 Ichib rulga o'tirmang — hatto «ozgina» ham", ["Reaksiya sekinlashadi, xavf noto'g'ri baholanadi", "Taksi yoki hushyor haydovchi — eng to'g'ri tanlov", "Ertalab ham organizmda alkogol qolishi mumkin"]),
-    ("🅿️ To'g'ri to'xtab turish — qo'shnilarga hurmat", ["Darvoza va chiqish yo'lini to'smang", "Piyodalar yo'lagida to'xtamang", "Avariya chiroqlari to'xtab turishga ruxsat bermaydi"]),
-    ("🛣 Uzoq safarga chiqishdan oldin tekshiring", ["Shinalar, moy va sovutish suyuqligi", "Chiroqlar va tormoz", "Hujjatlar va zaxira g'ildirak"]),
-    ("👀 Ko'zgularni to'g'ri sozlang", ["Yon ko'zguda o'z mashinangiz kam ko'rinsin", "«O'lik zona»ni yelka orqali tekshiring", "Qator almashishdan oldin har doim qarang"]),
-    ("🚦 Sariq chiroq — tezlash emas, to'xtashga tayyorlanish", ["Xavfsiz to'xtay olsangiz — to'xtang", "Chorrahada sariqqa «ulgurish» avariyalarning ko'p sababi", "Svetofor oldidan tezlikni oldindan pasaytiring"]),
+    ("❄️ Qishda mashinani qanday qizdirish kerak?", ["Dvigatelni 1–2 daqiqa ishlatib, keyin sekin yo'lga chiqing", "Uzoq joyida qizdirish yoqilg'ini behuda yoqadi", "Birinchi kilometrlarda keskin gaz bermang"], "a modern car parked on a snowy street in Tashkent at early morning, exhaust steam, warm headlights, winter atmosphere"),
+    ("🛞 Shina bosimini oyiga bir marta tekshiring", ["Past bosim yoqilg'i sarfini oshiradi", "Shina tez yeyiladi, boshqaruv yomonlashadi", "Me'yor odatda haydovchi eshigi ochilgan joyda yozilgan"], "close-up of a person checking car tire pressure with a gauge at a gas station, daylight"),
+    ("⛽ Yoqilg'ini tejashning oddiy usullari", ["Keskin tezlanish va tormozdan qoching", "Bagajdagi keraksiz yukni olib tashlang", "Shina bosimini me'yorda saqlang"], "car refueling at a modern gas station at sunset, fuel nozzle, clean composition"),
+    ("📵 Rulda telefon — eng xavfli odat", ["Bir necha soniya ekranga qarash — ko'r-ko'rona o'nlab metr yurish", "Muhim qo'ng'iroq bo'lsa — to'xtab gaplashing", "Navigatorni yo'lga chiqishdan oldin sozlang"], "driver's hands on steering wheel with a smartphone glowing on the passenger seat, inside a car at dusk, moody"),
+    ("😴 Uzoq yo'lda charchoqni yengish", ["Har 2 soatda to'xtab, 10–15 daqiqa dam oling", "Esnash va ko'z og'irlashishi — to'xtash vaqti", "Kofe qisqa yordam beradi, uyquni almashtirmaydi"], "long empty highway through Uzbekistan steppe at sunset, car parked on roadside rest area"),
+    ("👶 Bola xavfsizligi: avtokreslo shart", ["Bolani hech qachon qo'lda ushlab o'tirmang", "Kreslo yoshiga va vazniga mos bo'lsin", "Old o'rindiqda xavfsizlik yostig'i bolaga xavfli bo'lishi mumkin"], "happy child safely buckled in a child car seat in the back of a car, soft daylight"),
+    ("🔒 Orqa o'rindiqda ham kamar taqing", ["Avariyada kamarsiz yo'lovchi oldingilarga zarba beradi", "Kamar hayotni saqlab qolishning eng oddiy usuli", "Qisqa masofada ham taqish odatini qiling"], "passenger fastening seat belt in the back seat of a car, close-up, soft light"),
+    ("🌫 Tumanda qanday haydash kerak?", ["Tezlikni sezilarli pasaytiring", "Yaqin chiroq va tuman chiroqlarini yoqing", "Uzoq chiroq tumanda ko'rinishni yomonlashtiradi"], "car with low beam headlights driving on a foggy road at dawn, cinematic"),
+    ("🧯 Mashinangizda shular bormi?", ["Aptechka — dorilar muddatini tekshiring", "O't o'chirgich va avariya to'xtash belgisi", "Qishda — qo'lqop, cho'tka va muz qirg'ich"], "car trunk open with first aid kit, fire extinguisher and warning triangle neatly arranged"),
+    ("🚶 Piyodalar o'tish joyiga yaqinlashganda", ["Tezlikni oldindan pasaytiring", "Qo'shni qatordagi mashina to'xtasa — sabab bo'lishi mumkin", "Kechqurun qorong'i kiyimdagi piyodani kech ko'rasiz"], "pedestrian crosswalk in a city at evening, a car stopping to let people cross, warm street lights"),
+    ("🌧 Yomg'irdan keyingi birinchi soat eng sirpanchiq", ["Yo'ldagi chang va moy suv bilan aralashadi", "Masofani odatdagidan kattaroq tuting", "Keskin burilish va tormozdan saqlaning"], "wet city road after rain with reflections of car lights, evening, cinematic"),
+    ("🧊 Muzli yo'lda tormoz qanday bosiladi?", ["Pedalni silliq va oldindan bosing", "Burilishdan oldin tezlikni kamaytiring", "Masofani bir necha baravar uzaytiring"], "car driving carefully on an icy winter road, frost on trees, cold blue tones"),
+    ("🔋 Akkumulyator qishda tez o'tiradi", ["Qisqa yurishlarda u to'liq zaryadlanmaydi", "Mashinani uzoq qoldirsangiz — vaqti-vaqti bilan yurgizing", "Klemmalar toza va mahkam bo'lsin"], "open car hood in winter showing car battery, mechanic hands with gloves"),
+    ("🪟 Oyna yuvish suyuqligini qishga almashtiring", ["Oddiy suv muzlab, idishni yorib yuborishi mumkin", "Qishki suyuqlik oynani tez tozalaydi", "Cho'tkalar (dvorniklar) holatini ham tekshiring"], "car windshield wipers clearing snow and washer fluid spray, winter morning"),
+    ("🚗 Oldingi mashinagacha masofa — sizning vaqtingiz", ["Masofa kichik bo'lsa, to'xtashga ulgurmaysiz", "Tezlik oshgani sari masofa ham oshishi kerak", "Yomon ob-havoda masofani ikki baravar oshiring"], "two cars on a highway keeping safe distance, aerial view, daylight"),
+    ("🍷 Ichib rulga o'tirmang — hatto «ozgina» ham", ["Reaksiya sekinlashadi, xavf noto'g'ri baholanadi", "Taksi yoki hushyor haydovchi — eng to'g'ri tanlov", "Ertalab ham organizmda alkogol qolishi mumkin"], "car keys on a table next to a glass of water, blurred city lights at night in background"),
+    ("🅿️ To'g'ri to'xtab turish — qo'shnilarga hurmat", ["Darvoza va chiqish yo'lini to'smang", "Piyodalar yo'lagida to'xtamang", "Avariya chiroqlari to'xtab turishga ruxsat bermaydi"], "neatly parked cars along a residential street in Tashkent, sunny day"),
+    ("🛣 Uzoq safarga chiqishdan oldin tekshiring", ["Shinalar, moy va sovutish suyuqligi", "Chiroqlar va tormoz", "Hujjatlar va zaxira g'ildirak"], "family car ready for a road trip, open trunk with luggage, mountain road in Uzbekistan"),
+    ("👀 Ko'zgularni to'g'ri sozlang", ["Yon ko'zguda o'z mashinangiz kam ko'rinsin", "«O'lik zona»ni yelka orqali tekshiring", "Qator almashishdan oldin har doim qarang"], "car side mirror reflecting the road and another car, close-up, daylight"),
+    ("🚦 Sariq chiroq — tezlash emas, to'xtashga tayyorlanish", ["Xavfsiz to'xtay olsangiz — to'xtang", "Chorrahada sariqqa «ulgurish» avariyalarning ko'p sababi", "Svetofor oldidan tezlikni oldindan pasaytiring"], "traffic light showing yellow at a city intersection at dusk, cars waiting"),
 ]
 
 
@@ -233,6 +233,106 @@ def card(tag: str, title: str, sub: str = "", pic: Path | None = None) -> bytes:
     return buf.getvalue()
 
 
+# ---------- rasm: AI generatsiya (OpenAI kaliti bo'lsa) yoki Pollinations (bepul) ----------
+STYLE = ", photorealistic, high detail, natural colors, no text, no letters, no logos, no watermark"
+
+
+def _photo(prompt: str):
+    if not prompt:
+        return None
+    import requests
+    from PIL import Image
+    prompt = _clean(prompt, 300) + STYLE
+    okey = _env("OPENAI_API_KEY")
+    if okey:
+        try:
+            r = requests.post("https://api.openai.com/v1/images/generations", timeout=120,
+                              headers={"Authorization": "Bearer " + okey},
+                              json={"model": "gpt-image-1", "prompt": prompt, "size": "1024x1024", "n": 1})
+            if r.status_code == 200:
+                import base64
+                b = base64.b64decode(r.json()["data"][0]["b64_json"])
+                Image.open(io.BytesIO(b)).verify()
+                return b
+            log.warning("openai img %s", r.status_code)
+        except Exception:
+            log.exception("openai img")
+    from urllib.parse import quote
+    for attempt in range(2):
+        try:
+            r = requests.get("https://image.pollinations.ai/prompt/" + quote(prompt), timeout=120,
+                             params={"width": 1080, "height": 1080, "nologo": "true", "seed": random.randint(1, 10 ** 6), "model": "flux"})
+            if r.status_code == 200 and r.headers.get("content-type", "").startswith("image"):
+                im = Image.open(io.BytesIO(r.content))
+                if im.width >= 512:
+                    return r.content
+            log.warning("pollinations %s", r.status_code)
+        except Exception:
+            log.exception("pollinations")
+        time.sleep(5)
+    return None
+
+
+def photo_card(tag: str, title: str, sub: str, raw: bytes) -> bytes:
+    from PIL import Image, ImageDraw
+    W = H = 1080
+    bg = Image.open(io.BytesIO(raw)).convert("RGB")
+    s = max(W / bg.width, H / bg.height)
+    bg = bg.resize((int(bg.width * s) + 1, int(bg.height * s) + 1))
+    bg = bg.crop(((bg.width - W) // 2, (bg.height - H) // 2, (bg.width - W) // 2 + W, (bg.height - H) // 2 + H))
+    # pastdan to'q navy gradient — matn o'qilishi uchun
+    grad = Image.new("L", (1, H))
+    for y in range(H):
+        t = max(0.0, (y - H * 0.38) / (H * 0.62))
+        grad.putpixel((0, y), int(255 * min(1, t * 1.15)))
+    grad = grad.resize((W, H))
+    top = Image.new("L", (1, H))
+    for y in range(H):
+        top.putpixel((0, y), int(150 * max(0, 1 - y / 220)))
+    top = top.resize((W, H))
+    navy = Image.new("RGB", (W, H), "#0B132B")
+    im = Image.composite(navy, bg, grad)
+    im = Image.composite(navy, im, top)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((60, 60, 124, 124), 18, fill="#F4D6B0")
+    d.text((92, 92), "P", font=_font("x", 40), fill="#0B132B", anchor="mm")
+    d.text((142, 92), "PRAVA.GO", font=_font("x", 34), fill="#F7F1E8", anchor="lm")
+    f_tag = _font("s", 26)
+    tw = d.textlength(tag, font=f_tag)
+    d.rounded_rectangle((W - 60 - tw - 44, 66, W - 60, 118), 26, fill="#5BC0DE")
+    d.text((W - 60 - (tw + 44) / 2, 92), tag, font=f_tag, fill="#0B132B", anchor="mm")
+    f_t = _font("x", 60)
+    lines = _wrap(d, title, f_t, W - 120)[:3]
+    f_s = _font("m", 32)
+    sl = _wrap(d, sub, f_s, W - 120)[:2] if sub else []
+    lh = f_t.size + 12
+    y = H - 150 - len(lines) * lh - (len(sl) * 44 + 16 if sl else 0)
+    for i, ln in enumerate(lines):
+        d.text((60, y + i * lh), ln, font=f_t, fill="#F7F1E8")
+    y += len(lines) * lh + 16
+    for i, ln in enumerate(sl):
+        d.text((60, y + i * 44), ln, font=f_s, fill="#D6E2EF")
+    for x in range(60, W - 60):
+        t = (x - 60) / (W - 120)
+        c = tuple(int(a + (b - a) * t) for a, b in zip((91, 192, 222), (217, 119, 6)))
+        d.line((x, H - 120, x, H - 114), fill=c)
+    d.text((60, H - 72), BOT_USER, font=_font("s", 30), fill="#F4D6B0", anchor="lm")
+    d.text((W - 60, H - 72), "t.me/PravaPro_Uz", font=_font("m", 28), fill="#C9D6E6", anchor="rm")
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=88)
+    return buf.getvalue()
+
+
+def smart_card(tag, title, sub, prompt):
+    raw = _photo(prompt)
+    if raw:
+        try:
+            return photo_card(tag, title, sub, raw)
+        except Exception:
+            log.exception("photo_card")
+    return card(tag, title, sub)
+
+
 # ---------- kontent ----------
 def _questions():
     import bot
@@ -297,12 +397,12 @@ def make_tip(better=False):
 def make_life(better=False):
     used = [r["ref"] for r in db.q("SELECT ref FROM news WHERE kind='life' ORDER BY id DESC LIMIT 15")]
     pool = [x for x in LIFE if x[0] not in used] or LIFE
-    t, pts = random.choice(pool)
+    t, pts, iprompt = random.choice(pool)
     prompt = ("Sen o'zbek tilidagi avto Telegram kanali muharririsan. O'quvchilar — oddiy kattalar, ko'pi haydovchilik bilan "
               "qiziqmaydi. Quyidagi mavzuda ularni qiziqtiradigan, hayotda foydali, juda qisqa post yoz. Qo'rqitma, ma'ruza o'qima, "
               "do'stona va jonli yoz. Aniq jarima summalari, qonun moddalari yoki statistik raqamlarni to'qima. Lotin yozuvida. JSON: "
               '{"title":"emoji bilan boshlanuvchi qiziq sarlavha (5-9 so\'z)","points":["2-3 ta qisqa band, har biri 14 so\'zgacha"],'
-              '"hook":"bitta qisqa jonli gap yoki savol, o\'quvchini o\'ylatadigan"}'
+              '"hook":"bitta qisqa jonli gap yoki savol, o\'quvchini o\'ylatadigan","image_prompt":"post uchun fotosurat tavsifi INGLIZ tilida, matnsiz, O\'zbekiston muhiti"}'
               + ("\nOldingi variant yoqmadi — boshqacha, qiziqroq yondashuv bilan yoz." if better else "")
               + f"\n\nMavzu: {t}\nAsosiy fikrlar: " + "; ".join(pts))
     j = _json(_gem(prompt, temp=0.95 if better else 0.8)[0]) or {}
@@ -312,7 +412,7 @@ def make_life(better=False):
     cap = (f"<b>{e(title)}</b>\n\n" + (f"{e(hook)}\n\n" if hook else "") + "<blockquote>"
            + "\n".join(f"✔️ {e(_clean(p, 150))}" for p in p2) + "</blockquote>"
            + f"\n\n🚗 Foydali bo'lsa — yaqinlaringizga ulashing\n📲 {BOT_USER}")
-    img = card("FOYDALI", re.sub(r"^\W+\s*", "", title), _clean(p2[0], 110))
+    img = smart_card("FOYDALI", re.sub(r"^\W+\s*", "", title), "", iprompt if not better else (j.get("image_prompt") or iprompt))
     return "life", cap, img, t
 
 
@@ -337,7 +437,7 @@ def make_news(better=False):
         return None
     cap = (f"<b>{e(title)}</b>\n\n{e(_clean(j.get('summary'), 320))}\n\n🔗 <a href=\"{e(url)}\">Manba</a>"
            f"\n\n🚗 Imtihonga tayyorlaning: {BOT_USER}")
-    img = card("YANGILIK", _clean(j.get("image_text") or title, 70))
+    img = smart_card("YANGILIK", _clean(j.get("image_text") or title, 70), "", "busy modern road in Tashkent with traffic and city skyline, editorial news photo")
     return "news", cap, img, title
 
 
@@ -347,7 +447,7 @@ def make_promo(better=False):
     t, pts = random.choice(pool)
     cap = (f"<b>{e(t)}</b>\n\n<blockquote>" + "\n".join(f"✔️ {e(p)}" for p in pts) + "</blockquote>"
            f"\n\nBepul boshlang 👉 {BOT_USER}")
-    img = card("PRAVA.GO BOT", re.sub(r"^\W+\s*", "", t), " · ".join(pts[:2]))
+    img = smart_card("PRAVA.GO BOT", re.sub(r"^\W+\s*", "", t), "", "young Uzbek driver smiling while studying driving theory on a smartphone inside a car, warm light, shallow depth of field")
     return "promo", cap, img, t
 
 
