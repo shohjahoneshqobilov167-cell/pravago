@@ -89,15 +89,15 @@ def _init():
 
 
 def _gem(prompt: str, search: bool = False, temp: float = 0.8) -> tuple[str, list]:
-    key = _env("GEMINI_API_KEY")
-    if not key:
+    keys = [k for k in (_env("GEMINI_API_KEY"), _env("GEMINI_API_KEY2")) if k]
+    if not keys:
         return "", []
     import requests
     body = {"contents": [{"role": "user", "parts": [{"text": prompt}]}],
             "generationConfig": {"temperature": temp, "maxOutputTokens": 700}}
     if search:
         body["tools"] = [{"google_search": {}}]
-    for m in ("gemini-flash-lite-latest", "gemini-flash-latest"):
+    for key, m in [(k, m) for k in keys for m in ("gemini-flash-lite-latest", "gemini-flash-latest")]:
         try:
             r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
                               params={"key": key}, json=body, timeout=40)

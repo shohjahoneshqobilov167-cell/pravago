@@ -6,6 +6,7 @@ import os, re, json, time, base64, hashlib, threading, requests
 BASE = os.path.dirname(os.path.abspath(__file__))
 ENV = dict(re.findall(r"^(\w+)=(.*)$", open(os.path.join(BASE, ".env")).read(), re.M))
 KEY = ENV.get("GEMINI_API_KEY", "").strip().strip('"')
+KEYS = [k for k in (KEY, ENV.get("GEMINI_API_KEY2", "").strip().strip('"')) if k]
 MODEL = ENV.get("GEMINI_MODEL", "gemini-flash-latest").strip().strip('"') or "gemini-flash-latest"
 TTS = ENV.get("GEMINI_TTS_MODEL", "gemini-2.5-flash-preview-tts").strip().strip('"')
 OUT = os.path.join(BASE, "site", "img", "ai"); os.makedirs(OUT, exist_ok=True)
@@ -31,8 +32,11 @@ def gem(model, parts, sys_text=None, cfg=None, max_tokens=2500):
     if sys_text:
         body["systemInstruction"] = {"parts": [{"text": sys_text}]}
     body["generationConfig"] = cfg or {"maxOutputTokens": max_tokens, "temperature": 0.4}
-    r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                      json=body, headers={"x-goog-api-key": KEY}, timeout=180)
+    for k in KEYS:  # kvota tugasa — ikkinchi kalit
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                          json=body, headers={"x-goog-api-key": k}, timeout=180)
+        if r.status_code != 429:
+            break
     if r.status_code != 200:
         raise RuntimeError(f"{model} {r.status_code} {r.text[:120]}")
     return r.json()

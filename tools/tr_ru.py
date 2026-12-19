@@ -26,7 +26,7 @@ def env(k):
     return ""
 
 
-KEY = env("GEMINI_API_KEY")
+KEYS = [k for k in (env("GEMINI_API_KEY"), env("GEMINI_API_KEY2")) if k]
 MODELS = ["gemini-flash-lite-latest", "gemini-flash-latest"]
 PROMPT = ("Ты профессиональный переводчик. Переведи с узбекского (латиница) на русский язык тексты экзамена на "
           "водительские права Узбекистана (ПДД). Используй официальную терминологию ПДД на русском "
@@ -44,9 +44,9 @@ def call(batch):
     body = {"contents": [{"role": "user", "parts": [{"text": PROMPT + json.dumps(batch, ensure_ascii=False)}]}],
             "generationConfig": {"temperature": 0.2, "responseMimeType": "application/json", "maxOutputTokens": 8192}}
     last = None
-    for m in MODELS:
+    for k, m in [(k, m) for k in KEYS for m in MODELS]:
         r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent",
-                          params={"key": KEY}, json=body, timeout=120)
+                          params={"key": k}, json=body, timeout=120)
         if r.status_code == 200:
             j = r.json()
             txt = "".join(p.get("text", "") for p in j["candidates"][0]["content"]["parts"])
