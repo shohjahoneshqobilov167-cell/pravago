@@ -145,6 +145,20 @@ PH = {
     "🔁 Xatolarim": "🔁 Мои ошибки", "🎬 Video darslar": "🎬 Видеоуроки", "⚙️ Sozlamalar": "⚙️ Настройки",
     "💎 PRO —": "💎 PRO —", "👑 VIP —": "👑 VIP —", " so'm": " сум",
     # kunlik eslatma (send_daily)
+    "☀️ Assalomu alaykum": "☀️ Здравствуйте",
+    "!\nBugungi <b>": "!\nСегодня готовы <b>",
+    "</b> ta yangi savol va ": "</b> новых вопросов и ",
+    " ta belgi tayyor.": " знаков.",
+    "📅 Imtihongacha <b>": "📅 До экзамена <b>",
+    "</b> kun qoldi — rejadan qolmang!": "</b> дн. — не отставайте от плана!",
+    "🎯 Savollarni boshlash": "🎯 Начать вопросы",
+    "• PRO va VIP 30 kunga beriladi, avtomatik yechib olinmaydi.": "• PRO и VIP выдаются на 30 дней, автосписания нет.",
+    "• To'lov Telegram orqali Payme yoki Click'da amalga oshiriladi; karta ma'lumotlari botga berilmaydi.": "• Оплата через Telegram в Payme или Click; данные карты боту не передаются.",
+    "• Tarif to'lov tasdiqlangan zahoti ochiladi.": "• Тариф открывается сразу после подтверждения оплаты.",
+    "• Muammo bo'lsa /paysupport orqali murojaat qiling.": "• Если возникла проблема — пишите /paysupport.",
+    "• Savollar Yo'l harakati qoidalari asosida o'quv maqsadida tuzilgan.": "• Вопросы составлены на основе ПДД в учебных целях.",
+    "Endi istalgan qurilmada saytga kira olasiz:": "Теперь можно входить на сайт с любого устройства:",
+    "Tilni tanlang": "Выберите язык",
     "Bugungi savollar tayyor": "Сегодняшние вопросы готовы", "Imtihongacha ": "До экзамена ",
 }
 _PH = sorted(PH.items(), key=lambda kv: -len(kv[0]))
@@ -234,6 +248,9 @@ def call(method, files=None, **kw):
     uid = kw.get("chat_id")
     if method == "answerCallbackQuery":
         uid = getattr(_local, "uid", None)
+    mk = json.dumps(kw.get("reply_markup") or "")
+    if '"nw:' in mk:  # kanal qoralamalari — o'zbekcha qoladi
+        uid = None
     if uid is not None and not (isinstance(uid, str) and uid.startswith("@")) and lang_of(uid) == "ru":
         for k in ("text", "caption"):
             if k in kw:
