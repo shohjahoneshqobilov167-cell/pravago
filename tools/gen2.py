@@ -78,7 +78,36 @@ def make_text(j):
     raise RuntimeError(f"text: {last}")
 
 
+AZ_KEY = ENV.get("AZURE_SPEECH_KEY", "").strip().strip('"')
+AZ_REG = ENV.get("AZURE_SPEECH_REGION", "").strip().strip('"')
+AZ_VOICE = ENV.get("AZURE_SPEECH_VOICE", "uz-UZ-MadinaNeural").strip().strip('"')
+AZ_LOCK = threading.Lock(); AZ_LAST = [0.0]
+
+
+def azure_mp3(t):
+    """Microsoft Azure o'zbekcha neyron ovoz (tekin F0: 20 so'rov/daqiqa)."""
+    from xml.sax.saxutils import escape
+    with AZ_LOCK:
+        w = 3.2 - (time.time() - AZ_LAST[0])
+        if w > 0:
+            time.sleep(w)
+        AZ_LAST[0] = time.time()
+    ssml = (f"<speak version='1.0' xml:lang='uz-UZ'><voice name='{AZ_VOICE}'>"
+            f"<prosody rate='-4%'>{escape(t[:2500])}</prosody></voice></speak>")
+    r = requests.post(f"https://{AZ_REG}.tts.speech.microsoft.com/cognitiveservices/v1", data=ssml.encode("utf-8"),
+                      headers={"Ocp-Apim-Subscription-Key": AZ_KEY, "Content-Type": "application/ssml+xml",
+                               "X-Microsoft-OutputFormat": "audio-24khz-48kbitrate-mono-mp3", "User-Agent": "pravago"}, timeout=120)
+    if r.status_code != 200 or len(r.content) < 1000:
+        raise RuntimeError(f"azure {r.status_code} {r.text[:120]}")
+    return r.content
+
+
 def make_audio(k, t):
+    if AZ_KEY and AZ_REG:
+        name = hashlib.sha1(k.encode()).hexdigest()[:16] + ".mp3"
+        with open(os.path.join(OUT, name), "wb") as f:
+            f.write(azure_mp3(t))
+        return "img/ai/" + name
     d = gem(TTS, [{"text": "Quyidagi matnni o'zbek tilida, tushunarli va xotirjam o'qituvchi ovozida o'qi: " + t[:1200]}],
             cfg={"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Kore"}}}})
     pcm = base64.b64decode(d["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
@@ -124,7 +153,7 @@ def run(phase, n):
             except Exception as ex:
                 e = str(ex)
                 print(f"[{phase}.{n}] {i + 1}/{len(JOBS)} {k} XATO {round(time.time() - t0)}s {e[:140]}", flush=True)
-                time.sleep((3600 if phase == 2 else 900) if "429" in e else wait); wait = min(wait * 2, 3600)
+                time.sleep(60 if "azure 429" in e else ((3600 if phase == 2 else 900) if "429" in e else wait)); wait = min(wait * 2, 3600)
 
 
 for phase in (1, 2):
