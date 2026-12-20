@@ -396,6 +396,39 @@ body{background:#0B132B!important;color:#F7F1E8}
 /* v58 */
 .btn,.cta,button.primary,a.btn{transition:transform .2s cubic-bezier(.34,1.56,.64,1)}
 body{background:radial-gradient(ellipse 70% 40% at 0% 0%,rgba(91,192,222,.18),transparent 70%),radial-gradient(ellipse 60% 40% at 100% 60%,rgba(217,119,6,.14),transparent 70%),#0B132B!important}
+
+/* ===== intro: PRAVA·GO shisha belgi animatsiyasi ===== */
+.pgi{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;background:#0B132B;isolation:isolate;padding:96px 16px 72px}
+.pgi::before{content:"";position:absolute;inset:0;z-index:-2;background-image:radial-gradient(rgba(91,192,222,.22) 1px,transparent 1.4px);background-size:28px 28px;-webkit-mask:radial-gradient(ellipse 75% 65% at 50% 50%,#000 30%,transparent 80%);mask:radial-gradient(ellipse 75% 65% at 50% 50%,#000 30%,transparent 80%)}
+.pgi::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 50% 48%,rgba(91,192,222,.20),transparent 40%),radial-gradient(circle at 70% 70%,rgba(217,119,6,.14),transparent 45%)}
+.pgi .hx{position:absolute;left:50%;top:50%;z-index:-1;pointer-events:none;fill:none;stroke:rgba(91,192,222,.18);stroke-width:.6}
+.pgi .hx1{width:min(1150px,150vw);translate:-50% -50%;animation:pgSpin 80s linear infinite}
+.pgi .hx2{width:min(820px,110vw);translate:-50% -50%;stroke:rgba(244,214,176,.12);animation:pgSpin 60s linear infinite reverse}
+@keyframes pgSpin{to{rotate:360deg}}
+.pgi .wm{position:relative;display:flex;align-items:center;justify-content:center;font:800 clamp(56px,15.5vw,230px)/.9 'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-.04em;color:#F7F1E8;user-select:none}
+.pgi .wm span{display:inline-block;animation:pgUp .9s cubic-bezier(.22,1,.36,1) both}
+.pgi .wm span:nth-child(2){animation-delay:.05s}.pgi .wm span:nth-child(3){animation-delay:.1s}.pgi .wm span:nth-child(4){animation-delay:.15s}.pgi .wm span:nth-child(5){animation-delay:.2s}.pgi .wm span:nth-child(7){animation-delay:.3s}.pgi .wm span:nth-child(8){animation-delay:.35s}
+@keyframes pgUp{from{opacity:0;transform:translateY(40%);filter:blur(8px)}}
+.pgi .bd{position:relative;width:1.08em;height:1.08em;margin:0 -.06em;z-index:2;animation:pgIn 1.2s .35s cubic-bezier(.34,1.56,.64,1) both}
+.pgi .bd svg{width:100%;height:100%;overflow:visible;animation:pgFloat 6s 1.6s ease-in-out infinite}
+.pgi .bd .gl{position:absolute;inset:-18%;border-radius:50%;background:radial-gradient(circle,rgba(91,192,222,.55),rgba(244,214,176,.18) 45%,transparent 70%);filter:blur(18px);z-index:-1;animation:pgGlow 4s 1.6s ease-in-out infinite}
+@keyframes pgIn{from{opacity:0;transform:scale(.4) rotate(-30deg);filter:blur(12px)}}
+@keyframes pgFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-4%) rotate(3deg)}}
+@keyframes pgGlow{0%,100%{opacity:.75;transform:scale(1)}50%{opacity:1;transform:scale(1.12)}}
+.pgi .lb{position:absolute;font:600 clamp(10px,1.3vw,15px)/1 'Inter',system-ui,sans-serif;letter-spacing:.14em;color:#C9D6E6;text-transform:uppercase;animation:pgFade 1s .9s both}
+.pgi .lb1{left:0;top:-1.6em}.pgi .lb2{right:0;bottom:-2.2em}
+@keyframes pgFade{from{opacity:0;transform:translateY(8px)}}
+.pgi .in{display:flex;flex-direction:column;align-items:center;gap:clamp(56px,9vh,96px)}
+.pgi .cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;width:min(92vw,520px);animation:pgFade 1s 1.2s both}
+.pgi .cta a{flex:1 1 200px;text-align:center;padding:15px 22px;border-radius:16px;font:700 16px 'Inter',system-ui,sans-serif;text-decoration:none;transition:transform .2s cubic-bezier(.34,1.56,.64,1)}
+.pgi .cta a:active{transform:scale(.96)}
+.pgi .cta .c1{background:linear-gradient(100deg,#5BC0DE,#F4D6B0 52%,#D97706);color:#0B132B;box-shadow:0 14px 34px -14px rgba(217,119,6,.8)}
+.pgi .cta .c2{background:rgba(28,37,65,.8);color:#F7F1E8;border:1px solid rgba(91,192,222,.3)}
+.pgi .sc{position:absolute;left:50%;bottom:8px;translate:-50% 0;width:22px;height:34px;border:2px solid rgba(201,214,230,.35);border-radius:12px;opacity:.6}
+.pgi .sc::after{content:"";position:absolute;left:50%;top:6px;width:4px;height:7px;margin-left:-2px;border-radius:2px;background:#C9D6E6;animation:pgDot 1.8s infinite}
+@keyframes pgDot{0%{opacity:0;transform:translateY(0)}40%{opacity:1}100%{opacity:0;transform:translateY(10px)}}
+@media (max-width:640px){.pgi .lb1{top:-2.4em}.pgi .lb2{bottom:-3em}}
+@media (prefers-reduced-motion:reduce){.pgi *,.pgi *::before,.pgi *::after{animation:none!important}}
 </style>
 </head>
 <body>
@@ -407,6 +440,14 @@ body{background:radial-gradient(ellipse 70% 40% at 0% 0%,rgba(91,192,222,.18),tr
 </div></header>
 
 <main>
+<section class="pgi" aria-label="PRAVA.GO">
+<svg class="hx hx1" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 6 181 53v94l-81 47-81-47V53Z" stroke-linejoin="round"></path></svg>
+<svg class="hx hx2" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 6 181 53v94l-81 47-81-47V53Z" stroke-linejoin="round"></path></svg>
+<div class="in"><h1 class="wm" aria-label="PRAVA.GO"><span class="lb lb1" data-i="pgi1">Haydovchilik imtihoni</span><span>P</span><span>R</span><span>A</span><span>V</span><span>A</span><span class="bd" aria-hidden="true"><i class="gl"></i><svg viewBox="0 0 200 200"><defs><linearGradient id="pgG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5BC0DE"></stop><stop offset=".52" stop-color="#F4D6B0"></stop><stop offset="1" stop-color="#D97706"></stop></linearGradient><linearGradient id="pgS" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".75"></stop><stop offset=".45" stop-color="#fff" stop-opacity="0"></stop></linearGradient></defs><path d="M100 8 180 54v92l-80 46-80-46V54Z" fill="url(#pgG)" stroke="rgba(255,255,255,.55)" stroke-width="3" stroke-linejoin="round"></path><path d="M100 8 180 54v40C140 70 60 70 20 94V54Z" fill="url(#pgS)"></path><path d="M78 150V56h32a29 29 0 0 1 0 58H78" fill="none" stroke="#0B132B" stroke-width="24" stroke-linejoin="round" stroke-linecap="round"></path><path d="M78 148V56h32a29 29 0 0 1 0 58H78" fill="none" stroke="#F4D6B0" stroke-width="3" stroke-dasharray="8 8"></path></svg></span><span>G</span><span>O</span><span class="lb lb2" data-i="pgi2">Online platforma</span></h1>
+<div class="cta"><a class="c1" href="https://t.me/PravaPro_UzBot" data-i="pgi3">Botda boshlash</a><a class="c2" href="app.html" data-i="pgi4">Saytda yechish</a></div></div>
+<span class="sc" aria-hidden="true"></span>
+</section>
+
 <section class="hero"><div class="aur" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div><div class="streaks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="lane" aria-hidden="true"></div><div class="wrap hc">
  <div class="kick" data-i="h_k">Haydovchilik imtihoni · 2026</div>
  <h1 data-i="h1">Prava imtihonidan <em>birinchi urinishda</em> o'ting</h1>
@@ -509,7 +550,7 @@ body{background:radial-gradient(ellipse 70% 40% at 0% 0%,rgba(91,192,222,.18),tr
 const BOT_URL='https://t.me/PravaPro_UzBot';
 const U=(uz,ru)=>({uz,ru});
 const T={
- nav1:U("Sinab ko'ring","Попробовать"),nav2:U("Imkoniyatlar","Возможности"),nav3:U("Taqqoslash","Сравнение"),nav4:U("Narxlar","Цены"),nav5:U("Savol-javob","Вопросы"),
+ pgi1:U("Haydovchilik imtihoni","Экзамен на права"),pgi2:U("Online platforma","Онлайн-платформа"),pgi3:U("Botda boshlash","Начать в боте"),pgi4:U("Saytda yechish","Решать на сайте"),nav1:U("Sinab ko'ring","Попробовать"),nav2:U("Imkoniyatlar","Возможности"),nav3:U("Taqqoslash","Сравнение"),nav4:U("Narxlar","Цены"),nav5:U("Savol-javob","Вопросы"),
  cta0:U("Bepul boshlash","Начать бесплатно"),cta1:U("Bepul boshlash","Начать бесплатно"),cta2:U("Telegram bot","Telegram-бот"),
  h_k:U("Haydovchilik imtihoni · 2026","Экзамен на права · 2026"),
  h1:U("Prava imtihonidan <em>birinchi urinishda</em> o'ting","Сдайте экзамен на права <em>с первой попытки</em>"),

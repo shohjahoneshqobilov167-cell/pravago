@@ -44,8 +44,6 @@ def _env(k):
 
 
 def is_vip(uid) -> bool:
-    if uid in ADMIN_IDS:
-        return True
     try:
         return billing.plan_of(uid)[0] == "max"
     except Exception:

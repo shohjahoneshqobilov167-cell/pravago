@@ -1189,7 +1189,7 @@ if(new URLSearchParams(location.search).get('go')==='video')setTimeout(()=>{if(p
 acts.retryw=()=>{if(!quiz)return;const ids=[...new Set(quiz.items.slice(0,quiz.res.length).filter((_,k)=>quiz.res[k]===0).map(it=>it.id))];if(!ids.length)return;runIds('retry',ids,'Xatolarni qayta yechish',null)};
 
 /* ===== v52: PRO / VIP obuna tizimi ===== */
-const isVip=()=>PLAN==='max'||IS_ADMIN;
+const isVip=()=>PLAN==='max';
 function vLockF(need,title,txt){return `<div class="grab"></div><div class="lkic ${need==='max'?'lkv':'lkp'}">${need==='max'?IC.crown:IC.star}</div><h2 style="text-align:center">${esc(title)} — ${need==='max'?'VIP':'PRO'} tarifida</h2><p class="mut" style="text-align:center;margin:6px 0 16px">${esc(txt)}</p>${plansHTML()}<button class="btn ghost full" style="margin-top:10px" data-act="close">Keyinroq</button>`}
 const vipLock=(t,x)=>openSheet(()=>vLockF('max',t,x));
 {const _a=vAI;vAI=function(){if(isVip())return _a();return `<div class="narrow"><div class="qhead"><button class="iconbtn" data-act="tab" data-v="today" aria-label="Orqaga">${IC.x}</button><span class="mut" style="font-weight:700">AI o'qituvchi</span></div><div class="vipw"><span class="vipb">👑 VIP</span><h1>AI shaxsiy ustoz</h1><p class="mut">Savolingizni yozing yoki ovoz bilan ayting, belgini suratga oling, chorrahani ovozli tahlil qildiring — AI tushuntirib beradi. Har dushanba Telegramga haftalik hisobot keladi.</p><ul class="vipl"><li>💬 Chat va ovozli savol-javob</li><li>🚦 Chorraha savollarida ovozli izoh</li><li>📷 Rasm orqali belgi va vaziyatni aniqlash</li><li>🗓 Shaxsiy reja va xatolar bo'yicha mashg'ulot</li><li>📊 Haftalik AI hisobot</li></ul><button class="btn full vipbtn" data-act="buy" data-v="max">VIP olish — 79 000 so'm / 30 kun</button></div></div>`}}
