@@ -18,8 +18,8 @@ def patch(fn, pairs, tail=None, tag='41'):
 
 
 patch('bot.py', [
-    ('    not_understood(chat_id)\n\ndef handle_cb',
-     '    if _botai.handle(m, chat_id, uid):  # p41 AI ustoz\n        return\n    not_understood(chat_id)\n\ndef handle_cb', '# p41 AI ustoz'),
+    ('        return\n    not_understood(chat_id)\n',
+     '        return\n    if _botai.handle(m, chat_id, uid):  # p41 AI ustoz\n        return\n    not_understood(chat_id)\n', '# p41 AI ustoz'),
     ('    if s["idx"] >= len(s["queue"]):\n        finish(chat_id, uid, s)',
      '    _botai.after_answer(chat_id, uid, q)  # p41 chorraha izohi\n    if s["idx"] >= len(s["queue"]):\n        finish(chat_id, uid, s)', '# p41 chorraha izohi'),
     ('    send(chat_id, txt, {"inline_keyboard": [[{"text": "🔁 Xatolar ustida ishlash", "callback_data": "m:wrong"}], [APP_BTN]]})',
