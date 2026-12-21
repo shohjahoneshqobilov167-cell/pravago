@@ -1,0 +1,14 @@
+.nws{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px;margin-top:28px}
+.nwc{background:#16213D;border:1px solid rgba(255,255,255,.08);border-radius:18px;overflow:hidden;display:flex;flex-direction:column}
+.nwc img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#1C2541}
+.nwb{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1}
+.nwb time{font-size:12px;font-weight:700;color:#9DB0C9;letter-spacing:.04em;text-transform:uppercase}
+.nwt{white-space:pre-line;font-size:15px;line-height:1.55;color:#F7F1E8;overflow-wrap:anywhere}
+.nwt b,.nwt strong{font-size:17px;line-height:1.35}
+.nwt blockquote{margin:10px 0;padding:10px 14px;border-left:3px solid #5BC0DE;background:rgba(91,192,222,.08);border-radius:0 10px 10px 0}
+.nwt a{color:#5BC0DE}
+.nwl{margin-top:auto;font-weight:800;font-size:14px;color:#F4D6B0;text-decoration:none}
+.nwl:hover{text-decoration:underline}
+.nwe{color:#9DB0C9;margin-top:24px}
+.nwc .nwt{display:-webkit-box;-webkit-line-clamp:9;-webkit-box-orient:vertical;overflow:hidden}
+.nwfull .nwc .nwt{display:block;overflow:visible}

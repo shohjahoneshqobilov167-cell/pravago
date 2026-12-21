@@ -433,11 +433,12 @@ body{background:radial-gradient(ellipse 70% 40% at 0% 0%,rgba(91,192,222,.18),tr
 @media (max-width:640px){.pgi .lb1{top:-2.4em}.pgi .lb2{bottom:-3em}}
 @media (prefers-reduced-motion:reduce){.pgi *,.pgi *::before,.pgi *::after{animation:none!important}}
 </style>
+<link rel="stylesheet" href="news.css">
 </head>
 <body>
 <header><div class="wrap nav">
  <a class="logo" href="./" aria-label="Prava.Go"><i></i>Prava.Go</a>
- <nav aria-label="Menu"><a href="#sinab" data-i="nav1">Sinab ko'ring</a><a href="#imkoniyat" data-i="nav2">Imkoniyatlar</a><a href="#taqqoslash" data-i="nav3">Taqqoslash</a><a href="#narx" data-i="nav4">Narxlar</a><a href="#savol" data-i="nav5">Savol-javob</a></nav>
+ <nav aria-label="Menu"><a href="#sinab" data-i="nav1">Sinab ko'ring</a><a href="#imkoniyat" data-i="nav2">Imkoniyatlar</a><a href="#taqqoslash" data-i="nav3">Taqqoslash</a><a href="#narx" data-i="nav4">Narxlar</a><a href="#savol" data-i="nav5">Savol-javob</a><a href="yangiliklar.html" data-i="n_nav">Yangiliklar</a></nav>
  <div class="lang" role="group" aria-label="Til / Язык"><button data-lang="uz" class="on">UZ</button><button data-lang="ru">RU</button></div>
  <button class="btn acc" data-reg data-i="cta0">Bepul boshlash</button>
 </div></header>
@@ -523,6 +524,12 @@ body{background:radial-gradient(ellipse 70% 40% at 0% 0%,rgba(91,192,222,.18),tr
  <p class="pay rv" data-i="p_pay"><b>To'lov qanday:</b> tarifni tanlang → admin (@Shox_jaxon1) bilan yozishma ochiladi → kartaga o'tkazib, chekni yuborasiz → admin tarifni ochib beradi.</p>
 </div></section>
 
+<section class="sec" id="yangiliklar" data-news-sec="hide" style="padding-top:0"><div class="wrap">
+ <div class="sh rv"><div class="kick" data-i="n_k">Yangiliklar</div><h2 data-i="n_h">Kanaldagi so'nggi foydali postlar</h2></div>
+ <div class="nws" data-news="6"></div>
+ <div style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn ghost" href="yangiliklar.html" data-i="n_all">Barcha yangiliklar</a><a class="btn ghost" href="https://t.me/PravaPro_Uz" target="_blank" rel="noopener" data-i="n_ch">Telegram kanal</a></div>
+</div></section>
+
 <section class="sec" id="savol" style="padding-top:0"><div class="wrap faq">
  <div class="sh rv"><div class="kick" data-i="q_k">Savol-javob</div><h2 data-i="q_h">Ko'p beriladigan savollar</h2></div>
  <div id="faq"></div>
@@ -539,6 +546,7 @@ body{background:radial-gradient(ellipse 70% 40% at 0% 0%,rgba(91,192,222,.18),tr
 </section>
 </main>
 
+<script src="news.js" defer></script>
 <footer><div class="wrap fg">
  <div><a class="logo" href="./"><i></i>Prava.Go</a><p style="margin-top:12px;max-width:400px" data-i="ft1">Savollar o'quv maqsadida tuzilgan va rasmiy imtihon bazasining nusxasi emas.</p><p style="margin-top:8px"><a href="https://lex.uz/uz/docs/-5953883" target="_blank" rel="noopener" style="display:inline" data-i="ft2">Yo'l harakati qoidalari — lex.uz</a></p></div>
  <div><h4 data-i="ft3">Bo'limlar</h4><a href="#sinab" data-i="nav1">Sinab ko'ring</a><a href="#imkoniyat" data-i="nav2">Imkoniyatlar</a><a href="#narx" data-i="nav4">Narxlar</a><a href="#savol" data-i="nav5">Savol-javob</a><a href="app.html" data-i="ft4">Ilovani ochish</a></div>
@@ -571,6 +579,7 @@ const T={
  e_k:U("Haqiqiy imtihon","Настоящий экзамен"),e_h:U("Raqamlarni bilib boring","Знайте цифры заранее"),e_src:U("Manba:","Источник:"),e_src2:U("Qoidalar o'zgarishi mumkin — imtihon oldidan rasmiy ma'lumotni tekshiring.","Правила могут меняться — перед экзаменом проверьте официальную информацию."),
  p_k:U("Narxlar","Цены"),p_h:U("Bepul boshlang. Kerak bo'lsa — cheklovsiz","Начните бесплатно. Нужно больше — без ограничений"),p_p:U("Obuna avtomatik yechib olinmaydi.","Подписка не списывается автоматически."),
  p_pay:U("<b>To'lov qanday:</b> tarifni tanlang → admin (@Shox_jaxon1) bilan yozishma ochiladi → kartaga o'tkazib, chekni yuborasiz → admin tarifni ochib beradi.","<b>Как оплатить:</b> выберите тариф → откроется чат с админом (@Shox_jaxon1) → переведите на карту и отправьте чек → админ откроет тариф."),
+ n_k:U("Yangiliklar","Новости"),n_h:U("Kanaldagi so'nggi foydali postlar","Последние полезные посты канала"),n_all:U("Barcha yangiliklar","Все новости"),n_ch:U("Telegram kanal","Telegram-канал"),n_nav:U("Yangiliklar","Новости"),
  q_k:U("Savol-javob","Вопросы и ответы"),q_h:U("Ko'p beriladigan savollar","Частые вопросы"),
  k_k:U("Boshlash","Начать"),k_h:U("Bugun mashq qiling — imtihonda 2 ta xato huquqi bor","Тренируйтесь сегодня — на экзамене можно ошибиться только дважды"),k_p:U("Ro'yxatdan o'tish bir daqiqa. Keyin Telegram botga o'tasiz va birinchi 20 savol shu zahoti tayyor.","Регистрация за минуту. Затем вы перейдёте в Telegram-бот — первые 20 вопросов уже ждут."),
  k_adm:U("— admin","— админ"),k_bot:U("— bot","— бот"),
