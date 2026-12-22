@@ -92,7 +92,7 @@ const buy=k=>{let u;
   const nm={vip:"PRO ("+(_pp('vip')||"25 000 so'm")+")",max:"VIP ("+(_pp('max')||"79 000 so'm")+")"}[k]||'Pro';
   const tid=INTG&&TGW.initDataUnsafe&&TGW.initDataUnsafe.user?TGW.initDataUnsafe.user.id:'';
   const who=[prof&&prof.name,prof&&prof.phone?fph(prof.phone):'',tid?'ID '+tid:''].filter(Boolean).join(', ');
-  u='https://t.me/'+ADMIN_TG+'?text='+encodeURIComponent(`Assalomu alaykum! Prava.Go ${nm} olmoqchiman.${who?' ('+who+')':''}`)}
+  u='https://t.me/'+ADMIN_TG+'?text='+encodeURIComponent(`Assalomu alaykum! Prava.Go ${nm} tarifini olaman. Karta raqamini yuboring.${who?'\n'+who:''}`)}
  try{if(INTG){TGW.openTelegramLink(u);return}}catch(e){}window.open(u,'_blank')||(location.href=u)};
 const goal=()=>(prof&&prof.goal)||20;
 const IC={
@@ -540,7 +540,7 @@ function plansHTML(){return `${PLAN!=='free'?`<div class="subnow ${PLAN}"><span>
  <ul>${p.f.map(x=>`<li>${IC.ok.replace('stroke="#fff"','stroke="currentColor"')}<span>${x}</span></li>`).join('')}</ul>
  ${PLAN===p.k?'<button class="btn full pbtn" data-act="buy" data-v="'+p.k+'">✓ Faol · uzaytirish</button>':(PLAN==='max'&&p.k==='vip'?'<span class="btn full ghost" style="pointer-events:none">VIP\'ga kiritilgan</span>':`<button class="btn full pbtn" data-act="buy" data-v="${p.k}">${p.name} olish</button>`)}</div>`).join('')}</div>
  <details class="cmpd"><summary>Tariflarni solishtirish</summary><table class="cmp"><thead><tr><th></th><th>Bepul</th><th class="cp">PRO</th><th class="cv">VIP</th></tr></thead><tbody>${CMP.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')}</tbody></table></details>
- <p class="note" style="margin:12px 0 0">Tugmani bossangiz, admin (@${ADMIN_TG}) bilan yozishma ochiladi: karta raqamini olasiz, chekni yuborasiz — admin tarifni ochadi. Muddat tugagach tarif avtomatik bepulga qaytadi.</p>`}
+ <p class="note" style="margin:12px 0 0">Qanday olinadi: 1) tugmani bosing — admin (@${ADMIN_TG}) bilan yozishma tayyor xabar bilan ochiladi; 2) admin karta raqamini yuboradi; 3) to'lov chekini yuborasiz — admin tarifni darhol ochadi. Muddat tugagach tarif avtomatik bepulga qaytadi.</p>`}
 function vPro(){
  return `<div class="grab"></div><h2 style="margin:0 0 6px;font-size:24px">Imtihonni birinchi urinishda topshiring</h2>
  <p class="mut" style="margin:0 0 14px">Bepul: kuniga ${FREE_Q} ta savol va ${FREE_S} ta belgi.${PLAN!=='free'?` Hozirgi tarif: <b>${(PLN[PLAN]||PLN.free)[1]}</b>.`:''}</p>${plansHTML()}`;
