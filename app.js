@@ -119,7 +119,7 @@ const IC={
  trophy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4.5a3 3 0 0 0 3.5 4M16 6h3.5a3 3 0 0 1-3.5 4M12 13v4M8.5 20.5h7M10 17h4"/></svg>',
  search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>',
  bolt:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h6.5L10 22l9-12h-6.5z"/></svg>',
- today:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="5"/></svg>',
+ today:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9v10.5h13V9"/><path d="M10 19.5v-5h4v5"/></svg>',
  train:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20 10 4M20 20 14 4M12 6v2M12 11v2M12 16v2"/></svg>',
  signs:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3 21.5 19.5h-19z"/><path d="M12 10v4" stroke-linecap="round"/></svg>',
  learn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3zM21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z"/></svg>',
@@ -1411,7 +1411,7 @@ function cvFacts(s){const f=[];
 function vNudge(){const s=cvStats(),nm=esc((prof&&prof.name?cleanNm(prof.name).split(' ')[0]:'')||tgFirst()||tx('Haydovchi','Водитель'));
  return `<div class="grab"></div><h2 style="margin:0 0 6px;font-size:23px">${tx(nm+', natijangiz tayyor',nm+', ваш результат готов')}</h2>
  <p class="mut" style="margin:0 0 12px">${tx("Shu paytgacha yechganlaringiz asosida hisobladik:","Рассчитали по вашим ответам:")}</p>${cvFacts(s)}
- <div class="cvq">${tx("«Birinchi urinishda topshirish» — qayta imtihon puli, vaqti va asabidan arzon.","«Сдать с первой попытки» дешевле, чем деньги, время и нервы на пересдачу.")}</div>${plansHTML()}
+ <div class="cvq">${tx("PRO — kuniga ~830 so'm, bir choydan arzon. «Birinchi urinishda topshirish» esa qayta imtihonning puli, vaqti va asabidan ancha arzon.","PRO — ~830 сум в день, дешевле чашки чая. А «сдать с первой попытки» гораздо дешевле, чем деньги, время и нервы на пересдачу.")}</div>${plansHTML()}
  <button class="btn ghost full" style="margin-top:10px" data-act="close">${tx("Hozircha bepulda davom etaman","Пока продолжу бесплатно")}</button>`}
 vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style="margin:0 0 6px;font-size:23px">${tx(`Bugungi ${FREE_Q} ta bepul savol tugadi`,`${FREE_Q} бесплатных вопросов на сегодня закончились`)}</h2>
  <p class="mut" style="margin:0 0 12px">${tx(`Ertaga yana ${FREE_Q} ta ochiladi. Lekin natijalaringizga qarang:`,`Завтра откроются ещё ${FREE_Q}. Но посмотрите на свои результаты:`)}</p>${cvFacts(s)}${plansHTML()}
@@ -1424,6 +1424,24 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
  const i=h.indexOf('<div class="exq"');return i>0?h.slice(0,i)+b+h.slice(i):b+h}}
 acts.nudge=()=>openSheet(vNudge);
+/* v66: kuchliroq, lekin halol undash — imtihondan o'tish ehtimoli (20 savol, ≤2 xato), bepul qoldiq, xatodan keyin eslatma */
+const passP=()=>{const ids=Object.keys(ans).filter(k=>QI[k]);if(ids.length<10)return null;const p=ids.filter(k=>ans[k]===1).length/ids.length;
+ const C=(n,k)=>{let r=1;for(let i=1;i<=k;i++)r=r*(n-k+i)/i;return r};let t=0;for(let e=0;e<=2;e++)t+=C(20,e)*Math.pow(1-p,e)*Math.pow(p,20-e);return Math.round(t*100)};
+const passLine=pp=>pp<50?tx(`Agar imtihon bugun bo'lsa, o'tish ehtimolingiz <b>~${pp}%</b>. Imtihonda 20 savoldan atigi 2 ta xatoga ruxsat bor.`,`Если бы экзамен был сегодня, шанс сдать — <b>~${pp}%</b>. На экзамене из 20 вопросов можно ошибиться только 2 раза.`)
+ :pp<85?tx(`Agar imtihon bugun bo'lsa, o'tish ehtimolingiz <b>~${pp}%</b> — har 10 urinishdan ~${Math.round((100-pp)/10)} tasi yiqiladi. 2 tadan ortiq xato — qayta imtihon.`,`Если бы экзамен был сегодня, шанс сдать — <b>~${pp}%</b>: из 10 попыток ~${Math.round((100-pp)/10)} проваливаются. Больше 2 ошибок — пересдача.`)
+ :tx(`O'tish ehtimolingiz <b>~${pp}%</b> — yaxshi! Lekin hali 1235 savolning hammasini ko'rmagansiz, imtihonda notanish savol tushsa, xato qilish oson.`,`Шанс сдать — <b>~${pp}%</b>, хорошо! Но вы видели ещё не все 1235 вопросов, а незнакомый вопрос на экзамене — лёгкая ошибка.`);
+{const _f=cvFacts;cvFacts=function(s){const pp=passP();return (pp!=null?`<div class="cvf cvp"><span>🎲</span><p>${passLine(pp)}</p></div>`:'')+_f(s)}}
+{const _q=vQuiz;vQuiz=function(){let h=_q();if(isPro()||!quiz||quiz.done)return h;
+ const r=remain().q;const chip=`<div class="cvchip ${r<=5?'lo':''}">${tx(`Bugun bepul: ${r} ta savol qoldi`,`Сегодня бесплатно: осталось ${r}`)}</div>`;
+ h=h.replace('<div class="qbody',chip+'<div class="qbody');
+ const rv=quiz.v!=null&&quiz.v<quiz.i,ix=rv?quiz.v:quiz.i,it=quiz.items[ix],pk=rv?quiz.picks[ix]:quiz.picked,q=it&&QI[it.id];
+ if(q&&pk!=null&&it.opts[pk]!==q.o[0]&&!quiz._cvw){quiz._cvw=ix}
+ if(quiz._cvw===ix){const k=h.lastIndexOf('</div>');if(k>0)h=h.slice(0,k)+`<button class="card cvw" data-act="nudge"><b>${tx('Bu xato saqlandi','Эта ошибка сохранена')}</b><small>${tx(`Imtihonda shunga o'xshash savol tushsa, yana adashish mumkin. PRO'da barcha xatolaringizni alohida qayta yechib, yopib qo'yasiz.`,`Если на экзамене попадётся похожий вопрос, можно ошибиться снова. В PRO вы отдельно прорешаете все ошибки и закроете их.`)}</small><span>PRO →</span></button>`+h.slice(k)}
+ return h}}
+{const _r=vResult;vResult=function(){let h=_r();if(isPro())return h;const pp=passP();const s=cvStats();
+ const box=`<div class="card cvr"><h3>${tx('Imtihonga qanchalik tayyorsiz?','Насколько вы готовы к экзамену?')}</h3>${pp!=null?`<div class="cvbig">~${pp}%</div><p>${passLine(pp)}</p>`:''}<p class="mut">${tx(`${s.tot} ta savoldan ${s.seen} tasini ko'rdingiz.`,`Вы видели ${s.seen} из ${s.tot} вопросов.`)}${s.wr?tx(` ${s.wr} ta xato hali yopilmagan.`,` ${s.wr} ошибок ещё не закрыто.`):''}</p><button class="btn acc full" data-act="nudge">${tx('PRO bilan tayyorlanishni tezlashtirish','Ускорить подготовку с PRO')}</button></div>`;
+ const k=h.lastIndexOf('</div>');return k>0?h.slice(0,k)+box+h.slice(k):h+box}}
+
 {const _rn=render;let shown=false;render=function(){_rn();
  if(shown||isPro()||tab!=='today'||sheet||quiz)return;shown=true;
  const v=cvVisit();if(v<2||st.get('nudge_d','')===today())return;
