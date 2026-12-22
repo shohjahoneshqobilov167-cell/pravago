@@ -1389,6 +1389,36 @@ root.addEventListener('pointerdown',e=>{const b=e.target.closest('.btn,.abtn,.qt
 
 /* ===== v63: PRO imkoniyatlari faqat PRO/VIP'da ===== */
 const FREE_BILETS=3;
+/* v65: PRO'ga o'tishga undash — faqat foydalanuvchining haqiqiy natijalari asosida (soxta taymer, soxta chegirma yo'q) */
+const cvStats=()=>{const tot=BANK.length,seen=BANK.filter(q=>q.id in ans).length,rest=tot-seen,wr=wrongIds().length,R=readiness(),l=exLeft();
+ const need=Math.ceil(rest/Math.max(1,FREE_Q));return {tot,seen,rest,wr,score:R.score,n:R.n,l,need,late:l!=null&&l>=0&&need>l}};
+const cvVisit=()=>{let v=st.get('vdays',[]);if(!Array.isArray(v))v=[];if(v[v.length-1]!==today()){v.push(today());v=v.slice(-60);st.set('vdays',v)}return v.length};
+function cvFacts(s){const f=[];
+ if(s.late)f.push(['⏳',`Imtihongacha <b>${s.l} kun</b> qoldi. Bepul tarifda qolgan ${s.rest} ta savolni ko'rib chiqishga <b>${s.need} kun</b> kerak bo'ladi.`]);
+ else f.push(['📚',`${s.tot} ta savoldan <b>${s.seen} tasini</b> ko'rdingiz. Bepul tarifda qolganiga yana <b>${s.need} kun</b> kerak. PRO bilan — bugunoq.`]);
+ if(s.wr)f.push(['❌',`<b>${s.wr} ta xato</b> savolingiz saqlangan. Imtihonda aynan shular qayta tushadi — PRO'da ularni qayta yechib yopasiz.`]);
+ if(s.n>=20)f.push(['🎯',`Imtihonga tayyorligingiz hozir <b>${s.score}%</b>. Biletlar va haqiqiy imtihon simulyatori bilan buni tezroq oshirasiz.`]);
+ f.push(['🔓',`Hozir yopiq: <b>${BILETS.length-FREE_BILETS} ta bilet</b>, haqiqiy imtihon, xatolar ustida ishlash.`]);
+ return f.map(x=>`<div class="cvf"><span>${x[0]}</span><p>${x[1]}</p></div>`).join('')}
+function vNudge(){const s=cvStats();return `<div class="grab"></div><h2 style="margin:0 0 6px;font-size:23px">${esc((prof&&prof.name?cleanNm(prof.name).split(' ')[0]:'')||tgFirst()||'Haydovchi')}, natijangiz tayyor</h2>
+ <p class="mut" style="margin:0 0 12px">Shu paytgacha yechganlaringiz asosida hisobladik:</p>${cvFacts(s)}
+ <div class="cvq">«Birinchi urinishda topshirish» — qayta imtihon puli, vaqti va asabidan arzon.</div>${plansHTML()}
+ <button class="btn ghost full" style="margin-top:10px" data-act="close">Hozircha bepulda davom etaman</button>`}
+vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style="margin:0 0 6px;font-size:23px">Bugungi ${FREE_Q} ta bepul savol tugadi</h2>
+ <p class="mut" style="margin:0 0 12px">Ertaga yana ${FREE_Q} ta ochiladi. Lekin natijalaringizga qarang:</p>${cvFacts(s)}${plansHTML()}
+ <button class="btn ghost full" style="margin-top:10px" data-act="close">Ertaga davom etaman</button>`};
+{const _vt=vToday;vToday=function(){const h=_vt();if(isPro())return h;const s=cvStats();
+ const pct=Math.round(s.seen/Math.max(1,s.tot)*100);
+ const b=`<button class="card cvb" data-act="nudge"><div class="cvbt"><b>${s.late?'⏳ Imtihongacha ulgurmaysiz':'📚 Bepul tarifda: '+s.seen+' / '+s.tot}</b><span>PRO →</span></div>
+ <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${s.late?`Imtihongacha ${s.l} kun, bepul tarifda hammasiga ${s.need} kun kerak`:`Qolgan ${s.rest} ta savolga bepulda ${s.need} kun · PRO bilan cheklovsiz`}${s.wr?` · ${s.wr} ta xato kutmoqda`:''}</small></button>`;
+ const i=h.indexOf('<div class="exq"');return i>0?h.slice(0,i)+b+h.slice(i):b+h}}
+acts.nudge=()=>openSheet(vNudge);
+{const _rn=render;let shown=false;render=function(){_rn();
+ if(shown||isPro()||tab!=='today'||sheet||quiz)return;shown=true;
+ const v=cvVisit();if(v<2||st.get('nudge_d','')===today())return;
+ if(!Object.keys(ans).length)return;
+ st.set('nudge_d',today());setTimeout(()=>{if(!sheet&&!quiz&&tab==='today'&&!isPro())openSheet(vNudge)},2500)}}
+
 {const _st=start;start=function(mode,arg){if(!isPro()){
  if(mode==='bilet'&&+arg>=FREE_BILETS)return openSheet(()=>vLockF('vip','Biletlar',`Bepul tarifda ${FREE_BILETS} ta bilet ochiq. PRO bilan barcha ${BILETS.length} ta bilet.`));
  if(mode==='smart'||mode==='srs')return openSheet(()=>vLockF('vip','Aqlli takrorlash','Xatolar va unutilayotgan savollar avtomatik qaytariladi. PRO va VIP tarifida.'));
