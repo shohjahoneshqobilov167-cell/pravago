@@ -88,7 +88,8 @@ const YTC={ch:'UZ AvTo Haydovchilar TV',chUrl:'https://www.youtube.com/@uzavtoha
 let ytOn=false,ytCur=null;
 const buy=k=>{let u;
  if(k==='video')u=BOT+'?start=video';
- else{const nm={vip:"PRO (59 000 so'm)",max:"VIP (79 000 so'm)"}[k]||'Pro';
+ else{const _pp=k=>{try{return (typeof PROMO!=='undefined'&&PROMO&&PROMO.pct)?prPromo(k).toLocaleString('ru')+" so'm, promo kod "+PROMO.code:null}catch(e){return null}};
+  const nm={vip:"PRO ("+(_pp('vip')||"25 000 so'm")+")",max:"VIP ("+(_pp('max')||"79 000 so'm")+")"}[k]||'Pro';
   const tid=INTG&&TGW.initDataUnsafe&&TGW.initDataUnsafe.user?TGW.initDataUnsafe.user.id:'';
   const who=[prof&&prof.name,prof&&prof.phone?fph(prof.phone):'',tid?'ID '+tid:''].filter(Boolean).join(', ');
   u='https://t.me/'+ADMIN_TG+'?text='+encodeURIComponent(`Assalomu alaykum! Prava.Go ${nm} olmoqchiman.${who?' ('+who+')':''}`)}
@@ -250,7 +251,7 @@ function vToday(){
  const nm=prof&&prof.name?esc(cleanNm(prof.name).split(' ')[0]):'',p=exPlan();
  const promo=PLAN==='max'?'':(PLAN==='vip'
   ?{k:'VIP tarif',sub:'Eng to\'liq tarif',pr:'79 000',f:['PRO\'dagi hamma narsa','Shaxsiy maslahat','VIP belgisi']}
-  :{k:'PRO tarif',sub:'Cheklovsiz tayyorgarlik',pr:'59 000',f:['1235 ta imtihon savoli','Haqiqiy imtihon rejimi','Imtihon rejasi']});
+  :{k:'PRO tarif',sub:'Cheklovsiz tayyorgarlik',pr:'25 000',f:['1235 ta imtihon savoli','Haqiqiy imtihon rejimi','Imtihon rejasi']});
  return `<div class="wrap hm">
  <div class="head"><div><p class="mut" style="margin:0 0 4px;font-weight:700">${greet()}${nm?', '+nm:''}</p><h1>Bugun yana bir qadam</h1></div>
  <button class="pill acad" data-act="chat"><span class="ai">${IC.trophy}</span>Akademiya</button></div>
@@ -528,13 +529,14 @@ function vOnboard(){
   <button class="btn full" style="margin-top:22px" data-act="obdone">Tayyor</button>`;
  return `<div class="ob"><div><div class="steps">${st3}</div>${b}</div></div>`;
 }
+const prOn=()=>{try{return !!(PROMO&&PROMO.pct)}catch(e){return false}};
 const PLANS_UI=[
- {k:'vip',name:'PRO',pr:'59 000',ic:IC.star,f:['Cheksiz testlar — 1235 ta imtihon savoli','Barcha '+BILETS.length+' ta bilet','Cheksiz «Haqiqiy imtihon» simulyatori','Xatolar tarixi va aqlli takrorlash','Cheksiz saqlangan savollar','Barcha '+VC.length+' ta video dars','Imtihon sanasi bo\'yicha o\'qish taqvimi','Imtihonga tayyorlik tahlili']},
+ {k:'vip',name:'PRO',pr:'25 000',ic:IC.star,f:['Cheksiz testlar — 1235 ta imtihon savoli','Barcha '+BILETS.length+' ta bilet','Cheksiz «Haqiqiy imtihon» simulyatori','Xatolar tarixi va aqlli takrorlash','Cheksiz saqlangan savollar','Barcha '+VC.length+' ta video dars','Imtihon sanasi bo\'yicha o\'qish taqvimi','Imtihonga tayyorlik tahlili']},
  {k:'max',name:'VIP',pr:'79 000',ic:IC.crown,top:1,f:['PRO\'dagi hamma narsa','AI shaxsiy ustoz (chat, ovozli savol)','AI chorraha tahlili — ovozli izoh','AI rasm tahlili: belgini suratga oling','Shaxsiy reja va xatolar mashg\'uloti (AI)','Har dushanba haftalik AI hisobot','Imtihondan o\'tish ehtimoli','👑 VIP belgisi va ustuvor yordam']}];
 const CMP=[['Kunlik savollar',FREE_Q+' ta','Cheksiz','Cheksiz'],['Biletlar','—','✓','✓'],['Haqiqiy imtihon','—','✓','✓'],['Video darslar','5 ta','✓','✓'],['Saqlangan savollar','20 ta','✓','✓'],['Tayyorlik tahlili','—','✓','✓'],['AI ustoz va ovozli izoh','—','—','✓'],['Haftalik AI hisobot','—','—','✓'],['O\'tish ehtimoli','—','—','✓']];
 function subTxt(){if(PLAN==='free'||!PUNTIL)return '';const u=new Date(PUNTIL),d=Math.max(0,Math.ceil((u-Date.now())/864e5)),f=x=>x.toISOString().slice(0,10).split('-').reverse().join('.');return (PSINCE?f(new Date(PSINCE))+' — ':'')+f(u)+' gacha · '+d+' kun qoldi'}
 function plansHTML(){return `${PLAN!=='free'?`<div class="subnow ${PLAN}"><span>${(PLN[PLAN]||PLN.free)[0]}</span><div><b>Faol tarif: ${(PLN[PLAN]||PLN.free)[1]}</b><small>${esc(subTxt())}</small></div></div>`:''}<div class="pln pln2">${PLANS_UI.map(p=>`<div class="pc ${p.k==='max'?'pvip':'ppro'} ${PLAN===p.k?'cur':''}">${p.top?'<span class="pbd">Eng to\'liq</span>':''}
- <div class="ph"><span class="pi">${p.ic}</span><b>${p.name}</b></div><div class="pp"><span>${p.pr}</span> so'm <small>/ 30 kun</small></div>
+ <div class="ph"><span class="pi">${p.ic}</span><b>${p.name}</b></div><div class="pp">${prOn()?`<s style="opacity:.55;font-size:.55em;margin-right:6px">${p.pr}</s><span>${prPromo(p.k).toLocaleString('ru')}</span>`:`<span>${p.pr}</span>`} so'm <small>/ 30 kun</small></div>
  <ul>${p.f.map(x=>`<li>${IC.ok.replace('stroke="#fff"','stroke="currentColor"')}<span>${x}</span></li>`).join('')}</ul>
  ${PLAN===p.k?'<button class="btn full pbtn" data-act="buy" data-v="'+p.k+'">✓ Faol · uzaytirish</button>':(PLAN==='max'&&p.k==='vip'?'<span class="btn full ghost" style="pointer-events:none">VIP\'ga kiritilgan</span>':`<button class="btn full pbtn" data-act="buy" data-v="${p.k}">${p.name} olish</button>`)}</div>`).join('')}</div>
  <details class="cmpd"><summary>Tariflarni solishtirish</summary><table class="cmp"><thead><tr><th></th><th>Bepul</th><th class="cp">PRO</th><th class="cv">VIP</th></tr></thead><tbody>${CMP.map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td><td>${r[2]}</td><td>${r[3]}</td></tr>`).join('')}</tbody></table></details>
@@ -981,7 +983,7 @@ function vInstr(){return `<div class="wrap">${back}<div class="head"><div><h1>In
  <div class="card inf" style="margin:12px 0 26px"><b>Instruktor tanlashda</b><ul><li>Avtomaktab litsenziyasi va o'quv dasturini so'rang.</li><li>Mashg'ulot soati narxi va mashina holatini oldindan kelishing.</li><li>Birinchi darsni sinov sifatida o'tib ko'ring.</li></ul></div></div>`}
 const FAQ=[["Biletlar qanday ishlaydi?","Har bir bilet — 20 savol, 25 daqiqa. 2 tagacha xato qilsangiz bilet topshirilgan hisoblanadi. Jami 62 ta bilet bor."],
  ["Imtihon savollari qayerdan olingan?","1235 ta savol imtihonda tushadigan mavzular bo'yicha 12 bo'limga ajratilgan. «Imtihon savollari» bo'limida ketma-ket yechasiz."],
- ["Bepul va PRO farqi nimada?","Bepul tarifda har kuni cheklangan miqdorda savol yechasiz. PRO (59 000 so'm/30 kun) va VIP (79 000 so'm/30 kun) — cheklovsiz savollar, haqiqiy imtihon rejimi va imtihon rejasi."],
+ ["Bepul va PRO farqi nimada?","Bepul tarifda har kuni cheklangan miqdorda savol yechasiz. PRO (25 000 so'm/30 kun) va VIP (79 000 so'm/30 kun) — cheklovsiz savollar, haqiqiy imtihon rejimi va imtihon rejasi."],
  ["To'lov qanday qilinadi?","Tarifni ilovadagi «PRO / VIP» tugmasi orqali tanlaysiz, to'lov Telegram bot orqali amalga oshiriladi. Tarif to'lov tasdiqlangach yoqiladi."],
  ["Natijalarim saqlanadimi?","Ha. Javoblaringiz Telegram hisobingizga bog'lanib serverda saqlanadi — boshqa qurilmada ham davom etasiz."],
  ["Bellashuv nima?","Boshqa foydalanuvchi bilan 1×1 jang: bir xil savollarga kim tezroq va to'g'riroq javob bersa, o'sha yutadi. Do'stingizni havola orqali chaqirishingiz mumkin."],
@@ -1112,7 +1114,8 @@ function vRef(){if(!REF)refPull();const R=REF||{};return `<div class="wrap">${ba
  <div class="card inf" style="margin:12px 0 26px"><b>Qanday ishlaydi?</b><ul><li>Havolangizni do'stlaringizga yuboring.</li><li>Do'stingiz botga shu havola orqali birinchi marta kiradi.</li><li>U birinchi marta PRO/VIP sotib olganda, sizga avtomatik +7 kun PRO qo'shiladi va bot xabar beradi.</li></ul></div></div>`}
 /* --- promo kod --- */
 let PROMO=st.get('promo',null);
-const promoBox=()=>`<div class="prm">${PROMO&&PROMO.pct?`<div class="prmok">🎉 <b>${esc(PROMO.code)}</b> — ${PROMO.pct}% chegirma qo'llandi${PROMO.prices?` · PRO ${PROMO.prices.vip.toLocaleString('ru')} so'm · VIP ${PROMO.prices.max.toLocaleString('ru')} so'm`:''}<button class="lnk" data-act="prmx">bekor qilish</button></div>`:`<input class="in" id="prmi" placeholder="Promo kod (masalan, YANGIYIL25)" autocomplete="off" data-nocyr><button class="btn ghost sm" data-act="prmok">Qo'llash</button>`}</div>`;
+const PRBASE={vip:25000,max:79000};const prPromo=k=>{const b=PRBASE[k]||0,p=PROMO&&PROMO.pct||0;return p?Math.round(b*(100-p)/100):b};
+const promoBox=()=>`<div class="prm">${PROMO&&PROMO.pct?`<div class="prmok">🎉 <b>${esc(PROMO.code)}</b> — ${PROMO.pct}% chegirma qo'llandi${` · PRO <b>${prPromo('vip').toLocaleString('ru')} so'm</b> · VIP ${prPromo('max').toLocaleString('ru')} so'm`}<button class="lnk" data-act="prmx">bekor qilish</button></div>`:`<input class="in" id="prmi" placeholder="Promo kodingiz bormi? Shu yerga yozing" autocomplete="off" data-nocyr><button class="btn ghost sm" data-act="prmok">Qo'llash</button>`}</div>`;
 {const _p=plansHTML;plansHTML=function(){return _p()+promoBox()}}
 async function promoApply(code){try{const r=await fetch(TGAPI+'/api/promo',{method:'POST',headers:{...authH(),'Content-Type':'application/json'},body:JSON.stringify({code})});const j=await r.json();if(!r.ok)throw new Error(j.error||'Xato');PROMO=j.pct?j:null;st.set('promo',PROMO);toast(j.pct?`✅ ${j.pct}% chegirma qo'llandi — to'lovda hisoblanadi`:'Promo kod bekor qilindi');render()}catch(e){toast(e.message||"Promo kodni tekshirib bo'lmadi")}}
 /* --- Yangi yil --- */
@@ -1238,7 +1241,7 @@ vToday=function(){
   ${T('tab','signs',null,IC.warn,'Belgilar',SG.length+' ta','k6')}
  </div>
  <button class="card all2" data-act="allsec"><span class="tx"><b>Barcha bo'limlar</b><small>AI ustoz, video darslar, bellashuv, reyting, qoidalar va yana ${Math.max(0,SECS.length-6)} ta</small></span>${IC.chev}</button>
- ${PLAN==='free'?`<button class="card pr2" data-act="pro"><span class="tx"><b>PRO bilan cheklovsiz</b><small>1235 savol · 62 bilet · haqiqiy imtihon — 59 000 so'm / 30 kun</small></span><span class="btn acc sm" style="pointer-events:none">Olish</span></button>`:''}
+ ${PLAN==='free'?`<button class="card pr2" data-act="pro"><span class="tx"><b>PRO bilan cheklovsiz</b><small>1235 savol · 62 bilet · haqiqiy imtihon — 25 000 so'm / 30 kun</small></span><span class="btn acc sm" style="pointer-events:none">Olish</span></button>`:''}
  ${vReady()}
  </div>`};
 /* --- admin qo'shgan savollar --- */
