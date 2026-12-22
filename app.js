@@ -119,7 +119,7 @@ const IC={
  trophy:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4.5a3 3 0 0 0 3.5 4M16 6h3.5a3 3 0 0 1-3.5 4M12 13v4M8.5 20.5h7M10 17h4"/></svg>',
  search:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg>',
  bolt:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h6.5L10 22l9-12h-6.5z"/></svg>',
- today:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9v10.5h13V9"/><path d="M10 19.5v-5h4v5"/></svg>',
+ today:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><circle cx="12" cy="12" r="5"/></svg>',home:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 10.5 12 4l8.5 6.5"/><path d="M5.5 9v10.5h13V9"/><path d="M10 19.5v-5h4v5"/></svg>',
  train:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20 10 4M20 20 14 4M12 6v2M12 11v2M12 16v2"/></svg>',
  signs:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3 21.5 19.5h-19z"/><path d="M12 10v4" stroke-linecap="round"/></svg>',
  learn:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 5h6a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H3zM21 5h-6a3 3 0 0 0-3 3v12a2 2 0 0 1 2-2h7z"/></svg>',
@@ -195,7 +195,7 @@ function start(mode,arg){
  else if(mode==='bilet'){ids=BILETS[+arg];title=(+arg+1)+'-bilet';left=25*60}
  else if(mode==='smart'){const w=shuf(wrongIds()),u=shuf(QS.filter(q=>!(q.id in ans))).map(q=>q.id);ids=[...w,...u,...shuf(QS).map(q=>q.id)].filter((v,i,a)=>a.indexOf(v)===i).slice(0,20);title='Aqlli mashq'}
  else if(mode==='srs'){ids=shuf(srsDue()).slice(0,30);if(!ids.length){toast("Bugun takrorlash yo'q — ertaga qayting!");return}title='Takrorlash'}
- else if(mode==='real'){if(!isPro()){openSheet(vProLock);return}ids=examIds();left=25*60;title='Haqiqiy imtihon'}
+ else if(mode==='real'){if(!isPro()){openSheet(()=>vLockR('real'));return}ids=examIds();left=25*60;title='Haqiqiy imtihon'}
  else if(mode==='all'){ids=QS.filter(q=>q.t!==12&&q.t!==13).map(q=>q.id);title='Barcha nazariy savollar'}
  else if(mode==='seq'){const t=arg===''||arg==null?null:+arg,L=BANK.filter(q=>t==null||q.t===t),k=L.findIndex(q=>!(q.id in ans));ids=(k<0?L:L.slice(k)).slice(0,20).map(q=>q.id);if(!ids.length){toast("Bu bo'limda savol yo'q");return}title=t==null?'Imtihon savollari':D.TOP[t]}
  ids=ids.filter(id=>QI[id]);if(!ids.length){toast("Bu bo'limda hozircha savol yo'q");return}
@@ -300,7 +300,7 @@ const MEDAL='<svg viewBox="0 0 200 200" fill="none" class="mdl"><defs><radialGra
  +'<text x="100" y="140" text-anchor="middle" font-family="Unbounded,Manrope,sans-serif" font-weight="800" font-size="32" fill="#7a3d0e">1</text>'
  +'<g clip-path="url(#mdC)"><rect class="msh" x="40" y="88" width="26" height="90" fill="url(#mdS)" transform="rotate(20 100 128)"/></g></g>'
  +[[40,44,1],[166,58,.8],[160,166,1.1],[34,150,.7]].map(([x,y,k],i)=>`<path class="mspk" style="animation-delay:${i*.7}s" d="M${x} ${y-7*k}l${2*k} ${5*k} ${5*k} ${2*k}-${5*k} ${2*k}-${2*k} ${5*k}-${2*k}-${5*k}-${5*k}-${2*k} ${5*k}-${2*k}z" fill="#fff6c2"/>`).join('')+'</svg>';
-const tileQ=(m,ic,t,s,c,v='')=>`<button class="tile" data-act="start" data-v="${m}" data-a="${v}"><span class="ico" style="color:${c}">${ic}</span><span><b>${t}</b><small>${esc(s)}</small></span></button>`;
+let tileQ=(m,ic,t,s,c,v='')=>`<button class="tile" data-act="start" data-v="${m}" data-a="${v}"><span class="ico" style="color:${c}">${ic}</span><span><b>${t}</b><small>${esc(s)}</small></span></button>`;
 const greet=()=>{const h=new Date().getHours();return h<5?'Xayrli tun':h<12?'Xayrli tong':h<18?'Xayrli kun':'Xayrli kech'};
 
 function vBilets(){const P=Object.values(bil).filter(b=>b.pass).length,F=Object.values(bil).filter(b=>!b.pass).length,nx=BILETS.findIndex((_,k)=>!bil[k]);
@@ -721,7 +721,7 @@ function vQPage(){
 }
 let qpOpts=[];
 /* ---------- render ---------- */
-const NAV=[['today','Bugun','today'],['train','Mashq','train'],['signs','Belgilar','signs'],['learn','Darslar','learn'],['me','Profil','me']];
+const NAV=[['today','Bugun','home'],['train','Mashq','train'],['signs','Belgilar','signs'],['learn','Darslar','learn'],['me','Profil','me']];
 function render(){
  if(INTG&&TGW.BackButton){try{const back=!!sheet||tab==='chat'||tab==='duel'||tab==='quiz'||tab==='result'||tab==='cat'||tab==='qpage'||['cheat','centers','instr','faq','bilets','bank','ai','ach','lb','ref'].includes(tab)||(tab==='signs'&&signCat!=='Barchasi')||(tab==='learn'&&(lesson!=null||ytOn));back?TGW.BackButton.show():TGW.BackButton.hide()}catch(e){}}
  if(!st.get('guide',0)){root.innerHTML=vGuide();return}
@@ -1118,10 +1118,11 @@ let PROMO=st.get('promo',null);
 const PRBASE={vip:25000,max:79000};const prPromo=k=>{const b=PRBASE[k]||0,p=PROMO&&PROMO.pct||0;return p?Math.round(b*(100-p)/100):b};
 const promoBox=()=>`<div class="prm">${PROMO&&!PROMO.pct?`<div class="prmok">🏷 <b>${esc(PROMO.code)}</b> ${tx('— admin bilan yozishmada yuboriladi','— будет отправлен админу в переписке')}<button class="lnk" data-act="prmx">bekor qilish</button></div>`:PROMO&&PROMO.pct?`<div class="prmok">🎉 <b>${esc(PROMO.code)}</b> — ${PROMO.pct}% chegirma qo'llandi${` · PRO <b>${prPromo('vip').toLocaleString('ru')} so'm</b> · VIP ${prPromo('max').toLocaleString('ru')} so'm`}<button class="lnk" data-act="prmx">bekor qilish</button></div>`:`<input class="in" id="prmi" placeholder="${tx('Promo kodingiz bormi? Shu yerga yozing','Есть промокод? Введите здесь')}" autocomplete="off" data-nocyr><button class="btn ghost sm" data-act="prmok">Qo'llash</button>`}</div>`;
 {const _p=plansHTML;plansHTML=function(){return _p()+promoBox()}}
-const PROMOS={PRAVA19:24};
-function promoApply(code){code=String(code||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,24);
- if(!code){PROMO=null;st.set('promo',null);toast('Promo kod bekor qilindi');render();return}
- const pct=PROMOS[code]||0;PROMO={code,pct};st.set('promo',PROMO);
+const PROMOS={PRAVA19:24,YANGIYIL:24};
+async function promoApply(code){code=String(code||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,24);
+ if(!code){PROMO=null;st.set('promo',null);toast(tx('Promo kod bekor qilindi','Промокод отменён'));render();try{fetch(TGAPI+'/api/promo',{method:'POST',headers:{...authH(),'Content-Type':'application/json'},body:JSON.stringify({code:''})})}catch(e){}return}
+ let pct=0;try{const r=await fetch(TGAPI+'/api/promo',{method:'POST',headers:{...authH(),'Content-Type':'application/json'},body:JSON.stringify({code})});const j=await r.json();if(r.ok&&j.pct)pct=+j.pct}catch(e){}
+ if(!pct)pct=PROMOS[code]||0;PROMO={code,pct};st.set('promo',PROMO);
  toast(pct?`✅ ${code} — PRO ${prPromo('vip').toLocaleString('ru')} so'm`:tx(`Promo kod adminga yuboriladi — admin tekshiradi`,`Промокод будет отправлен админу — он проверит`));render()}
 /* --- Yangi yil --- */
 const NY=(()=>{const n=new Date(),m=n.getMonth(),d=n.getDate();return (m===11&&d>=1)||(m===0&&d<=14)})();
@@ -1424,6 +1425,33 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
  const i=h.indexOf('<div class="exq"');return i>0?h.slice(0,i)+b+h.slice(i):b+h}}
 acts.nudge=()=>openSheet(vNudge);
+/* v67: pullik bo'limlar uchun shaxsiy, ta'sirli qulf oynalari */
+function vLockR(kind,arg){const s=cvStats(),pp=passP(),W=wrongIds();
+ const blur=ids=>ids.slice(0,3).map(id=>QI[id]).filter(Boolean).map(q=>`<div class="lkq"><span>✗</span><p>${esc(q.q.length>90?q.q.slice(0,90)+'…':q.q)}</p></div>`).join('');
+ let ic='🔒',h='',lead='',body='',pts=[];
+ if(kind==='wrong'){ic='❌';h=W.length?tx(`${W.length} ta xatoyingiz kutib turibdi`,`${W.length} ваших ошибок ждут`):tx('Xatolar ustida ishlash','Работа над ошибками');
+  lead=W.length?tx(`Imtihonda aynan shu savollar qayta tushishi mumkin. 20 savoldan <b>3 tasida adashsangiz — yiqilasiz</b>. Ularni hozir yopmasangiz, imtihonda ham shu yerda qoqilasiz.`,`На экзамене могут попасться именно эти вопросы. Ошибётесь в <b>3 из 20 — экзамен провален</b>. Не закроете их сейчас — споткнётесь на экзамене.`)
+   :tx('Har bir xato avtomatik saqlanadi va shu yerda qayta yechiladi — imtihongacha bitta ham ochiq xato qolmaydi.','Каждая ошибка сохраняется и прорешивается здесь — к экзамену не останется ни одной.');
+  body=W.length?`<div class="lkqs">${blur(W.slice().reverse())}<div class="lkqo">🔒 ${tx('PRO bilan ochiladi','Откроется с PRO')}</div></div>`:'';
+  pts=[tx('Har bir xato savol to\'g\'ri javobi bilan','Каждая ошибка с правильным ответом'),tx('Takror yechib, xatoni «yopasiz»','Прорешиваете повторно и «закрываете» ошибку'),tx('Imtihongacha 0 ta ochiq xato','К экзамену — 0 открытых ошибок')]}
+ else if(kind==='smart'){ic='🧠';h=tx('Aqlli mashq — eslab qolish tizimi','Умная тренировка — система запоминания');
+  lead=tx(`Bepul tarifda savollar tasodifiy chiqadi va <b>unutganlaringiz qaytib kelmaydi</b>. Aqlli mashq siz adashgan va unutayotgan savollarni aynan kerakli vaqtda qaytaradi — shu sabab tez yodlanadi.`,`На бесплатном тарифе вопросы идут случайно, и <b>забытые не возвращаются</b>. Умная тренировка возвращает ошибки и забываемые вопросы ровно тогда, когда нужно — так запоминается быстрее.`);
+  pts=[tx(`${W.length} ta xato + ${s.rest} ta yangi savol navbatda`,`В очереди ${W.length} ошибок + ${s.rest} новых вопросов`),tx('Har kuni 20 ta eng kerakli savol','Каждый день 20 самых нужных вопросов'),tx('Unutish boshlanganda — takrorlash','Повтор — как только начинаете забывать')]}
+ else if(kind==='real'){ic='⏱';h=tx('Haqiqiy imtihon simulyatori','Симулятор настоящего экзамена');
+  lead=tx(`Xuddi YHQ imtihonidagidek: <b>20 savol, 25 daqiqa, 3-xatoda imtihon tugaydi</b>, javob ko'rsatilmaydi. Ko'pchilik bilmagani uchun emas, <b>hayajondan</b> yiqiladi — buni oldindan uyda mashq qilgan odam imtihonda xotirjam bo'ladi.`,`Как на экзамене: <b>20 вопросов, 25 минут, на 3-й ошибке экзамен заканчивается</b>, ответы не показываются. Чаще проваливаются не от незнания, а <b>от волнения</b> — кто тренировался дома, на экзамене спокоен.`);
+  pts=[tx('Haqiqiy imtihon tartibi va vaqti','Настоящий порядок и время'),tx('Natija: o\'tdingiz / yiqildingiz','Итог: сдал / не сдал'),tx('Cheksiz urinish','Безлимитные попытки')]}
+ else if(kind==='bilet'){ic='🎫';h=tx(`${(arg||0)+1}-bilet yopiq`,`Билет ${(arg||0)+1} закрыт`);
+  lead=tx(`Bepul tarifda ${FREE_BILETS} ta bilet ochiq. Imtihonda esa <b>${BILETS.length} ta biletning istalgani</b> tushishi mumkin — qolgan ${BILETS.length-FREE_BILETS} tasini ko'rmagan holda kirish — tavakkal.`,`Бесплатно открыто ${FREE_BILETS} билета. А на экзамене может попасться <b>любой из ${BILETS.length}</b> — идти, не видев остальные ${BILETS.length-FREE_BILETS}, — риск.`);
+  pts=[tx(`Barcha ${BILETS.length} ta bilet`,`Все ${BILETS.length} билетов`),tx('Har bir bilet bo\'yicha natija','Результат по каждому билету'),tx('Imtihon rejimida yechish','Решение в режиме экзамена')]}
+ const risk=pp!=null?`<div class="cvf cvp"><span>🎲</span><p>${passLine(pp)}</p></div>`:'';
+ return `<div class="grab"></div><div class="lkh"><div class="lkbig">${ic}</div><h2>${h}</h2><p>${lead}</p></div>${body}${risk}
+ <div class="lkpts">${pts.map(x=>`<span>✓ ${x}</span>`).join('')}</div>
+ <div class="cvq">${tx("PRO — kuniga ~830 so'm. Qayta imtihonga ketadigan pul, vaqt va asab bundan ancha qimmat.","PRO — ~830 сум в день. Деньги, время и нервы на пересдачу стоят намного дороже.")}</div>${plansHTML()}
+ <button class="btn ghost full" style="margin-top:10px" data-act="close">${tx('Keyinroq','Позже')}</button>`}
+/* qulflangan plitkalarda PRO belgisi */
+{const _t=tileQ;tileQ=function(m,ic,t,sub,c,v=''){let h=_t(m,ic,t,sub,c,v);if(isPro()||!['smart','wrong','real','srs'].includes(m))return h;
+ return h.replace('class="tile"','class="tile lkt"').replace('</button>','<i class="lkb">🔒 PRO</i></button>')}}
+
 /* v66: kuchliroq, lekin halol undash — imtihondan o'tish ehtimoli (20 savol, ≤2 xato), bepul qoldiq, xatodan keyin eslatma */
 const passP=()=>{const ids=Object.keys(ans).filter(k=>QI[k]);if(ids.length<10)return null;const p=ids.filter(k=>ans[k]===1).length/ids.length;
  const C=(n,k)=>{let r=1;for(let i=1;i<=k;i++)r=r*(n-k+i)/i;return r};let t=0;for(let e=0;e<=2;e++)t+=C(20,e)*Math.pow(1-p,e)*Math.pow(p,20-e);return Math.round(t*100)};
@@ -1449,9 +1477,9 @@ const passLine=pp=>pp<50?tx(`Agar imtihon bugun bo'lsa, o'tish ehtimolingiz <b>~
  st.set('nudge_d',today());setTimeout(()=>{if(!sheet&&!quiz&&tab==='today'&&!isPro())openSheet(vNudge)},2500)}}
 
 {const _st=start;start=function(mode,arg){if(!isPro()){
- if(mode==='bilet'&&+arg>=FREE_BILETS)return openSheet(()=>vLockF('vip','Biletlar',`Bepul tarifda ${FREE_BILETS} ta bilet ochiq. PRO bilan barcha ${BILETS.length} ta bilet.`));
- if(mode==='smart'||mode==='srs')return openSheet(()=>vLockF('vip','Aqlli takrorlash','Xatolar va unutilayotgan savollar avtomatik qaytariladi. PRO va VIP tarifida.'));
- if(mode==='wrong')return openSheet(()=>vLockF('vip','Xatolar ustida ishlash','Xato qilgan savollaringizni qayta yechish — PRO va VIP tarifida.'))}
+ if(mode==='bilet'&&+arg>=FREE_BILETS)return openSheet(()=>vLockR('bilet',+arg));
+ if(mode==='smart'||mode==='srs')return openSheet(()=>vLockR('smart'));
+ if(mode==='wrong')return openSheet(()=>vLockR('wrong'))}
  return _st(mode,arg)}}
 const lockCard=(t,x)=>`<button class="card" data-act="pro" style="display:flex;gap:14px;align-items:center;width:100%;text-align:left;padding:16px"><span style="width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:var(--grad);color:#0B132B;flex:none">${IC.star||'★'}</span><span style="flex:1"><b style="display:block">${t} 🔒</b><small class="mut">${x}</small></span></button>`;
 {const _r=vReady;vReady=function(){return isPro()?_r():lockCard('Imtihonga tayyorlik tahlili','Tayyorlik foizi, zaif mavzular va kunlik reja — PRO tarifida')}}
