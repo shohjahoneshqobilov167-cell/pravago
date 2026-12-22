@@ -88,11 +88,11 @@ const YTC={ch:'UZ AvTo Haydovchilar TV',chUrl:'https://www.youtube.com/@uzavtoha
 let ytOn=false,ytCur=null;
 const buy=k=>{let u;
  if(k==='video')u=BOT+'?start=video';
- else{const _pp=k=>{try{return (typeof PROMO!=='undefined'&&PROMO&&PROMO.pct)?prPromo(k).toLocaleString('ru')+" so'm, promo kod "+PROMO.code:null}catch(e){return null}};
+ else{const _pc=()=>{try{return PROMO&&PROMO.code?PROMO:null}catch(e){return null}},_pp=k=>{const P=_pc();return P&&P.pct?prPromo(k).toLocaleString('ru')+" so'm":null};
   const nm={vip:"PRO ("+(_pp('vip')||"25 000 so'm")+")",max:"VIP ("+(_pp('max')||"79 000 so'm")+")"}[k]||'Pro';
   const tid=INTG&&TGW.initDataUnsafe&&TGW.initDataUnsafe.user?TGW.initDataUnsafe.user.id:'';
   const who=[prof&&prof.name,prof&&prof.phone?fph(prof.phone):'',tid?'ID '+tid:''].filter(Boolean).join(', ');
-  u='https://t.me/'+ADMIN_TG+'?text='+encodeURIComponent(`Assalomu alaykum! Prava.Go ${nm} tarifini olaman. Karta raqamini yuboring.${who?'\n'+who:''}`)}
+  u='https://t.me/'+ADMIN_TG+'?text='+encodeURIComponent(`Assalomu alaykum! Prava.Go ${nm} tarifini olaman. Karta raqamini yuboring.${_pc()?'\nPromo kod: '+_pc().code:''}${who?'\n'+who:''}`)}
  try{if(INTG){TGW.openTelegramLink(u);return}}catch(e){}window.open(u,'_blank')||(location.href=u)};
 const goal=()=>(prof&&prof.goal)||20;
 const IC={
@@ -1115,9 +1115,13 @@ function vRef(){if(!REF)refPull();const R=REF||{};return `<div class="wrap">${ba
 /* --- promo kod --- */
 let PROMO=st.get('promo',null);
 const PRBASE={vip:25000,max:79000};const prPromo=k=>{const b=PRBASE[k]||0,p=PROMO&&PROMO.pct||0;return p?Math.round(b*(100-p)/100):b};
-const promoBox=()=>`<div class="prm">${PROMO&&PROMO.pct?`<div class="prmok">🎉 <b>${esc(PROMO.code)}</b> — ${PROMO.pct}% chegirma qo'llandi${` · PRO <b>${prPromo('vip').toLocaleString('ru')} so'm</b> · VIP ${prPromo('max').toLocaleString('ru')} so'm`}<button class="lnk" data-act="prmx">bekor qilish</button></div>`:`<input class="in" id="prmi" placeholder="Promo kodingiz bormi? Shu yerga yozing" autocomplete="off" data-nocyr><button class="btn ghost sm" data-act="prmok">Qo'llash</button>`}</div>`;
+const promoBox=()=>`<div class="prm">${PROMO&&!PROMO.pct?`<div class="prmok">🏷 <b>${esc(PROMO.code)}</b> — admin bilan yozishmada yuboriladi<button class="lnk" data-act="prmx">bekor qilish</button></div>`:PROMO&&PROMO.pct?`<div class="prmok">🎉 <b>${esc(PROMO.code)}</b> — ${PROMO.pct}% chegirma qo'llandi${` · PRO <b>${prPromo('vip').toLocaleString('ru')} so'm</b> · VIP ${prPromo('max').toLocaleString('ru')} so'm`}<button class="lnk" data-act="prmx">bekor qilish</button></div>`:`<input class="in" id="prmi" placeholder="Promo kodingiz bormi? Shu yerga yozing" autocomplete="off" data-nocyr><button class="btn ghost sm" data-act="prmok">Qo'llash</button>`}</div>`;
 {const _p=plansHTML;plansHTML=function(){return _p()+promoBox()}}
-async function promoApply(code){try{const r=await fetch(TGAPI+'/api/promo',{method:'POST',headers:{...authH(),'Content-Type':'application/json'},body:JSON.stringify({code})});const j=await r.json();if(!r.ok)throw new Error(j.error||'Xato');PROMO=j.pct?j:null;st.set('promo',PROMO);toast(j.pct?`✅ ${j.pct}% chegirma qo'llandi — to'lovda hisoblanadi`:'Promo kod bekor qilindi');render()}catch(e){toast(e.message||"Promo kodni tekshirib bo'lmadi")}}
+const PROMOS={PRAVA19:24};
+function promoApply(code){code=String(code||'').toUpperCase().replace(/[^A-Z0-9]/g,'').slice(0,24);
+ if(!code){PROMO=null;st.set('promo',null);toast('Promo kod bekor qilindi');render();return}
+ const pct=PROMOS[code]||0;PROMO={code,pct};st.set('promo',PROMO);
+ toast(pct?`✅ ${code} — PRO ${prPromo('vip').toLocaleString('ru')} so'm`:`Promo kod adminga yuboriladi — admin tekshiradi`);render()}
 /* --- Yangi yil --- */
 const NY=(()=>{const n=new Date(),m=n.getMonth(),d=n.getDate();return (m===11&&d>=1)||(m===0&&d<=14)})();
 const nyLeft=()=>{const n=new Date(),t=new Date(n.getFullYear()+(n.getMonth()===11?1:0),0,1);return Math.max(0,Math.ceil((t-n)/864e5))};
