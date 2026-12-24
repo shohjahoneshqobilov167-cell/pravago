@@ -75,13 +75,20 @@ async function doLogin(name,phone){
  if(loginBusy)return;loginBusy=true;loginErr=null;render();
  try{const r=await fetch(TGAPI+'/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name,phone})});
   const j=await r.json().catch(()=>({}));
-  if(!r.ok){loginErr={code:j.error||'err',msg:j.message||"Server bilan bog'lanib bo'lmadi"};return}
+  if(!r.ok){if(r.status===429||j.error==='input'){loginErr={code:j.error||'err',msg:j.message||"Server bilan bog'lanib bo'lmadi"};return}
+   guestIn(name,phone);return}
   ans={};marks=new Set();streak={n:0,last:''};days=[];best=null;daily=null;bil={};st.set('pts',0);st.set('usage',{});
   prof={name:j.name||name,phone:j.phone,tok:j.token,goal:20,time:'09:00',sms:false,vib:true,pro:false};
   PLAN=['vip','max'].includes(j.plan)?j.plan:'free';saveLocal();syncReady=false;await pullProg();tab='today';
- }catch(e){loginErr={code:'net',msg:"Internet aloqasini tekshiring"}}
+ }catch(e){guestIn(name,phone)}
  finally{loginBusy=false;render()}
 }
+/* v69: istalgan ism va raqam bilan kirish — server tanimasa, shu qurilmada hisob ochiladi (natijalar shu yerda saqlanadi) */
+function guestIn(name,phone){prof=Object.assign({},prof||{},{name:String(name||'').slice(0,40),phone:phone||null,guest:true,goal:20,time:'09:00',sms:false,vib:true,pro:false});
+ if(!prof.gid)prof.gid='W'+Math.floor(100000+Math.random()*900000);PLAN='free';saveLocal();tab='today';loginErr=null}
+async function guestUp(){if(!prof||!prof.guest||prof.tok||!TGAPI)return;try{const r=await fetch(TGAPI+'/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({name:prof.name,phone:prof.phone})});
+ const j=await r.json().catch(()=>({}));if(r.ok&&j.token){prof.tok=j.token;delete prof.guest;PLAN=['vip','max'].includes(j.plan)?j.plan:'free';saveLocal();syncReady=true;pushProg();render()}}catch(e){}}
+setTimeout(guestUp,1500);
 const ADMIN_TG='Shox_jaxon1';
 /* YouTube video darslar: "UZ AvTo Haydovchilar TV" kanali, ketma-ket */
 const YTC={ch:'UZ AvTo Haydovchilar TV',chUrl:'https://www.youtube.com/@uzavtohaydovchilartv437',list:'PL-x-5LDuVyNZCo0YiKERL7fIs4VQZx_Mb',items:[]};
@@ -92,7 +99,7 @@ const buy=k=>{let u;
  else{const _pc=()=>{try{return PROMO&&PROMO.code?PROMO:null}catch(e){return null}},_pp=k=>{const P=_pc();return P&&P.pct?prPromo(k).toLocaleString('ru')+" so'm":null};
   const nm={vip:"PRO ("+(_pp('vip')||"25 000 so'm")+")",max:"VIP ("+(_pp('max')||"79 000 so'm")+")"}[k]||'Pro';
   const tid=INTG&&TGW.initDataUnsafe&&TGW.initDataUnsafe.user?TGW.initDataUnsafe.user.id:'';
-  const who=[prof&&prof.name,prof&&prof.phone?fph(prof.phone):'',tid?'ID '+tid:''].filter(Boolean).join(', ');
+  const who=[prof&&prof.name,prof&&prof.phone?fph(prof.phone):'',tid?'ID '+tid:'',(!tid&&prof&&prof.gid&&!prof.tok)?'sayt '+prof.gid:''].filter(Boolean).join(', ');
   u='https://t.me/'+ADMIN_TG+'?text='+encodeURIComponent(`Assalomu alaykum! Prava.Go ${nm} tarifini olaman. Karta raqamini yuboring.${_pc()?'\nPromo kod: '+_pc().code:''}${who?'\n'+who:''}`)}
  try{if(INTG){TGW.openTelegramLink(u);return}}catch(e){}window.open(u,'_blank')||(location.href=u)};
 const goal=()=>(prof&&prof.goal)||20;
@@ -725,7 +732,7 @@ const NAV=[['today','Bugun','home'],['train','Mashq','train'],['signs','Belgilar
 function render(){
  if(INTG&&TGW.BackButton){try{const back=!!sheet||tab==='chat'||tab==='duel'||tab==='quiz'||tab==='result'||tab==='cat'||tab==='qpage'||['cheat','centers','instr','faq','bilets','bank','ai','ach','lb','ref'].includes(tab)||(tab==='signs'&&signCat!=='Barchasi')||(tab==='learn'&&(lesson!=null||ytOn));back?TGW.BackButton.show():TGW.BackButton.hide()}catch(e){}}
  if(!st.get('guide',0)){root.innerHTML=vGuide();return}
- if(!INTG&&!(prof&&prof.tok)){root.innerHTML=vLogin();return}
+ if(!INTG&&!(prof&&(prof.tok||prof.guest))){root.innerHTML=vLogin();return}
  if(!prof){root.innerHTML=vOnboard();return}
  const inQ=tab==='quiz'||tab==='result'||tab==='duel'||tab==='chat';
  const v=({bilets:vBilets,bank:vBank,today:vToday,train:vTrain,signs:vSigns,learn:vLearn,me:vMe,quiz:vQuiz,result:vResult,cat:vCat,qpage:vQPage,duel:vDuel,chat:vChat,cheat:vCheat,centers:vCenters,instr:vInstr,faq:vFaq,ai:vAI,ach:vAch,lb:vLB,ref:vRef}[tab]||vToday)();
@@ -1364,7 +1371,7 @@ vLogin=function(){const e=loginErr,d=loginV;const ph=regFmt(d.phone||'');
  return `<div class="auth"><div class="ahd">Kirish,<br><em>bir zumda.</em></div>
  <div class="steps"><span><b>1</b> Telegram</span><i style="--s:1"></i><span class="on"><b>2</b> Kirish</span></div>
  <form class="acard ${e?'shake':''}" data-form="login" novalidate>
- <div class="alogo">${ICR.shield}</div><h2>Xush kelibsiz</h2><p>Telegram botdagi ismingiz va ulangan raqamingizni kiriting</p>
+ <div class="alogo">${ICR.shield}</div><h2>Xush kelibsiz</h2><p>${tx('Ismingiz va telefon raqamingizni kiriting','Введите имя и номер телефона')}</p>
  <div class="fl ${e&&e.code==='bad_name'?'bad':''}">${ICR.user}<input id="ln" name="name" placeholder=" " autocomplete="given-name" maxlength="40" value="${esc(d.name||'')}"><label for="ln">Ism</label></div>
  <div class="fl ${e&&e.code!=='bad_name'?'bad':''}">${ICR.tel}<input id="lp" name="phone" placeholder=" " inputmode="tel" autocomplete="tel" value="${esc(d.phone||'+998 ')}"><label for="lp">Telefon raqami</label></div>
  ${e?`<div class="ferr">${ICR.err}${esc(e.msg)}</div>`:''}
@@ -1451,7 +1458,7 @@ let WLOK=false;if(!INTG&&TGAPI)fetch(TGAPI+'/api/weblogin/poll?n=AAAAAAAAAAAAAAA
  :`<button type="button" class="abtn wltg ${WL&&WL.st==='load'?'busy':''}" data-act="wl">${WL&&WL.st==='load'?'':`<span>✈️ ${tx("Telegram orqali kirish","Войти через Telegram")}</span>${ICR.arr}`}</button>
   <p class="wlsub">${tx("Birinchi marta bo'lsa ham shu tugma — ro'yxatdan o'tish 10 soniya.","Если вы впервые — эта же кнопка, регистрация за 10 секунд.")}</p>
   ${WL&&WL.st==='err'?`<div class="ferr">${ICR.err}${esc(WL.msg)}</div>`:''}<div class="wlor"><span>${tx("yoki ism va raqam bilan","или по имени и номеру")}</span></div>`;
- return h.replace('<p>Telegram botdagi ismingiz va ulangan raqamingizni kiriting</p>','<p>'+tx("Botdagi barcha imkoniyatlar endi saytda ham","Все возможности бота теперь и на сайте")+'</p>'+tgb)}}
+ return h.replace('<p>'+tx('Ismingiz va telefon raqamingizni kiriting','Введите имя и номер телефона')+'</p>','<p>'+tx("Botdagi barcha imkoniyatlar endi saytda ham","Все возможности бота теперь и на сайте")+'</p>'+tgb)}}
 
 /* v67: pullik bo'limlar uchun shaxsiy, ta'sirli qulf oynalari */
 function vLockR(kind,arg){const s=cvStats(),pp=passP(),W=wrongIds();
