@@ -1377,7 +1377,7 @@ vLogin=function(){const e=loginErr,d=loginV;const ph=regFmt(d.phone||'');
  ${e?`<div class="ferr">${ICR.err}${esc(e.msg)}</div>`:''}
  <button class="abtn ${loginBusy?'busy':''}" type="submit">${loginBusy?'':`<span>${e?'Qayta urinish':'Kirish'}</span>${ICR.arr}`}</button></form>
  ${e&&e.code==='no_user'?`<a class="btn full" href="${BOT}?start=phone" target="_blank" rel="noopener">Telegram botda raqamni ulash</a>`:''}
- <p class="anote">${tx("Hisobingiz yo'qmi? «Telegram orqali kirish» tugmasini bosing — hisob avtomatik ochiladi.","Нет аккаунта? Нажмите «Войти через Telegram» — аккаунт создастся автоматически.")}</p></div>`};
+ <p class="anote">${tx("Hisobingiz yo'qmi? Ism va raqamingizni yozib «Kirish»ni bosing — hisob avtomatik ochiladi.","Нет аккаунта? Введите имя и номер и нажмите «Войти» — аккаунт создастся автоматически.")}</p></div>`};
 /* render: darvoza + pastki menyu pufagi */
 {const _r=render;let navX=null;render=function(){
  if(WELC){if(!root.querySelector('.welc'))root.innerHTML=vWelc();return}

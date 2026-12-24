@@ -990,14 +990,25 @@ nav.tabs .bub::before{width:calc(100% - 6px)!important;height:100%!important;bor
 .wlsp{width:34px;height:34px;border-radius:50%;border:3px solid rgba(91,192,222,.25);border-top-color:#5BC0DE;animation:wlr 1s linear infinite}
 @keyframes wlr{to{transform:rotate(360deg)}}
 .acard:has(.wlw) .fl,.acard:has(.wlw) button[type=submit],.acard:has(.wlw) .ferr{display:none!important}
+/* v71: kompyuterda kirish/ro'yxatdan o'tish — o'rtada ixcham kartochka */
+@media (min-width:700px){
+ .auth{justify-content:center!important;align-items:center!important}
+ .auth>*:not(canvas):not(.snow){width:100%;max-width:440px;box-sizing:border-box}
+ .auth .ahd{text-align:center}
+ .auth .steps{max-width:100%}
+ .auth .acard{width:100%;box-sizing:border-box;padding:28px!important;border-radius:24px!important;box-shadow:0 30px 80px -30px rgba(0,0,0,.7),0 0 0 1px rgba(91,192,222,.12)!important}
+ .auth .alogo{margin-left:auto!important;margin-right:auto!important}
+ .auth .acard h2,.auth .acard>p{text-align:center}
+ .auth .anote{text-align:center}
+}
 
 </style>
 </head>
 <body>
 <div id="root"><p style="padding:24px">Yuklanmoqda…</p></div>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
-<script src="bank.js?v=71"></script>
-<script src="data.js?v=71"></script>
-<script src="app.js?v=71"></script>
+<script src="bank.js?v=72"></script>
+<script src="data.js?v=72"></script>
+<script src="app.js?v=72"></script>
 </body>
 </html>
