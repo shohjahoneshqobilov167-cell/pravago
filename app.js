@@ -1430,7 +1430,7 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  const t2=(s.late?tx(`Imtihongacha ${s.l} kun, bepul tarifda hammasiga ${s.need} kun kerak`,`До экзамена ${s.l} дн., на бесплатном на всё нужно ${s.need} дн.`):tx(`Qolgan ${s.rest} ta savolga bepulda ${s.need} kun · PRO bilan cheklovsiz`,`На оставшиеся ${s.rest} вопросов бесплатно — ${s.need} дн. · с PRO без ограничений`))+(s.wr?tx(` · ${s.wr} ta xato kutmoqda`,` · ${s.wr} ошибок ждут`):'');
  const b=`<button class="card cvb" data-act="nudge"><div class="cvbt"><b>${t1}</b><span>PRO →</span></div>
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
- const i=h.indexOf('<div class="exq"');return i>0?h.slice(0,i)+b+h.slice(i):b+h}}
+ const W='<div class="wrap hm hm2">',i=h.indexOf(W);return i>=0?h.slice(0,i+W.length)+b+h.slice(i+W.length):b+h}}
 acts.nudge=()=>openSheet(vNudge);
 /* v68: saytda Telegram orqali kirish / ro'yxatdan o'tish (bot bir martalik kodni tasdiqlaydi) */
 let WL=null,WLT=null;
