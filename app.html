@@ -1001,14 +1001,21 @@ nav.tabs .bub::before{width:calc(100% - 6px)!important;height:100%!important;bor
  .auth .acard h2,.auth .acard>p{text-align:center}
  .auth .anote{text-align:center}
 }
+/* v74: kompyuterda bo'limlar to'liq kenglikda — ikki yonda bo'sh joy qolmaydi */
+@media (min-width:760px){
+ main{max-width:none!important;padding-left:32px!important;padding-right:32px!important}
+ .hm2,.wrap.hm,.nyb{max-width:none!important;margin-left:0!important;margin-right:0!important}
+ .dtop{max-width:none!important}
+ main .wrap,main .narrow,main .wrap.narrow{max-width:none!important;margin-left:0!important;margin-right:0!important}
+}
 
 </style>
 </head>
 <body>
 <div id="root"><p style="padding:24px">Yuklanmoqda…</p></div>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
-<script src="bank.js?v=73"></script>
-<script src="data.js?v=73"></script>
-<script src="app.js?v=73"></script>
+<script src="bank.js?v=74"></script>
+<script src="data.js?v=74"></script>
+<script src="app.js?v=74"></script>
 </body>
 </html>
