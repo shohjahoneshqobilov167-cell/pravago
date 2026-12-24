@@ -290,7 +290,7 @@ function vUser(){if(!U)return '';if(U.loading)return `<div class="dr" data-close
  <div class="h4">Tez qo'shish (+30 kun)</div><div style="display:flex;gap:10px"><button class="btn y" data-g="${u.id}" data-p="vip" data-n="${esc(u.name)}">PRO berish</button><button class="btn" data-g="${u.id}" data-p="max" data-n="${esc(u.name)}">VIP berish</button>${u.username?`<a class="btn gh" href="https://t.me/${esc(u.username)}" target="_blank" rel="noopener">Yozish</a>`:''}</div>
  </div></div>`}
 function vPin(){const dots=[0,1,2,3].map(i=>`<i class="${i<pinIn.length?'f':''}"></i>`).join('');const k=['1','2','3','4','5','6','7','8','9','','0','⌫'].map(x=>x?`<button data-k="${x}">${x}</button>`:'<span></span>').join('');
- return `<div class="pin c"><span class="lg"><i></i></span><h1>Admin panel</h1><p>4 xonali PIN kodni kiriting</p><div class="pd ${pinErr?'bad':''}">${dots}</div><p class="pe">${esc(pinErr)}</p><div class="kp">${k}</div></div>`}
+ return `<div class="pin c"><span class="lg" style="padding:0;overflow:hidden;background:none"><img src="img/logo-mk.png" alt="" style="width:100%;height:100%;display:block"></span><h1>Admin panel</h1><p>4 xonali PIN kodni kiriting</p><div class="pd ${pinErr?'bad':''}">${dots}</div><p class="pe">${esc(pinErr)}</p><div class="kp">${k}</div></div>`}
 const TT={loc:'Lokatsiya',promo:'Promo kodlar',cq:"Savol qo'shish",dash:'Dashboard',online:'Hozir onlayn',users:'Foydalanuvchilar',bilets:'Biletlar',rating:'Reyting',duel:'Jang 1×1',activity:'Kirishlar tarixi',pay:"To'lovlar"};
 function render(){
  if(needPin){root.innerHTML=vPin();return}
@@ -299,7 +299,7 @@ function render(){
  const fq=document.activeElement&&document.activeElement.id,sel=fq&&document.activeElement.selectionStart;
  const body={dash:vDash,online:vOnline,users:vUsers,bilets:vBilets,rating:vRating,duel:vDuel,activity:vActivity,pay:vPay,subs:vSubs,cq:vCQ,promo:vPromo,loc:vLoc}[tab]();
  const nav=NAV.map(n=>n.length===1?`<div class="sec">${n[0]}</div>`:`<button class="nv ${tab===n[0]?'on':''}" data-t="${n[0]}">${IC[n[1]]}${n[2]}${n[3]==='on'&&D.online.length?`<span class="bd g">${D.online.length}</span>`:''}</button>`).join('');
- root.innerHTML=`<div class="app"><aside><div class="brand"><span class="lg"><i></i></span><b>PRAVA.GO</b></div>${nav}</aside>
+ root.innerHTML=`<div class="app"><aside><div class="brand"><span class="lg" style="padding:0;overflow:hidden;background:none"><img src="img/logo-mk.png" alt="" style="width:100%;height:100%;display:block"></span><b>PRAVA.GO</b></div>${nav}</aside>
  <main class="${tab!==render._lt?'an':''}"><div class="top"><label class="srch">${IC.search}<input id="gq" placeholder="Foydalanuvchini qidirish…" value="${esc(tab==='users'?q:'')}" autocomplete="off"><kbd>⌘K</kbd></label><span class="upd"><span class="dot"></span><span>${new Date(D.now*1000).toLocaleTimeString('uz-UZ',{timeZone:'Asia/Tashkent',hour:'2-digit',minute:'2-digit'})}</span></span><button class="tb" data-r="1" title="Yangilash">${IC.ref}</button><div class="me">S</div></div>
  <div class="mtabs">${NAV.filter(n=>n.length>1).map(n=>`<button class="nv ${tab===n[0]?'on':''}" data-t="${n[0]}">${IC[n[1]]}${n[2]}</button>`).join('')}</div>
  ${body}</main></div>${vUser()}`;
