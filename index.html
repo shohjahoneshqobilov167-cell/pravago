@@ -433,6 +433,7 @@ body{background:radial-gradient(ellipse 70% 40% at 0% 0%,rgba(91,192,222,.18),tr
 @media (max-width:640px){.pgi .lb1{top:-2.4em}.pgi .lb2{bottom:-3em}}
 @media (prefers-reduced-motion:reduce){.pgi *,.pgi *::before,.pgi *::after{animation:none!important}}
 .logo i{background:url(img/logo-mk.png) center/cover no-repeat!important;border:0!important}.logo i::after{content:none!important}
+.hin{margin-right:8px}.nav nav a{flex:none}@media(max-width:560px){.hin{display:inline-flex!important;min-height:36px!important;padding:0 14px!important;font-size:13px!important;margin-left:auto}}
 </style>
 <link rel="stylesheet" href="news.css">
 </head>
@@ -441,7 +442,7 @@ body{background:radial-gradient(ellipse 70% 40% at 0% 0%,rgba(91,192,222,.18),tr
  <a class="logo" href="./" aria-label="Prava.Go"><i></i>Prava.Go</a>
  <nav aria-label="Menu"><a href="#sinab" data-i="nav1">Sinab ko'ring</a><a href="#imkoniyat" data-i="nav2">Imkoniyatlar</a><a href="#taqqoslash" data-i="nav3">Taqqoslash</a><a href="#narx" data-i="nav4">Narxlar</a><a href="#savol" data-i="nav5">Savol-javob</a><a href="yangiliklar.html" data-i="n_nav">Yangiliklar</a></nav>
  <div class="lang" role="group" aria-label="Til / Язык"><button data-lang="uz" class="on">UZ</button><button data-lang="ru">RU</button></div>
- <button class="btn acc" data-reg data-i="cta0">Bepul boshlash</button>
+ <a class="btn ghost hin" href="app.html" data-i="nav_in">Kirish</a><button class="btn acc" data-reg data-i="cta0">Bepul boshlash</button>
 </div></header>
 
 <main>
@@ -555,7 +556,7 @@ body{background:radial-gradient(ellipse 70% 40% at 0% 0%,rgba(91,192,222,.18),tr
 </div><div class="wrap" style="margin-top:24px">© 2026 Prava.Go</div></footer>
 
 <form name="royxat" hidden><input name="ism"><input name="telefon"><input name="vaqt"><input name="til"><input name="hp"></form>
-<dialog id="reg" aria-labelledby="regT"><div class="dh"><h2 id="regT" style="font-size:22px" data-i="g_h">Ro'yxatdan o'tish</h2><p data-i="g_p">Keyin Telegram botga o'tasiz</p><button class="x" data-close aria-label="X"><svg width="16" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 4l12 12M16 4 4 16"/></svg></button></div><div class="db" id="dlgBox"></div></dialog>
+<dialog id="reg" aria-labelledby="regT"><div class="dh"><h2 id="regT" style="font-size:22px" data-i="g_h">Ro'yxatdan o'tish</h2><p data-i="g_p">Saytda yoki Telegram botda</p><button class="x" data-close aria-label="X"><svg width="16" viewBox="0 0 20 20" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M4 4l12 12M16 4 4 16"/></svg></button></div><div class="db" id="dlgBox"></div></dialog>
 
 <script>
 {
@@ -580,6 +581,7 @@ const T={
  e_k:U("Haqiqiy imtihon","Настоящий экзамен"),e_h:U("Raqamlarni bilib boring","Знайте цифры заранее"),e_src:U("Manba:","Источник:"),e_src2:U("Qoidalar o'zgarishi mumkin — imtihon oldidan rasmiy ma'lumotni tekshiring.","Правила могут меняться — перед экзаменом проверьте официальную информацию."),
  p_k:U("Narxlar","Цены"),p_h:U("Bepul boshlang. Kerak bo'lsa — cheklovsiz","Начните бесплатно. Нужно больше — без ограничений"),p_p:U("Obuna avtomatik yechib olinmaydi.","Подписка не списывается автоматически."),
  p_pay:U("<b>To'lov qanday:</b> tarifni tanlang → admin (@Shox_jaxon1) bilan yozishma ochiladi → kartaga o'tkazib, chekni yuborasiz → admin tarifni ochib beradi.","<b>Как оплатить:</b> выберите тариф → откроется чат с админом (@Shox_jaxon1) → переведите на карту и отправьте чек → админ откроет тариф."),
+ reg_web:U("🌐 Saytda boshlash","🌐 Начать на сайте"),reg_or:U("yoki Telegram bot orqali:","или через Telegram-бота:"),nav_in:U("Kirish","Войти"),
  n_k:U("Yangiliklar","Новости"),n_h:U("Kanaldagi so'nggi foydali postlar","Последние полезные посты канала"),n_all:U("Barcha yangiliklar","Все новости"),n_ch:U("Telegram kanal","Telegram-канал"),n_nav:U("Yangiliklar","Новости"),
  q_k:U("Savol-javob","Вопросы и ответы"),q_h:U("Ko'p beriladigan savollar","Частые вопросы"),
  k_k:U("Boshlash","Начать"),k_h:U("Bugun mashq qiling — imtihonda 2 ta xato huquqi bor","Тренируйтесь сегодня — на экзамене можно ошибиться только дважды"),k_p:U("Ro'yxatdan o'tish bir daqiqa. Keyin Telegram botga o'tasiz va birinchi 20 savol shu zahoti tayyor.","Регистрация за минуту. Затем вы перейдёте в Telegram-бот — первые 20 вопросов уже ждут."),
@@ -587,7 +589,7 @@ const T={
  ft1:U("Savollar o'quv maqsadida tuzilgan va rasmiy imtihon bazasining nusxasi emas.","Вопросы составлены в учебных целях и не являются копией официальной базы экзамена."),ft2:U("Yo'l harakati qoidalari — lex.uz","Правила дорожного движения — lex.uz"),ft3:U("Bo'limlar","Разделы"),ft4:U("Ilovani ochish","Открыть приложение"),ft5:U("Aloqa","Контакты"),
  nav6:U("Bo'limlar","Разделы"),pr_h:U("Prava.Go'ning beshta bo'limi: savollar, chorrahalar va imtihon uchun","Пять разделов Prava.Go: вопросы, перекрёстки и экзамен"),
  eco_l:U("Siz qayerda mashq qilasiz","Где вы тренируетесь"),eco_r:U("Siz nima olasiz","Что вы получаете"),eco_hub:U("5 ta bo'lim · 1235 savol","5 разделов · 1235 вопросов"),fin_h:U("Imtihonga tayyormisiz?","Готовы к экзамену?"),
- g_h:U("Ro'yxatdan o'tish","Регистрация"),g_p:U("Keyin Telegram botga o'tasiz","Затем вы перейдёте в Telegram-бот"),
+ g_h:U("Ro'yxatdan o'tish","Регистрация"),g_p:U("Saytda yoki Telegram botda","На сайте или в Telegram-боте"),
  fm_name:U("Ismingiz","Ваше имя"),fm_ph_name:U("Masalan, Aziz","Например, Азиз"),fm_tel:U("Telefon raqam","Номер телефона"),fm_time:U("Eslatma qachon kelsin?","Когда присылать напоминание?"),fm_go:U("Davom etish","Продолжить"),fm_cons:U("Davom etish orqali ma'lumotlaringiz kunlik eslatmalar uchun ishlatilishiga rozilik bildirasiz.","Продолжая, вы соглашаетесь, что данные будут использованы для ежедневных напоминаний."),
  fm_e1:U("Ismingizni kiriting","Введите имя"),fm_e2:U("Raqamni to'liq kiriting: 90 123 45 67","Введите номер полностью: 90 123 45 67"),fm_send:U("Yuborilmoqda…","Отправляем…"),fm_thx:U("Rahmat, ","Спасибо, "),fm_next:U("Endi Telegram botga o'ting va \"Start\" tugmasini bosing.","Теперь перейдите в Telegram-бот и нажмите «Start»."),fm_bot:U("Telegram botga o'tish","Перейти в Telegram-бот"),
  tr_ok:U("To'g'ri! ","Верно! "),tr_no:U("Noto'g'ri. ","Неверно. "),tr_band:U("YHQ, {n}-band","ПДД, п. {n}"),tr_sign:U("Yo'l belgisi 2.1","Знак 2.1"),tr_go:U("Bugungi 20 savolni boshlash","Начать сегодняшние 20 вопросов"),
@@ -762,7 +764,7 @@ function rStatic(){
  $('#faq').innerHTML=FAQ.map((f,i)=>`<details ${i===0?'open':''}><summary>${esc(g(f[0]))}</summary><p>${esc(g(f[1]))}</p></details>`).join('');
 }
 const buyUrl=k=>'https://t.me/Shox_jaxon1?text='+encodeURIComponent(L==='ru'?`Здравствуйте! Хочу купить PRAVA.GO ${k==='vip'?'PRO':'VIP'} (${k==='vip'?'25 000':'79 000'} сум).`:`Assalomu alaykum! PRAVA.GO ${k==='vip'?'PRO':'VIP'} (${k==='vip'?'25 000':'79 000'} so'm) olmoqchiman.`);
-function formHTML(){return `<form class="regForm" novalidate><input type="text" name="hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+function formHTML(){return `<a class="btn acc" style="width:100%;display:flex;justify-content:center;margin-bottom:10px" href="app.html">${t('reg_web')}</a><p class="small" style="text-align:center;margin:0 0 14px;opacity:.75">${t('reg_or')}</p><form class="regForm" novalidate><input type="text" name="hp" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
  <label>${t('fm_name')}<input name="ism" autocomplete="given-name" required maxlength="60" placeholder="${esc(t('fm_ph_name'))}" style="margin-top:6px"></label>
  <label>${t('fm_tel')}<div class="ph" style="margin-top:6px"><span>+998</span><input name="telefon" inputmode="tel" autocomplete="tel-national" required placeholder="90 123 45 67" maxlength="12"></div></label>
  <label>${t('fm_time')}<select name="vaqt" style="margin-top:6px">${['07:00','08:00','09:00','12:00','18:00','20:00','21:00'].map(v=>`<option ${v==='09:00'?'selected':''}>${v}</option>`).join('')}</select></label>

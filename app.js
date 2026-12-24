@@ -1370,7 +1370,7 @@ vLogin=function(){const e=loginErr,d=loginV;const ph=regFmt(d.phone||'');
  ${e?`<div class="ferr">${ICR.err}${esc(e.msg)}</div>`:''}
  <button class="abtn ${loginBusy?'busy':''}" type="submit">${loginBusy?'':`<span>${e?'Qayta urinish':'Kirish'}</span>${ICR.arr}`}</button></form>
  ${e&&e.code==='no_user'?`<a class="btn full" href="${BOT}?start=phone" target="_blank" rel="noopener">Telegram botda raqamni ulash</a>`:''}
- <p class="anote">Hisobingiz yo'qmi? <a href="${BOT}?start=phone" target="_blank" rel="noopener">@PravaPro_UzBot</a> ni oching va raqamingizni yuboring.</p></div>`};
+ <p class="anote">${tx("Hisobingiz yo'qmi? «Telegram orqali kirish» tugmasini bosing — hisob avtomatik ochiladi.","Нет аккаунта? Нажмите «Войти через Telegram» — аккаунт создастся автоматически.")}</p></div>`};
 /* render: darvoza + pastki menyu pufagi */
 {const _r=render;let navX=null;render=function(){
  if(WELC){if(!root.querySelector('.welc'))root.innerHTML=vWelc();return}
@@ -1425,6 +1425,34 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
  const i=h.indexOf('<div class="exq"');return i>0?h.slice(0,i)+b+h.slice(i):b+h}}
 acts.nudge=()=>openSheet(vNudge);
+/* v68: saytda Telegram orqali kirish / ro'yxatdan o'tish (bot bir martalik kodni tasdiqlaydi) */
+let WL=null,WLT=null;
+function wlDone(j){clearInterval(WLT);WL=null;
+ ans={};marks=new Set();streak={n:0,last:''};days=[];best=null;daily=null;bil={};st.set('pts',0);st.set('usage',{});
+ prof={name:j.name||'',phone:j.phone||null,tok:j.token,goal:20,time:'09:00',sms:false,vib:true,pro:false};
+ PLAN=['vip','max'].includes(j.plan)?j.plan:'free';saveLocal();syncReady=false;tab='today';render();pullProg().then(()=>render())}
+acts.wl=async()=>{if(WL&&WL.st==='load')return;WL={st:'load'};render();
+ try{const r=await fetch(TGAPI+'/api/weblogin/new',{method:'POST'});const j=await r.json().catch(()=>({}));if(!r.ok||!j.nonce)throw j;
+  WL={st:'wait',n:j.nonce,t0:Date.now()};render();
+  try{window.open(BOT+'?start=web_'+j.nonce,'_blank','noopener')}catch(e){}
+  clearInterval(WLT);WLT=setInterval(async()=>{if(!WL||WL.st!=='wait'){clearInterval(WLT);return}
+   if(Date.now()-WL.t0>600000){clearInterval(WLT);WL={st:'err',msg:tx("Vaqt tugadi. Qaytadan bosing.","Время вышло. Нажмите ещё раз.")};render();return}
+   try{const q=await fetch(TGAPI+'/api/weblogin/poll?n='+WL.n);const k=await q.json().catch(()=>({}));
+    if(q.ok&&k.token)return wlDone(k);
+    if(q.status===410){clearInterval(WLT);WL={st:'err',msg:k.message||tx("Kod eskirdi. Qaytadan bosing.","Код устарел. Нажмите ещё раз.")};render()}}catch(e){}},2000)
+ }catch(e){WL={st:'err',msg:(e&&e.message)||tx("Server bilan bog'lanib bo'lmadi. Internetni tekshiring.","Не удалось связаться с сервером. Проверьте интернет.")};render()}};
+acts.wlx=()=>{clearInterval(WLT);WL=null;render()};
+let WLOK=false;if(!INTG&&TGAPI)fetch(TGAPI+'/api/weblogin/poll?n=AAAAAAAAAAAAAAAA').then(r=>{if(r.status!==404){WLOK=true;if(!(prof&&prof.tok))render()}}).catch(()=>{});
+{const _vl=vLogin;vLogin=function(){const h=_vl();if(!WLOK&&!WL)return h;
+ const tgb=WL&&WL.st==='wait'?`<div class="wlw"><div class="wlsp"></div><b>${tx("Telegram'da tasdiqlang","Подтвердите в Telegram")}</b>
+  <p>${tx("Botda «✅ Ha, men kiryapman» tugmasini bosing — sayt o'zi ochiladi.","В боте нажмите «✅ Да, это я» — сайт откроется сам.")}</p>
+  <a class="abtn" href="${BOT}?start=web_${WL.n}" target="_blank" rel="noopener"><span>${tx("Telegram'ni ochish","Открыть Telegram")}</span>${ICR.arr}</a>
+  <button type="button" class="lnk" data-act="wlx">${tx("Bekor qilish","Отмена")}</button></div>`
+ :`<button type="button" class="abtn wltg ${WL&&WL.st==='load'?'busy':''}" data-act="wl">${WL&&WL.st==='load'?'':`<span>✈️ ${tx("Telegram orqali kirish","Войти через Telegram")}</span>${ICR.arr}`}</button>
+  <p class="wlsub">${tx("Birinchi marta bo'lsa ham shu tugma — ro'yxatdan o'tish 10 soniya.","Если вы впервые — эта же кнопка, регистрация за 10 секунд.")}</p>
+  ${WL&&WL.st==='err'?`<div class="ferr">${ICR.err}${esc(WL.msg)}</div>`:''}<div class="wlor"><span>${tx("yoki ism va raqam bilan","или по имени и номеру")}</span></div>`;
+ return h.replace('<p>Telegram botdagi ismingiz va ulangan raqamingizni kiriting</p>','<p>'+tx("Botdagi barcha imkoniyatlar endi saytda ham","Все возможности бота теперь и на сайте")+'</p>'+tgb)}}
+
 /* v67: pullik bo'limlar uchun shaxsiy, ta'sirli qulf oynalari */
 function vLockR(kind,arg){const s=cvStats(),pp=passP(),W=wrongIds();
  const blur=ids=>ids.slice(0,3).map(id=>QI[id]).filter(Boolean).map(q=>`<div class="lkq"><span>✗</span><p>${esc(q.q.length>90?q.q.slice(0,90)+'…':q.q)}</p></div>`).join('');

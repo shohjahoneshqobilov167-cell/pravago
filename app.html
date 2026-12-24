@@ -979,14 +979,25 @@ nav.tabs button.on .ic svg{width:22px!important;height:22px!important;stroke-wid
 nav.tabs button.on{color:#F4D6B0!important;font-weight:800!important}
 nav.tabs .bub{top:6px!important;height:calc(100% - 12px)!important}
 nav.tabs .bub::before{width:calc(100% - 6px)!important;height:100%!important;border-radius:16px!important;background:linear-gradient(180deg,rgba(91,192,222,.16),rgba(217,119,6,.12))!important;box-shadow:inset 0 0 0 1px rgba(244,214,176,.22)!important}
+/* v68 Telegram orqali kirish */
+.wltg{margin-top:6px}
+.wlsub{font-size:12.5px!important;opacity:.75;margin:8px 0 2px!important;text-align:center}
+.wlor{display:flex;align-items:center;gap:10px;margin:16px 0 12px;font-size:12px;opacity:.65}
+.wlor::before,.wlor::after{content:"";flex:1;height:1px;background:currentColor;opacity:.3}
+.wlw{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;padding:10px 0 4px}
+.wlw p{margin:0 0 6px;font-size:14px;opacity:.85}
+.wlw .abtn{width:100%;text-decoration:none}
+.wlsp{width:34px;height:34px;border-radius:50%;border:3px solid rgba(91,192,222,.25);border-top-color:#5BC0DE;animation:wlr 1s linear infinite}
+@keyframes wlr{to{transform:rotate(360deg)}}
+.acard:has(.wlw) .fl,.acard:has(.wlw) button[type=submit],.acard:has(.wlw) .ferr{display:none!important}
 
 </style>
 </head>
 <body>
 <div id="root"><p style="padding:24px">Yuklanmoqda…</p></div>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
-<script src="bank.js?v=68"></script>
-<script src="data.js?v=68"></script>
-<script src="app.js?v=68"></script>
+<script src="bank.js?v=69"></script>
+<script src="data.js?v=69"></script>
+<script src="app.js?v=69"></script>
 </body>
 </html>
