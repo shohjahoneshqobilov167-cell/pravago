@@ -1433,6 +1433,13 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
  const W='<div class="wrap hm hm2">',i=h.indexOf(W);return i>=0?h.slice(0,i+W.length)+b+h.slice(i+W.length):b+h}}
 acts.nudge=()=>openSheet(vNudge);
+/* v76: AI yordamchi tugmasi — asosiy bo'limlarda doim ko'rinib turadi */
+{const _rr=render;render=function(){_rr();try{let f=document.getElementById('aifab');const show=['today','train','signs','learn','me','bilets'].includes(tab)&&!quiz&&!sheet&&(INTG||(prof&&(prof.tok||prof.guest)));
+ if(!show){if(f)f.remove();return}
+ if(!f){f=document.createElement('button');f.id='aifab';f.type='button';f.dataset.act='tab';f.dataset.v='ai';document.body.appendChild(f)}
+ f.innerHTML=`<span class="aif-i">${IC.ai||'✨'}</span><span class="aif-t">${tx('AI yordamchi','AI-помощник')}</span>`;
+ f.onclick=()=>{tab='ai';render()}}catch(e){}}}
+
 /* v75: AI yordamchi — buyruqlarni bajaradi: bo'limlarni ochadi, test tuzib beradi; erkin savollarga AI (VIP) javob beradi */
 const aiNorm=t=>String(t||'').toLowerCase().replace(/[ʻʼ‘’`´]/g,"'").replace(/ё/g,'е');
 const AIGO=(say,fn)=>({say,fn});
