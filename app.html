@@ -1009,21 +1009,19 @@ nav.tabs .bub::before{width:calc(100% - 6px)!important;height:100%!important;bor
  main .wrap,main .narrow,main .wrap.narrow{max-width:none!important;margin-left:0!important;margin-right:0!important}
 }
 .aimsg.ac>div{background:var(--card);border:1px solid var(--line);border-bottom-left-radius:6px}
-/* v76 AI yordamchi tugmasi */
-#aifab{position:fixed;right:16px;bottom:calc(96px + env(safe-area-inset-bottom));z-index:40;display:flex;align-items:center;gap:8px;height:48px;padding:0 16px 0 12px;border:0;border-radius:999px;background:linear-gradient(90deg,#5BC0DE,#F4D6B0 55%,#D97706);color:#0B132B;font:800 14px/1 inherit;font-family:inherit;box-shadow:0 12px 28px -10px rgba(217,119,6,.7),0 0 0 1px rgba(255,255,255,.18) inset;cursor:pointer;animation:aifin .5s ease-out}
-#aifab .aif-i{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:rgba(11,19,43,.12)}
-#aifab .aif-i svg{width:18px;height:18px}
-#aifab:active{transform:scale(.96)}
-@keyframes aifin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
-@media (min-width:760px){#aifab{bottom:28px;right:28px;height:52px;font-size:15px}}
+/* v76 AI yordamchi — yuqori paneldagi ixcham tugma */
+.aitop{display:inline-flex;align-items:center;gap:4px;height:40px;padding:0 10px;border:0;border-radius:12px;flex:none;cursor:pointer;background:linear-gradient(135deg,#5BC0DE,#F4D6B0 60%,#D97706);color:#0B132B;font:800 13px/1 inherit;font-family:inherit;box-shadow:0 6px 16px -8px rgba(217,119,6,.7)}
+.aitop svg{width:17px;height:17px}
+.aitop.on{outline:2px solid #F4D6B0;outline-offset:2px}
+.aitop:active{transform:scale(.95)}
 
 </style>
 </head>
 <body>
 <div id="root"><p style="padding:24px">Yuklanmoqda…</p></div>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
-<script src="bank.js?v=76"></script>
-<script src="data.js?v=76"></script>
-<script src="app.js?v=76"></script>
+<script src="bank.js?v=77"></script>
+<script src="data.js?v=77"></script>
+<script src="app.js?v=77"></script>
 </body>
 </html>

@@ -1433,12 +1433,12 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
  const W='<div class="wrap hm hm2">',i=h.indexOf(W);return i>=0?h.slice(0,i+W.length)+b+h.slice(i+W.length):b+h}}
 acts.nudge=()=>openSheet(vNudge);
-/* v76: AI yordamchi tugmasi — asosiy bo'limlarda doim ko'rinib turadi */
-{const _rr=render;render=function(){_rr();try{let f=document.getElementById('aifab');const show=['today','train','signs','learn','me','bilets'].includes(tab)&&!quiz&&!sheet&&(INTG||(prof&&(prof.tok||prof.guest)));
- if(!show){if(f)f.remove();return}
- if(!f){f=document.createElement('button');f.id='aifab';f.type='button';f.dataset.act='tab';f.dataset.v='ai';document.body.appendChild(f)}
- f.innerHTML=`<span class="aif-i">${IC.ai||'✨'}</span><span class="aif-t">${tx('AI yordamchi','AI-помощник')}</span>`;
- f.onclick=()=>{tab='ai';render()}}catch(e){}}}
+/* v76: AI yordamchi — yuqori paneldagi ixcham tugma */
+{const _rr=render;render=function(){_rr();try{const tb=document.querySelector('.tbar');if(!tb||tb.querySelector('#aitop'))return;
+ const ref=[...tb.querySelectorAll('button,a')].find(b=>b.querySelector('svg')&&b.getBoundingClientRect().left>innerWidth*0.4&&!b.classList.contains('tbrand'));
+ const b=document.createElement('button');b.id='aitop';b.type='button';b.className='aitop'+(tab==='ai'?' on':'');b.setAttribute('aria-label',tx('AI yordamchi','AI-помощник'));
+ b.innerHTML=`${IC.ai||'✨'}<span>AI</span>`;b.onclick=()=>{tab='ai';render()};
+ if(ref)ref.parentNode.insertBefore(b,ref);else tb.appendChild(b)}catch(e){}}}
 
 /* v75: AI yordamchi — buyruqlarni bajaradi: bo'limlarni ochadi, test tuzib beradi; erkin savollarga AI (VIP) javob beradi */
 const aiNorm=t=>String(t||'').toLowerCase().replace(/[ʻʼ‘’`´]/g,"'").replace(/ё/g,'е');
