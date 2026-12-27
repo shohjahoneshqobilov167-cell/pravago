@@ -100,6 +100,53 @@ def split2(pcm, texts):
     pts = [0] + [x * w * 2 for x in cuts] + [len(pcm)]
     return [pcm[pts[i]:pts[i + 1]] for i in range(len(texts))], "ok"
 
+TXT = ENV.get("GEMINI_MODEL", "gemini-flash-latest").strip().strip('"') or "gemini-flash-latest"
+def stamps(pcm, texts):
+    """Gemini (matn modeli) audioni eshitib, har qism qayerdan boshlanishini aytadi; chegaralar eng yaqin jimlikka suriladi."""
+    heads = [" ".join(re.sub(r"\s+", " ", t).split()[:9]) for t in texts]
+    ask = ("Bu audioda " + str(len(texts)) + " ta qism ketma-ket o'qilgan. Har bir qism quyidagi so'zlar bilan boshlanadi:\n" +
+           "\n".join(f"{i + 1}) {h}" for i, h in enumerate(heads)) +
+           "\nHar bir qism audioning nechanchi soniyasida boshlanishini aniqla. Faqat JSON qaytar: {\"starts\": [soniyalar, ...]} (o'nlik kasr bilan).")
+    b64 = base64.b64encode(mp3(pcm)).decode()
+    body = {"contents": [{"role": "user", "parts": [{"inlineData": {"mimeType": "audio/mp3", "data": b64}}, {"text": ask}]}],
+            "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}
+    last = None
+    for k in KEYS:
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{TXT}:generateContent", json=body,
+                          headers={"x-goog-api-key": k}, timeout=300)
+        if r.status_code == 200:
+            t = "".join(x.get("text", "") for x in r.json()["candidates"][0]["content"]["parts"])
+            st = [float(x) for x in json.loads(t)["starts"]]
+            return st
+        last = f"{r.status_code} {r.text[:120]}"
+    raise RuntimeError("stamps " + str(last))
+
+def split3(pcm, texts):
+    st = stamps(pcm, texts)
+    if len(st) != len(texts):
+        return None, f"vaqtlar soni {len(st)}"
+    en, w = frames(pcm); fs = 0.05
+    thr = max(250, sorted(en)[int(len(en) * .2)] * 2.2) if en else 250
+    sil, s0 = [], None
+    for i, e in enumerate(en + [0]):
+        if e < thr:
+            s0 = i if s0 is None else s0
+        else:
+            if s0 is not None and i - s0 >= int(0.3 / fs):
+                sil.append((s0, i))
+            s0 = None
+    cuts = []
+    for t in st[1:]:
+        f = t / fs; cand = [x for x in sil if abs(x[1] - f) <= 3 / fs]
+        if not cand:
+            return None, f"{t}s yonida jimlik yo'q"
+        b = max(cand, key=lambda x: (x[1] - x[0]) - abs(x[1] - f) * 0.15)
+        cuts.append(max(b[0], b[1] - int(0.15 / fs)))
+    if any(cuts[i] >= cuts[i + 1] for i in range(len(cuts) - 1)):
+        return None, "tartibsiz"
+    pts = [0] + [x * w * 2 for x in cuts] + [len(pcm)]
+    return [pcm[pts[i]:pts[i + 1]] for i in range(len(texts))], f"vaqtlar {st}"
+
 def plausible(parts, texts):
     d = [len(p) / 2 / RATE for p in parts]; c = [max(1, len(t)) for t in texts]
     r = [d[i] / c[i] for i in range(len(d))]; m = sorted(r)[len(r) // 2]
@@ -122,15 +169,18 @@ def batch(items):
     parts, ns = split(pcm, len(items))
     if parts and not plausible(parts, texts)[0]:
         parts = None
+    why = ""
     if not parts:
-        parts, why = split2(pcm, texts)
+        parts, why = split3(pcm, texts)
+        if parts and not plausible(parts, texts)[0]:
+            why = "mos emas " + str(plausible(parts, texts)[1]) + " " + why; parts = None
         if not parts:
             return False, why
     ok, d = plausible(parts, texts)
-    if not ok:
-        return False, f"uzunliklar mos emas {d}"
     if TEST:
-        return True, f"SINOV OK {d}"
+        for i, p in enumerate(parts):
+            open(os.path.join(OUT, f"_sinov{i + 1}.mp3"), "wb").write(mp3(p))
+        return True, f"SINOV OK {d} {why}"
     for (k, j), p in zip(items, parts):
         name = hashlib.sha1(k.encode()).hexdigest()[:16] + ".mp3"
         open(os.path.join(OUT, name), "wb").write(mp3(p))
