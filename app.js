@@ -459,7 +459,7 @@ function vMe(){
  <p class="pg">Seriya nishonlari</p><div class="card">${vBadges()}</div>
  ${passed?'<div class="card psd">🎓 <b>Siz imtihondan o\'tgansiz — tabriklaymiz!</b></div>':'<button class="btn acc full" style="margin-top:18px" data-act="passed">🎓 Men imtihondan o\'tdim!</button>'}
  ${INTG?'':'<button class="btn ghost full" style="margin-top:18px;color:var(--no)" data-act="logout">⎋ Chiqish</button>'}
- <p class="note" style="margin-top:18px;text-align:center">PRAVA.GO · ${BANK.length} savol · versiya ${(document.querySelector('script[src*="app.js"]')||{}).src?.split('v=')[1]||'2'}${IS_ADMIN?' · admin PRO':''}</p></div>`;
+ <p class="note" style="margin-top:18px;text-align:center">PRAVA.GO · ${BANK.length} savol · versiya ${(([...document.scripts].find(x=>/(^|\/)app\.js\?v=/.test(x.getAttribute('src')||''))||{}).getAttribute?.('src')||'v=2').split('v=')[1]}${IS_ADMIN?' · admin PRO':''}</p></div>`;
 }
 function vQuiz(){
  const fk=quiz.i+':'+(quiz.v??'')+':'+(quiz.picked!=null);const fresh=vQuiz._k!==fk&&quiz.picked==null&&quiz.v==null;vQuiz._k=fk;
