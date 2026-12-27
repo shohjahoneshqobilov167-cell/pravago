@@ -16,7 +16,7 @@ window.BOT=function(mode,ex,o={}){const D=PDRIVE._t,L=D.L;D.play(mode,ex);D.paus
   if((e===4||e===7)&&ph>=1){o.park(e,G,{to,spd,get ph(){return ph},set ph(x){ph=x},cl,D});return}
   if(e===7&&ph===0){off=.7;v=2.4;if(G.x>o.px){v=0;if(G.v<.1){ph=1;G.gear='R'}}}
   to(pursue(off,la));spd(v);if(G.hb&&e!==2)G.gas=0};
- for(let i=0;i<90*600&&!G.over;i++){D.step(1,f)}
+ window.TR=[];for(let i=0;i<90*600&&!G.over;i++){D.step(1,f);if(i%12===0)TR.push([G.ex,G.gear,+G.x.toFixed(2),+G.y.toFixed(2),G.d.ok?1:0])}
  return{ok:G.ok,over:G.over,ex:G.ex+1,pen:G.pen,errs:G.errs.map(e=>[e[0]+1,e[1],e[2]]),t:Math.round(G.t),x:+G.x.toFixed(1),y:+G.y.toFixed(1),a:+G.a.toFixed(2),odo:Math.round(G.odo)}};
 /* orqaga parkovka: boks -> maqsad chiziqqa orqa o'q bo'yicha qaytish */
 window.PARK=function(e,G,b){if(G.d.ok){G.gear='D';b.out=1;/* chiqish */
