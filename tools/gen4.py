@@ -21,7 +21,8 @@ nx = os.path.join(BASE, "need_cross.json")
 if os.path.exists(nx):
     print("CHORRAHA ROYXATDA YOQ", [i for i in json.load(open(nx)) if f"q_{i}_x2" not in M][:40], flush=True)
 print("MATNSIZ", len(JOBS) - len(Q), flush=True)
-Q = [k for k in Q if not done(k)]
+ONLY = os.environ.get("ONLY", "")   # "sign_" yoki "q_"
+Q = [k for k in Q if k.startswith(ONLY) and not done(k)]
 print("NAVBAT", len(Q), flush=True)
 OKN = [0]
 
@@ -55,7 +56,7 @@ def work(n):
                 pcm, tr = livelib.say(t, m, kk, timeout=200)
                 r = livelib.ratio(t, tr); sec = len(pcm) / 48000
                 if r < 0.85 or sec < len(t) / 26:
-                    print(f"{n} {k} RAD {round(r, 2)} {round(sec)}s {m}", flush=True); continue
+                    print(f"{n} {k} RAD {round(r, 2)} {round(sec)}s {m} {tr[:40]!r}", flush=True); continue
                 p = os.path.join(OUT, voicelib.name_of(k))
                 open(p + ".tmp", "wb").write(voicelib.mp3(pcm)); os.replace(p + ".tmp", p)
                 with L:

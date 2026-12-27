@@ -1,0 +1,18 @@
+# sign_texts.txt / cross_fix.txt dagi tekshirilgan matnlarni manifest.json ga yozadi (gen4 to'xtagan bo'lishi kerak)
+import json, os
+import voicelib
+P = os.path.join(voicelib.OUT, "manifest.json"); M = json.load(open(P)); n = 0; d = 0
+for f, pre, suf in (("sign_texts.txt", "sign_", ""), ("cross_fix.txt", "q_", "_x2")):
+    if not os.path.exists(f):
+        continue
+    for l in open(f):
+        i, t = l.strip().split("|", 1); k = pre + i + suf; a = M.setdefault(k, {})
+        if a.get("text") != t:
+            a["text"] = t; a["audio"] = ""; n += 1
+            p = os.path.join(voicelib.OUT, voicelib.name_of(k))
+            if os.path.exists(p):
+                os.remove(p); d += 1
+json.dump(M, open(P + ".tmp", "w"), ensure_ascii=False); os.replace(P + ".tmp", P)
+import db
+db.run("DELETE FROM ai_voice")
+print("MATN", n, "ESKI OVOZ", d)
