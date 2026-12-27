@@ -96,22 +96,82 @@ def mp3(pcm):
 
 
 def name_of(k):
-    return hashlib.sha1((k + "|mayin1").encode()).hexdigest()[:16] + ".mp3"
+    return hashlib.sha1((k + "|yigit1").encode()).hexdigest()[:16] + ".mp3"
+
+
+VOICE = "Iapetus"
+YIGIT = ("Sen o'zbek yigitisan, ona tiling o'zbekcha, mashina haydashni o'rgatadigan samimiy do'stsan. Foydalanuvchi yuborgan matnni so'zma-so'z o'qi, hech narsa qo'shma, qisqartirma, savolga javob berma. "
+         "Talaffuz toshkentlik diktordek aniq: o' va u ni, g' va g ni, q va k ni, h va x ni bir-biridan ajrat, har bir so'zni to'liq ayt. Ruscha yoki inglizcha urg'u bo'lmasin. "
+         "Ohang jonli, samimiy, jilmayib gaplashayotgandek. Tez va ravon gapir, gaplar orasida uzoq to'xtama, cho'zma. Bolalarcha yoki artistona o'qima.")
+
+
+def lat2(t):
+    t = re.sub(r"[ʻʼ‘’`´]", "'", t)
+    return re.sub(r"([OoGg])'", "\\1ʻ", t).replace("'", "ʼ")
+
+
+def trim(pcm, keep=0.26):
+    """Boshidagi/oxiridagi jimlikni olib tashlaydi, gap orasidagi uzoq pauzani qisqartiradi."""
+    import audioop
+    n = 960; F = [pcm[i:i + n] for i in range(0, len(pcm) - n + 1, n)]   # 20 ms
+    if not F:
+        return pcm
+    R = [audioop.rms(f, 2) for f in F]; th = max(60, sorted(R)[int(len(R) * .9)] * .035); mx = int(keep / .02)
+    a = next((i for i, r in enumerate(R) if r > th), 0); b = len(R) - next((i for i, r in enumerate(reversed(R)) if r > th), 0)
+    out = []; q = []
+    for f, r in list(zip(F, R))[max(0, a - 3):b + 6]:
+        if r > th:
+            out += q if len(q) <= mx else q[:mx // 2] + q[-(mx - mx // 2):]
+            q = []; out.append(f)
+        else:
+            q.append(f)
+    return b"".join(out + q[:6])
+
+
+ASRM = ["gemini-3.1-flash-lite", "gemini-3.1-flash-lite-preview", "gemini-2.5-flash-lite", "gemini-3-flash-preview", "gemini-3.5-flash", "gemini-2.0-flash"]
+
+
+def hear(b, key):
+    """Ovozni mustaqil model eshitib yozadi (chat modeliga tegilmaydi). Ishlamasa None."""
+    for m in list(ASRM):
+        try:
+            r = requests.post(U + m + ":generateContent", headers={"x-goog-api-key": key}, timeout=(6, 45), json={"contents": [{"parts": [
+                {"inlineData": {"mimeType": "audio/mpeg", "data": base64.b64encode(b).decode()}},
+                {"text": "Audioni o'zbek lotin yozuvida aynan qanday aytilgan bo'lsa shunday yoz. Xato aytilgan so'zni tuzatma. Faqat matnni qaytar."}]}], "generationConfig": {"temperature": 0}})
+        except requests.RequestException:
+            continue
+        if r.status_code == 200:
+            try:
+                return r.json()["candidates"][0]["content"]["parts"][0]["text"]
+            except (KeyError, IndexError):
+                return None
+        if r.status_code == 404 and m in ASRM:
+            ASRM.remove(m)
+    return None
+
+
+def same(a, b):
+    import difflib
+    n = lambda t: re.sub(r"[^a-z]", "", t.lower())
+    return difflib.SequenceMatcher(None, n(a), n(b), autojunk=False).ratio()
 
 
 def save(k, text):
     p = os.path.join(OUT, name_of(k))
     if not (os.path.exists(p) and os.path.getsize(p) > 5000):
-        try:
-            b = mp3(tts(SYS + text[:1600], voice="Sulafat", timeout=80))
-        except Exception:   # TTS limiti tugasa — jonli model (sekinroq, lekin limiti keng)
-            import livelib
-            pcm, tr = livelib.say(text, livelib.MODELS[int(time.time()) % 4], keys()[int(time.time()) % len(keys())], timeout=110)
-            if livelib.ratio(text, tr) < 0.8:
-                raise RuntimeError("matn mos emas")
-            b = mp3(pcm)
+        import livelib
+        for a in range(4):
+            try:
+                pcm, tr = livelib.say(lat2(text[:1600]), livelib.MODELS[1 + a % 2], keys()[(int(time.time()) + a // 2) % len(keys())], voice=VOICE, system=YIGIT, timeout=60)
+                if livelib.ratio(text, tr) >= 0.8:
+                    break
+            except Exception:
+                if a == 3:
+                    raise
+        else:
+            raise RuntimeError("matn mos emas")
         with open(p + ".tmp", "wb") as f:
-            f.write(b)
+            f.write(mp3(trim(pcm)))
         os.replace(p + ".tmp", p)
     return "img/ai/" + name_of(k)
 

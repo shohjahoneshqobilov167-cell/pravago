@@ -6,7 +6,10 @@ for f, pre, suf in (("sign_texts.txt", "sign_", ""), ("cross_fix.txt", "q_", "_x
     if not os.path.exists(f):
         continue
     for l in open(f):
-        i, t = l.strip().split("|", 1); k = pre + i + suf; a = M.setdefault(k, {})
+        i, t = l.strip().split("|", 1); k = pre + i + suf
+        if pre == "sign_" and t.startswith("Bu belgi"):   # samimiyroq boshlanish
+            t = ("Qarang, bu belgi", "Bu belgi", "Eslab oling, bu belgi", "Mana, bu belgi")[sum(map(ord, i)) % 4] + t[8:]
+        a = M.setdefault(k, {})
         if a.get("text") != t:
             a["text"] = t; a["audio"] = ""; n += 1
             p = os.path.join(voicelib.OUT, voicelib.name_of(k))

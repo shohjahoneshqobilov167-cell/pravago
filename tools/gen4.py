@@ -49,29 +49,30 @@ def work(n):
             with L:
                 M[k]["audio"] = "img/ai/" + voicelib.name_of(k)
             continue
-        t = M[k]["text"]; ok = False
+        t = M[k]["text"]; ok = False; best = None; r = 0
         for a in range(5):
-            m = livelib.MODELS[(c // len(KS)) % 4]; kk = KS[c % len(KS)]; c += 1; t0 = time.time()
+            m = livelib.MODELS[1 + (c // len(KS)) % 2]; kk = KS[c % len(KS)]; c += 1; t0 = time.time()
             try:
-                pcm, tr = livelib.say(t, m, kk, timeout=200)
-                r = livelib.ratio(t, tr); sec = len(pcm) / 48000
-                if r < 0.85 or sec < len(t) / 26:
-                    print(f"{n} {k} RAD {round(r, 2)} {round(sec)}s {m} {tr[:40]!r}", flush=True); continue
-                p = os.path.join(OUT, voicelib.name_of(k))
-                open(p + ".tmp", "wb").write(voicelib.mp3(pcm)); os.replace(p + ".tmp", p)
-                with L:
-                    M[k]["audio"] = "img/ai/" + voicelib.name_of(k)
-                    json.dump(M, open(MAN + ".tmp", "w"), ensure_ascii=False); os.replace(MAN + ".tmp", MAN)
-                    OKN[0] += 1
-                    try:
-                        import db; db.run("DELETE FROM ai_voice WHERE k=?", k)
-                    except Exception as ex:
-                        print("db", str(ex)[:60], flush=True)
-                print(f"{n} {k} OK {round(r, 2)} {round(sec)}s {round(time.time() - t0)}s {m} jami {OKN[0]} qoldi {len(Q)}", flush=True)
-                ok = True; bad = 0; break
+                pcm, tr = livelib.say(voicelib.lat2(t), m, kk, voice=voicelib.VOICE, system=voicelib.YIGIT, timeout=60)
+                sec0 = len(pcm) / 48000; r = livelib.ratio(t, tr)
+                if r < 0.9 or sec0 < len(t) / 26:
+                    print(f"{n} {k} RAD {r:.2f} {sec0:.0f}s {m}", flush=True); continue
+                pcm = voicelib.trim(pcm); b = voicelib.mp3(pcm); h = voicelib.hear(b, kk); q = voicelib.same(t, h) if h else -1
+                if best is None or q > best[0]:
+                    best = (q, b, len(pcm) / 48000, m)
+                bad = 0
+                if q >= 0.985 or q < 0 or a >= 3:
+                    break
+                print(f"{n} {k} QAYTA {q:.3f} {m}", flush=True)
             except Exception as ex:
-                e = str(ex).replace(kk, "***")[:110]; print(f"{n} {k} XATO {m} {type(ex).__name__} {e}", flush=True)
-                bad += 1; time.sleep(min(600, 8 * 2 ** min(bad, 6)))
+                e = str(ex).replace(kk, "***")[:90]; print(f"{n} {k} XATO {m} {type(ex).__name__} {e}", flush=True)
+                bad += 1; time.sleep(min(60, 2 * 2 ** min(bad, 5)))
+        if best and (best[0] < 0 or best[0] >= 0.93 or TRY.get(k, 0) >= 3):
+            p = os.path.join(OUT, voicelib.name_of(k)); open(p + ".tmp", "wb").write(best[1]); os.replace(p + ".tmp", p)
+            with L:
+                M[k]["audio"] = "img/ai/" + voicelib.name_of(k); M[k]["q"] = round(best[0], 3)
+                json.dump(M, open(MAN + ".tmp", "w"), ensure_ascii=False); os.replace(MAN + ".tmp", MAN); OKN[0] += 1
+            print(f"{n} {k} OK {best[0]:.3f} {best[2]:.0f}s {best[3]} jami {OKN[0]} qoldi {len(Q)}", flush=True); ok = True
         if not ok:
             with L:
                 TRY[k] = TRY.get(k, 0) + 1
