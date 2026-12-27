@@ -1040,14 +1040,36 @@ nav.tabs .bub::before{width:calc(100% - 6px)!important;height:100%!important;bor
 @media (min-width:760px){.kfloat{bottom:28px;left:28px}}
 
 @keyframes kfade{0%,80%{opacity:1}100%{opacity:0;visibility:hidden}}
+/* v79 Yo'l xaritasi */
+.pathc{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:0 0 16px;padding:14px 16px;background:linear-gradient(135deg,#1C2541,#3A506B)!important;border:1px solid rgba(91,192,222,.3)!important}
+.pathc .pci{font-size:28px}
+.pathc .tx{flex:1;min-width:0}.pathc .tx b{display:block;font-size:16px}.pathc .tx small{display:block;color:#C9D6E6;font-size:12.5px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pathc .pcb{flex:none;font-weight:800;font-size:13px;padding:8px 12px;border-radius:999px;background:linear-gradient(90deg,#5BC0DE,#F4D6B0 55%,#D97706);color:#0B132B}
+.pu{margin:0 0 18px}
+.puh{position:sticky;top:0;z-index:2;padding:14px 16px;border-radius:18px;background:linear-gradient(135deg,var(--c),#1C2541);color:#fff;box-shadow:0 10px 24px -14px rgba(0,0,0,.6)}
+.puh small{font-weight:800;font-size:11px;letter-spacing:.06em;opacity:.85}.puh b{display:block;font-size:18px;margin:4px 0 10px}
+.puh .bar{display:block;height:6px;border-radius:9px;background:rgba(255,255,255,.18);overflow:hidden}.puh .bar i{display:block;height:100%;background:#F4D6B0;border-radius:9px}
+.pth{display:flex;flex-direction:column;align-items:center;gap:14px;padding:18px 0 6px}
+.pn{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;transform:translateX(var(--x))}
+.pn small{font-size:11px;color:var(--mut,#9DB0C9);font-weight:700}
+.pnb{width:62px;height:58px;border-radius:50%;border:0;font-size:22px;font-weight:900;cursor:pointer;color:#fff;background:#2b3a5c;box-shadow:0 6px 0 #1a2540}
+.pnb.ok{background:linear-gradient(180deg,#5BC0DE,#3a9fc0);box-shadow:0 6px 0 #22708a}
+.pnb.cur{background:linear-gradient(180deg,#F4B860,#D97706);box-shadow:0 6px 0 #9a5404;animation:pnp 1.6s ease-in-out infinite}
+.pnb.lk{background:#1f2a44;color:#5d6b86;box-shadow:0 6px 0 #141c30}
+.pnb:active{transform:translateY(4px);box-shadow:0 2px 0 rgba(0,0,0,.4)}
+.pbub{position:absolute;top:-30px;white-space:nowrap;font-size:11px;font-weight:900;letter-spacing:.05em;padding:5px 10px;border-radius:9px;background:#F7F1E8;color:#D97706;box-shadow:0 6px 14px -8px rgba(0,0,0,.6)}
+.pbub::after{content:"";position:absolute;left:50%;bottom:-5px;margin-left:-5px;border:5px solid transparent;border-top-color:#F7F1E8;border-bottom:0}
+.pn:has(.pbub){margin-top:22px}
+@keyframes pnp{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@media (prefers-reduced-motion:reduce){.pnb.cur{animation:none}}
 
 </style>
 </head>
 <body>
 <div id="root"><p style="padding:24px">Yuklanmoqda…</p></div>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
-<script src="bank.js?v=78"></script>
-<script src="data.js?v=78"></script>
-<script src="app.js?v=78"></script>
+<script src="bank.js?v=79"></script>
+<script src="data.js?v=79"></script>
+<script src="app.js?v=79"></script>
 </body>
 </html>

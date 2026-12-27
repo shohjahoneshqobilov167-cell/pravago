@@ -204,6 +204,7 @@ function start(mode,arg){
  else if(mode==='srs'){ids=shuf(srsDue()).slice(0,30);if(!ids.length){toast("Bugun takrorlash yo'q — ertaga qayting!");return}title='Takrorlash'}
  else if(mode==='real'){if(!isPro()){openSheet(()=>vLockR('real'));return}ids=examIds();left=25*60;title='Haqiqiy imtihon'}
  else if(mode==='all'){ids=QS.filter(q=>q.t!==12&&q.t!==13).map(q=>q.id);title='Barcha nazariy savollar'}
+ else if(mode==='path'){const [t,k]=String(arg).split(':').map(Number),L=BANK.filter(q=>q.t===t);ids=L.slice(k*20,k*20+20).map(q=>q.id);title=D.TOP[t]+' · '+(k+1)+'-dars'}
  else if(mode==='seq'){const t=arg===''||arg==null?null:+arg,L=BANK.filter(q=>t==null||q.t===t),k=L.findIndex(q=>!(q.id in ans));ids=(k<0?L:L.slice(k)).slice(0,20).map(q=>q.id);if(!ids.length){toast("Bu bo'limda savol yo'q");return}title=t==null?'Imtihon savollari':D.TOP[t]}
  ids=ids.filter(id=>QI[id]);if(!ids.length){toast("Bu bo'limda hozircha savol yo'q");return}
  if(!isPro()&&mode!=='daily'){let {q:rq,s:rs}=remain();const full=ids.length;
@@ -735,7 +736,7 @@ function render(){
  if(!INTG&&!(prof&&(prof.tok||prof.guest))){root.innerHTML=vLogin();return}
  if(!prof){root.innerHTML=vOnboard();return}
  const inQ=tab==='quiz'||tab==='result'||tab==='duel'||tab==='chat';
- const v=({bilets:vBilets,bank:vBank,today:vToday,train:vTrain,signs:vSigns,learn:vLearn,me:vMe,quiz:vQuiz,result:vResult,cat:vCat,qpage:vQPage,duel:vDuel,chat:vChat,cheat:vCheat,centers:vCenters,instr:vInstr,faq:vFaq,ai:vAI,ach:vAch,lb:vLB,ref:vRef}[tab]||vToday)();
+ const v=({path:vPath,bilets:vBilets,bank:vBank,today:vToday,train:vTrain,signs:vSigns,learn:vLearn,me:vMe,quiz:vQuiz,result:vResult,cat:vCat,qpage:vQPage,duel:vDuel,chat:vChat,cheat:vCheat,centers:vCenters,instr:vInstr,faq:vFaq,ai:vAI,ach:vAch,lb:vLB,ref:vRef}[tab]||vToday)();
  if(tab==='learn'&&ytOn&&ytCur!=null&&!sheet){const yb=document.getElementById('ytbox');if(yb&&yb.dataset.v===VC[ytCur][0])return}
  root.innerHTML=`<div class="shell" ${inQ?'style="display:block"':''}>${inQ?'':`<nav class="tabs" aria-label="Bo'limlar"><div class="brand"><span class="mk"><img src="img/logo-mk.png" alt="" style="width:100%;height:100%;border-radius:inherit;display:block"></span><span>Prava.Go</span></div>${NAV.map(n=>`<button class="${tab===n[0]||(n[0]==='train'&&(tab==='cat'||tab==='qpage'))?'on':''}" data-act="tab" data-v="${n[0]}"><span class="ic">${IC[n[2]]}</span>${n[1]}</button>`).join('')}</nav>`}<main class="${tab!==render._t?'anim':''}" ${inQ?'style="padding-bottom:40px"':''}>${v}</main></div>`;
  if(tab==='result'&&quiz&&quiz.done&&render._rs!==quiz.done){render._rs=quiz.done;const sc=root.querySelector('.score[data-count]');if(sc&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const to=+sc.dataset.count,sp=sc.querySelector('span').outerHTML,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/700),e=1-Math.pow(1-k,3);sc.innerHTML=Math.round(to*e)+sp;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}}
@@ -1433,6 +1434,29 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
  const W='<div class="wrap hm hm2">',i=h.indexOf(W);return i>=0?h.slice(0,i+W.length)+b+h.slice(i+W.length):b+h}}
 acts.nudge=()=>openSheet(vNudge);
+/* v79: Yo'l xaritasi — mavzular bo'limlarga, bo'limlar 20 savollik darslarga bo'lingan; ✓ tugagan, BOSHLASH — navbatdagi, 🔒 — keyingilar */
+function pathData(){const U=[];let cur=null,gi=0;
+ BT.forEach((t,ui)=>{const L=BANK.filter(q=>q.t===t),n=Math.ceil(L.length/20),les=[];
+  for(let k=0;k<n;k++){const ch=L.slice(k*20,k*20+20),a=ch.filter(q=>q.id in ans).length,c=ch.filter(q=>ans[q.id]===1).length,done=a===ch.length&&c>=Math.ceil(ch.length*.8);
+   const o={t,k,n:ch.length,a,c,done,g:gi++};if(!done&&!cur)cur=o;les.push(o)}
+  U.push({t,ui,les,dn:les.filter(x=>x.done).length})});
+ return {U,cur}}
+function vPath(){const {U,cur}=pathData();const tot=U.reduce((s,u)=>s+u.les.length,0),dn=U.reduce((s,u)=>s+u.dn,0);
+ const cu=cur?U.find(u=>u.t===cur.t):null;
+ const node=(l,i)=>{const st=l.done?'ok':(cur&&l.g===cur.g?'cur':(cur&&l.g>cur.g?'lk':'pt'));const off=[0,38,58,38,0,-38,-58,-38][i%8];
+  return `<div class="pn" style="--x:${off}px">${st==='cur'?`<span class="pbub">${tx('BOSHLASH','НАЧАТЬ')}</span>`:''}<button class="pnb ${st}" data-act="pathgo" data-v="${l.t}:${l.k}" aria-label="${l.k+1}-dars">${st==='ok'?'✓':st==='lk'?'🔒':st==='cur'?'★':l.k+1}</button><small>${l.a}/${l.n}</small></div>`};
+ return `<div class="wrap pathw"><button class="bk" data-act="tab" data-v="train">${IC.chev} ${tx('Mashq','Тренировка')}</button>
+ <div class="head"><div><h1>${tx("Yo'l xaritasi","Дорожная карта")}</h1><p class="mut" style="margin:6px 0 0">${tx(`${tot} ta darsdan ${dn} tasi tugagan. Har dars — 20 savol, 80% to'g'ri bo'lsa ✓.`,`Пройдено ${dn} из ${tot} уроков. Урок — 20 вопросов, 80% верных — ✓.`)}</p></div></div>
+ ${U.map(u=>`<section class="pu" id="pu${u.t}"><div class="puh" style="--c:${D.TCOL[u.t]||'#3A506B'}"><small>${u.ui+1}-${tx("BO'LIM","РАЗДЕЛ")} · ${u.dn}/${u.les.length}</small><b>${esc(D.TOP[u.t])}</b><span class="bar"><i style="width:${u.dn/u.les.length*100}%"></i></span></div>
+  <div class="pth">${u.les.map(node).join('')}</div></section>`).join('')}
+ <div style="height:30px"></div></div>`}
+acts.pathgo=v=>{const [t,k]=String(v).split(':').map(Number);const {cur}=pathData();const all=pathData().U.flatMap(u=>u.les),l=all.find(x=>x.t===t&&x.k===k);
+ if(cur&&l&&l.g>cur.g){toast(tx("Avval navbatdagi darsni tugating 🔒","Сначала пройдите текущий урок 🔒"));return}start('path',t+':'+k)};
+acts.pathopen=()=>{tab='path';render();setTimeout(()=>{const {cur}=pathData();const e=cur&&document.querySelector('.pnb.cur');if(e)e.scrollIntoView({block:'center',behavior:'smooth'})},120)};
+{const _vt2=vTrain;vTrain=function(){const h=_vt2();const {U,cur}=pathData();const cu=cur?U.find(u=>u.t===cur.t):null;
+ const card=`<button class="card pathc" data-act="pathopen"><span class="pci">🗺</span><span class="tx"><b>${tx("Yo'l xaritasi","Дорожная карта")}</b><small>${cu?`${cu.ui+1}-${tx("bo'lim","раздел")} · ${esc(D.TOP[cu.t])} · ${cur.k+1}-${tx('dars','урок')}`:tx('Hammasi tugagan! 🎉','Всё пройдено! 🎉')}</small></span><span class="pcb">${tx('Davom etish','Продолжить')} →</span></button>`;
+ const i=h.indexOf('<div class="grid g2"');return i>0?h.slice(0,i)+card+h.slice(i):h}}
+
 /* v78: maskot «Konus usta» — javobga qarab yuz ifodasi, gap va fon rangi o'zgaradi */
 const KONUS=(f)=>{const eyes={idle:'<circle cx="38" cy="60" r="4"/><circle cx="62" cy="60" r="4"/>',happy:'<path d="M32 60q6-7 12 0M56 60q6-7 12 0" stroke="#0B132B" stroke-width="4" fill="none" stroke-linecap="round"/>',
  angry:'<path d="M30 52l14 6M70 52l-14 6" stroke="#0B132B" stroke-width="4" stroke-linecap="round"/><circle cx="38" cy="62" r="4"/><circle cx="62" cy="62" r="4"/>',
