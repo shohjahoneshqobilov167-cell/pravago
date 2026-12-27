@@ -11,7 +11,9 @@ OUT = os.path.join(BASE, "site", "img", "ai"); MAN = os.path.join(OUT, "manifest
 JOBS = json.load(open(os.path.join(BASE, "gen_jobs.json")))
 MANIFEST = json.load(open(MAN)) if os.path.exists(MAN) else {}
 N = int(os.environ.get("GEN3_N", "5")); RATE = 24000
-TEST = len(sys.argv) > 1 and sys.argv[1] == "test"
+TEST = len(sys.argv) > 1 and sys.argv[1] in ("test", "retest")
+RETEST = len(sys.argv) > 1 and sys.argv[1] == "retest"
+CACHE = os.path.join(BASE, "gen3_last.pcm")
 
 def key(j):
     rid = "".join(ch for ch in str(j.get("id") or "") if ch.isalnum() or ch in "._-")[:40]
@@ -73,6 +75,31 @@ def split(pcm, n):
     pts = [0] + [((s[1] + s[2]) // 2) * w * 2 for s in cut] + [len(pcm)]
     return [pcm[pts[i]:pts[i + 1]] for i in range(n)], len(sil)
 
+def split2(pcm, texts):
+    """Matn uzunligiga mutanosib kutilgan chegaralar, har biri ±5 s oralig'idagi eng uzun jimlikka (>= 0.6 s) suriladi."""
+    en, w = frames(pcm); fs = 0.05
+    thr = max(250, sorted(en)[int(len(en) * .2)] * 2.2) if en else 250
+    sil, st = [], None
+    for i, e in enumerate(en + [0]):
+        if e < thr:
+            st = i if st is None else st
+        else:
+            if st is not None and i - st >= int(0.6 / fs):
+                sil.append((st, i))
+            st = None
+    tot = len(en); c = [len(t) for t in texts]; C = sum(c); acc = 0; cuts = []
+    for k in range(len(texts) - 1):
+        acc += c[k]; exp = tot * acc / C; win = int(5 / fs)
+        cand = [s for s in sil if abs((s[0] + s[1]) / 2 - exp) <= win]
+        if not cand:
+            return None, f"chegara {k + 1} yonida jimlik yo'q"
+        b = max(cand, key=lambda s: (s[1] - s[0]) - abs((s[0] + s[1]) / 2 - exp) * 0.02)
+        cuts.append((b[0] + b[1]) // 2)
+    if any(cuts[i] >= cuts[i + 1] for i in range(len(cuts) - 1)):
+        return None, "chegaralar tartibsiz"
+    pts = [0] + [x * w * 2 for x in cuts] + [len(pcm)]
+    return [pcm[pts[i]:pts[i + 1]] for i in range(len(texts))], "ok"
+
 def plausible(parts, texts):
     d = [len(p) / 2 / RATE for p in parts]; c = [max(1, len(t)) for t in texts]
     r = [d[i] / c[i] for i in range(len(d))]; m = sorted(r)[len(r) // 2]
@@ -83,10 +110,22 @@ def batch(items):
     prompt = ("Quyidagi " + str(len(texts)) + " ta qismni o'zbek tilida, tushunarli va xotirjam o'qituvchi ovozida birin-ketin o'qi. "
               "Har bir qism tugagach, keyingisini boshlashdan oldin to'liq 3 soniya jim tur. Qism raqamlari va «QISM» so'zini o'qima.\n\n")
     prompt += "\n\n".join(f"QISM {i + 1}:\n{t[:1400]}" for i, t in enumerate(texts))
-    pcm = tts(prompt)
+    if RETEST and os.path.exists(CACHE):
+        pcm = open(CACHE, "rb").read()
+    else:
+        pcm = tts(prompt)
+        if TEST:
+            open(CACHE, "wb").write(pcm)
+    tot = len(pcm) / 2 / RATE; exp = sum(len(t) for t in texts) / 14.5
+    if tot < exp * 0.6:
+        return False, f"audio qisqa: {round(tot)}s, kutilgan ~{round(exp)}s (matn o'tkazib yuborilgan)"
     parts, ns = split(pcm, len(items))
+    if parts and not plausible(parts, texts)[0]:
+        parts = None
     if not parts:
-        return False, f"jimlik kam ({ns})"
+        parts, why = split2(pcm, texts)
+        if not parts:
+            return False, why
     ok, d = plausible(parts, texts)
     if not ok:
         return False, f"uzunliklar mos emas {d}"
