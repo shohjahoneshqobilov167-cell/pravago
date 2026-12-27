@@ -1160,7 +1160,7 @@ Object.assign(acts,{
  aiplan:()=>aiRun({mode:'plan',stats:statsNow()},'🗓 Menga shaxsiy reja tuzib ber'),
  aimist:()=>{const w=Object.keys(ans).filter(k=>ans[k]===0&&QI[k]).slice(-15).map(k=>({q:QI[k].q,ok:QI[k].o[0],t:QI[k].t===13?"Belgilar":D.TOP[QI[k].t]}));if(!w.length){toast("Hali xatolar yo'q — avval test yeching");return}aiRun({mode:'mistakes',items:w},'📊 Xatolarimni tahlil qil')},
  aisug:v=>aiRun({mode:'chat',text:v,hist:AIH.map(h=>({r:h.r,t:h.t}))},v),
- aisend:()=>{const i=document.getElementById('aiq');const v=i&&i.value.trim();if(!v)return;const hist=AIH.map(h=>({r:h.r,t:h.t}));aiRun({mode:'chat',text:v,hist},v)},
+ aisend:()=>{const i=document.getElementById('aiq');const v=i&&i.value.trim();if(!v)return;i.value='';const hist=AIH.filter(h=>h.r==='u'||h.r==='a').slice(-8).map(h=>({r:h.r,t:h.t}));aiRun({mode:'chat',text:v+aiCtx(v),hist},v)},
  airec:()=>recStart(),aistop:()=>recStop(true),aitts:v=>tts(+v),
  aiq:async()=>{const it=quiz.items[quiz.v??quiz.i]||quiz.items[quiz.i],q=QI[it.id];const pick=quiz.picks&&quiz.picks[quiz.v??quiz.i]!=null?it.opts[quiz.picks[quiz.v??quiz.i]]:(quiz.picked!=null?it.opts[quiz.picked]:'');AIQ={busy:1};openSheet(vAIq);
   let img=null;try{const m=(q.img||'').match(/src="([^"]+)"/);if(m&&!/\.svg/.test(m[1])){const r=await fetch(m[1]);const b=await r.blob();img=await new Promise(res=>{const fr=new FileReader();fr.onload=()=>res(fr.result);fr.readAsDataURL(b)})}}catch(e){}
@@ -1439,6 +1439,16 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
  const W='<div class="wrap hm hm2">',i=h.indexOf(W);return i>=0?h.slice(0,i+W.length)+b+h.slice(i+W.length):b+h}}
 acts.nudge=()=>openSheet(vNudge);
+/* v84: AI javobi rasmiy savollar bazasiga tayansin — savolga eng yaqin 5 ta imtihon savoli va to'g'ri javobi kontekst bo'lib boradi */
+const AISTOP=new Set(['qanday','kerak','qilish','uchun','qaysi','nima','necha','qancha','mumkin','transport','haydovchi','harakat','ruxsat','etiladi','bilan','qachon','holda','belgi','birinchi']);
+const aiW=t=>[...new Set(aiNorm(t).split(/[^a-zа-я0-9']+/).filter(w=>w.length>=4&&!AISTOP.has(w)).map(w=>w.slice(0,6)))];
+let AIIX=null;
+function aiCtx(v){try{AIIX=AIIX||BANK.map(q=>({q,w:new Set(aiW(q.q+' '+q.o[0]))}));const w=aiW(v),df={};w.forEach(x=>{df[x]=AIIX.reduce((n,e)=>n+(e.w.has(x)?1:0),0)});
+ const top=AIIX.map(e=>[w.reduce((n,x)=>n+(e.w.has(x)?Math.log(1300/(df[x]+1)):0),0),e.q]).filter(x=>x[0]>4&&!x[1].img).sort((a,b)=>b[0]-a[0]).slice(0,5);
+ let c='\n\n[ILOVA MALUMOTI, foydalanuvchiga bu haqda aytma. Tezlik: shaharlarda 60 km/soat (2023-yil apreldan), boshqa aholi punktlarida 70, maktab va bogcha atrofida 30, turar joy dahasida 20.';
+ if(top.length)c+=' Rasmiy imtihon savollari, javobing ularga zid bolmasin: '+top.map(x=>'S: '+x[1].q.slice(0,170)+' J: '+String(x[1].o[0]).slice(0,120)).join(' | ');
+ return (c+' Aniq bilmasang, bilmasligingni ayt; band raqamini oylab topma.]').slice(0,1800)}catch(e){return ''}}
+
 {const _m9=vMe;vMe=function(){const h=_m9(),k=h.lastIndexOf('<p class="note"');const b=`<div class="card kset"><b>🚧 ${tx('Konus usta','Конус-мастер')}</b><div><button class="btn ghost" data-act="${kOn()?'konusoff':'konuson'}">${kOn()?tx('Yashirish','Скрыть'):tx("Ko'rsatish",'Показать')}</button><button class="btn ghost" data-act="konussnd">${kSnd()?tx('🔊 Ovoz yoqilgan','🔊 Звук вкл.'):tx("🔇 Ovoz o'chiq",'🔇 Звук выкл.')}</button></div></div>`;return k>0?h.slice(0,k)+b+h.slice(k):h}}
 
 
