@@ -127,10 +127,10 @@ def handle(m, chat_id, uid) -> bool:
         return False
     if not is_vip(uid):
         tg.safe("sendMessage", chat_id=chat_id, parse_mode="HTML",
-                text="🤖 <b>AI ustoz — VIP tarifida</b>\n\nSavolingizni yozing, ovozli xabar yuboring yoki belgi/chorraha rasmini "
-                     "yuboring — AI darhol tushuntirib beradi.\n\n👑 VIP bilan: AI ustoz, chorrahalarda ovozli izoh, haftalik hisobot va "
+                text="🤖 <b>AI yordamchi — VIP tarifida</b>\n\nSavolingizni yozing, ovozli xabar yuboring yoki belgi/chorraha rasmini "
+                     "yuboring — AI darhol tushuntirib beradi.\n\n👑 VIP bilan: AI yordamchi, chorrahalarda ovozli izoh, haftalik hisobot va "
                      "imtihondan o'tish ehtimoli.",
-                reply_markup={"inline_keyboard": [[{"text": "👑 VIP tarifini ko'rish", "callback_data": "p:max"}]]})
+                reply_markup={"inline_keyboard": [[{"text": "👑 VIP haqida — ilovada", "web_app": {"url": os.environ.get("WEBAPP_URL", "")}}]]})
         return True
     if text in ("/ai", "/ustoz"):
         tg.safe("sendMessage", chat_id=chat_id, parse_mode="HTML",
