@@ -1,0 +1,391 @@
+y1|Taqiq belgisi ostidagi jadvalcha kimdir uchun istisno borligini aytadi. Mashinalarga qarang, qaysi birida o'sha istisnoga mos maxsus belgi yopishtirilgan?
+y2|Har bir harfni belgi bilan solishtiring. Ko'k doira faqat o'z o'qiga ruxsat beradi, qizil doira esa o'zi ko'rsatganini taqiqlaydi. Mos kelganlarini qoldiring.
+y10|Sariq to'rtburchak, qizil hoshiya. U mashina bo'yi bilan bog'liq, oddiy avtopoyezdning ruxsatsiz chegarasidan oshganini bildiradi. O'sha dumaloq sonni eslang.
+y12|Ko'k doiradagi o'qlarni sanang. Taqiqlovchi belgi bo'lsa, u faqat bitta tomonni yopadi. Chapga burilish taqig'i qayrilishni taqiqlamasligini eslang.
+y13|Yo'lga uchburchak emas, boshqa narsa chizilgan. U oldindagi belgini takrorlab, sizni tayyorlaydi. Qaysi belgi oldida albatta to'xtaladi?
+y14|Avtomagistralda hamma tez yuradi. Orqaga yurish, qayrilish, piyoda, sekin transport, bularning qaysi biri xavfsiz? Variantlarni birma-bir tekshiring.
+y18|Qarshi tomonga chiqish yo'l kengligi va chiziqqa bog'liq. To'rt bo'lakli yo'lda, uzluksiz chiziqda mumkinmi? Har variantni o'ylang.
+y22|Belgidagi o'qlarni harflar bilan solishtiring. Belgi o'zi turgan joydan keyingi birinchi kesishmaga tegishli. Ikkita harf mos keladi.
+y23|Tor yo'lda kim birinchi o'tishini ikki belgi aytadi. Dumaloq qizil hoshiyalisi ro'paradagiga yo'l bering, deydi, ko'k to'rtburchagi esa sizga. Kerakligini toping.
+y24|Shaharning nomi yozilgan belgi, ustidan qizil chiziq tortilgan. Fon rangi ham muhim, oqmi yoki ko'kmi? Shuni qidiring.
+y25|Bu avtobus bo'lagi. Lekin o'ngga burilish uchun chetga yaqinlashish kerak. Bo'lak qanday chiziq bilan ajratilganiga qarang, uzukmi yoki uzluksizmi?
+y31|Rangi va shakliga qarang. Ko'k to'rtburchak ichida odam bo'lsa, bu joyning o'zi, uchburchak bo'lsa, oldindan ogohlantirish. Bu qaysinisi?
+y33|Iks shaklidagi belgi temir yo'lni bildiradi. Uning pastida qo'shimcha yarim iks bormi? Bo'lmasa, izlar soni nechta?
+y37|Oddiy qoida, qaysi tomonga burilsangiz, o'sha tomondagi chetki bo'lakni egallaysiz. Bo'laklar soni buni o'zgartirmaydi.
+y42|Belgilarga qarang, kim asosiy yo'lda? Yengil yoki og'ir ekani muhim emas. Agar belgi bo'lmasa, o'ng tomon qoidasini ishlating.
+y43|Belgida ikki mashina va ular orasida masofa yozilgan. Kenglik va balandlik belgilarida esa o'qlar bo'ladi. Shuni toping.
+y45|O'ngga burilganda chetga yaqin turiladi. Avtobus bo'lagi uzuq chiziq bilan ajratilgan bo'lsa, u yerga o'tish kerak bo'ladi. Chiziqni ko'ring.
+y53|Shaharda tezlik past, shuning uchun ogohlantiruvchi belgi yaqinroq qo'yiladi. Tashqarida bir yuz ellikdan uch yuzgacha edi. Shaharda ancha kam.
+y54|Bir savol tuzog'i bor. Avtomagistralda ko'p narsa taqiqlangan, lekin buzilgan mashinani u yerda qoldirish yaxshimi? O'quv mashinasi va shatak boshqa-boshqa.
+y55|Avtobus katta va yo'nalishli, lekin chorrahada bu imtiyoz emas. Belgilarga va o'ng tomonga qarang. Imtiyoz faqat bekatdan chiqishda bor.
+y59|Belgida tonna yozilgan. Gap haqiqiy vazn haqida, ya'ni hozir tarozida qancha chiqsa. Yuk va odamlar ham kiradi, tirkama-chi?
+y62|Har harfning yo'lini belgi va chiziq bilan solishtiring. Taqiqlangani tushib qoladi, qolgan ikkitasi javob.
+y63|Turargoh belgisi ostida mashina rasmi bor. U qanday turishni ko'rsatadi. Trotuarga chiqib turgan bo'lsa, bu faqat yengil transportga mos. Shuni o'ylang.
+y67|Belgi va chiziqlar nechta tomonni ochiq qoldirgan? Taqiqlanganlarini chiqarib tashlang. Bitta tomon qoladi.
+y72|Taqiqlovchi belgi bormi, kimga tegishli? Chiziq uzukmi? Belgi faqat yuk mashinasiga tegishli bo'lishi ham mumkin.
+y82|Har mashina o'z bo'lagida turibdi. Tepadagi yoki yo'ldagi strelkaga qarang. Chapga ruxsat bor bo'lakdan yana qanday harakat mumkin?
+y99|O'quv mashinasida o'rgatuvchi ham tormoz bera olishi kerak, orqani ko'rishi, tashqarida belgi bo'lishi. Variantlarning birortasi ortiqchami?
+y102|Qizil hoshiyali doira ichida ikki o'q bor, biri qizil, biri qora. Qizil o'q siz tomonda. Bu tor yo'lda kim kutishini bildiradi.
+y107|Sekin transport boshqalarga xalaqit bermasligi kerak. Tezligi ma'lum sondan osha olmasa, u chetda yuradi. Bu son shahar chegarasidan past.
+y110|Moped va mototsikl erta, yengil avtomobil esa balog'at yoshida. Avtobus uchun undan ham kattaroq bo'lish kerak.
+y123|Kesib o'tadigan yo'ldagilarga yo'l berish, bu uchi pastga qaragan uchburchak yoki STOP. Ro'paradagiga yo'l berish esa boshqa belgi. Ajratib oling.
+y132|Belgi bo'laklarni va qarshi yo'nalishni ko'rsatyapti. Uch bo'lakli yo'lda chap chetki bo'lak kimniki? U yerga chiqish uchun sabab topilarmikin?
+y140|Ogohlantiruvchi belgilar odatda uchburchak. Lekin burilish yo'nalishini ko'rsatadigan qizil oq o'qlar va temir yo'l belgilari ham shu guruhda. Hammasini tekshiring.
+y142|Birinchi yo'l va ikkinchi yo'l bor, belgi qaysisining oldida turibdi? Taqiq faqat eng yaqin kesishmaga tegishli. Savolda taqiqlangani so'ralgan.
+y152|Belgidagi o'q nechta? Bitta bo'lsa, tanlov ham bitta. Chiziq va bo'lakni ham tekshirib qo'ying.
+y161|Kamera rasmi bor belgini qidiring. U to'rtburchak va faqat xabar beradi. Radar so'zi yoki boshqa rasm bilan adashtirmang.
+y162|Savol, taqiqlangan, deb so'rayapti. Belgi ruxsat bergan tomonni toping, qolganlari javob bo'ladi.
+y163|Uzunlik belgisida mashina rasmi va ostida ikki tomonga o'q bor. Balandlikda o'qlar tepa va pastdan, kenglikda ikki yondan. Mosini toping.
+y172|Taqiqlovchi belgi o'zi turgan joydan keyin amal qiladi, chorrahagacha. Haydovchi belgidan keyin to'xtaganmi yoki oldin? Oradagi chorrahaga ham qarang.
+y173|Shahar tashqarisida juda xavfli joylar oldidagi belgi ikki marta qo'yiladi. Masalan temir yo'l, bolalar, yo'l ishlari. Variantlardan shularni qidiring.
+y182|Xavfli burilishlar belgisi ostida ikki chetida o'q bo'lgan raqam bor. U belgigacha masofa emas, davom etish uzunligi.
+y183|Ko'k doirada pastga qaragan qiya o'q. O'q qaysi tomonga qarasa, o'sha tomondan o'tiladi. Chapga qaraganini toping.
+y192|Bir tomonlama yo'lga chiqish belgisi ko'k to'rtburchak bo'lib, unda yotiq oq o'q bor. O'q chapga ham, o'ngga ham qaragan bo'lishi mumkin.
+y202|Jadvalchada kamera rasmi bor. U asosiy belgining talabi bu yerda qanday nazorat qilinishini aytadi.
+y208|Har rasmda belgi va harakat o'qini solishtiring. Belgi taqiqlagan yo'nalishda ketayotganini chiqarib tashlang.
+y212|Belgi va chiziqni o'qib, har harfga, mumkinmi, deb savol bering. Ikkitasi o'tadi, bittasi tushib qoladi.
+y213|Ko'k doiradagi tik chiziqlarni sanang. Bitta chiziq toq, ikkita chiziq juft kun. Qiya chiziqlar bilan adashtirmang.
+y214|Ko'k doira ichida raqam bor. Qizil hoshiyali bo'lsa, eng ko'pi edi. Ko'k rang esa buyuradi. Demak bu raqam eng kamimi?
+y221|Yo'lda kimlar bor? Haydovchi, uning yonidagi odam, piyoda. Hammasini bitta ta'rifga sig'dirgan javobni toping.
+y222|Belgi yoki chiziq biror tomonni yopyaptimi? Yopadigan narsa topilmasa, ruxsat kengroq bo'ladi. Shoshilmay tekshiring.
+y223|Ko'k doiradagi qizil chiziqlarni sanang. Bitta bo'lsa, faqat uzoq turish taqiqlangan. Yo'lovchi tushirish esa qisqa to'xtash.
+y232|Yo'l ikki qatnov qismidan iborat, biri yopiq. Belgi sizni oldindan boshqa tomonga o'tishga tayyorlaydi. Ko'rsatkich so'ziga e'tibor bering.
+y242|Belgidagi o'qlarni va uning ta'sir joyini aniqlang. Ikki harf mos keladi. Qayrilish chapga ruxsat bilan birga kelishini eslang.
+y252|Taqiqlovchi belgida yuk mashinasi rasmi bormi yoki oddiy mashinalarmi? Avtobus yuk mashinasi emas. Shuni o'ylang.
+y256|Oraliq masofa oldingi va orqadagi mashina orasida o'lchanadi. Yon tomondagisi esa boshqacha ataladi. Rasmdagi harfni toping.
+y258|Mashina buzildi. Avval miltillovchi ishora, u ishlamasa, uchburchak. Uchburchak shaharda yaqinroq, tashqarida uzoqroq qo'yiladi. To'liq javobni toping.
+y262|Belgida tirkamali mashina rasmi bor. Uning taqig'i yuk mashinalarining shatakka olishiga ham tegishli. Rasmda qaysi mashina shatakka olyapti?
+y272|Uchburchak ichida velosiped bo'lsa, bu kesishish. Ko'k doirada velosiped bo'lsa, yo'lka. Qizil doirada esa taqiq. Kesishuvni toping.
+y277|Mototsiklchi qayerda va qaysi belgidan keyin ketyapti? Bo'lak, yo'nalish va belgilarni solishtiring. Kichik transport ham qoidaga bo'ysunadi.
+y282|Eng kam tezlik ko'k doirada yoziladi, eng ko'pi esa qizil hoshiyali doirada. Ko'k to'rtburchak esa faqat tavsiya. Raqamni emas, rangni ko'ring.
+y284|Avtomagistralda yo'l chetida to'xtash xavfli. Lekin haydovchi dam olishi kerak-ku. Buning uchun nima qurilgan?
+y292|Quvib o'tishni taqiqlovchi belgining bitta yengilligi bor, juda sekin yurayotgan yakka transport. Shu istisnoni aytgan javobni toping.
+y297|Belgilar, burilish chiroqlari va o'ng tomonga qarang. Katta mashina bo'lgani uchun kimdir ustun bo'lib qolmaydi. Kimning yo'li boshqasiga xalaqit beryapti?
+y300|Jadvalchada raqam bor, lekin o'q yo'q. O'qli bo'lsa, qancha davom etishini aytadi. O'qsiz bo'lsa-chi, u qayergacha masofa?
+y301|Bu belgilar hammaga taqiq qo'yadi, lekin nogironligi bor haydovchiga qiyin. Qoida ularga yon bosadimi? Belgining turiga qarang.
+y302|Xavfli burilish uchburchak ichida bitta egilgan qora chiziq bo'ladi. Bir nechta egilgani boshqa belgi. Rasmlardan toping.
+y303|Har yo'lning boshidagi belgini o'qing. Kirish taqiqlangan belgisi turgan yo'lni chiqarib tashlang. Qolganlari ochiq.
+y304|Avtomagistralda hamma yuz kilometrdan tez yuradi. Endi o'rganayotgan odam u yerda o'zini qanday his qiladi? Qoida nima degan?
+y310|Mashina sotib oldingiz. Uni o'z nomingizga yozdirish uchun vaqt bor, lekin ko'p emas. Bir haftadan biroz ko'proq.
+y312|Ko'k to'rtburchak, yuk mashinasi va o'q. Bu buyruq emas, maslahat. Kimga va nima uchun maslahat berilyapti?
+y313|Uchburchak ichida mashina suvga tushib ketyapti. Bu belgi yo'l oxirida nima borligini aytadi?
+y316|Har ikkisining tezligi, bo'lagi va belgini tekshiring. Shaharda bo'lak tanlash erkinroq bo'ladi. Xato topildimi?
+y322|To'xtab turish taqig'i hammaga emas. Yo'lovchi kutayotgan maxsus transport va jismoniy imkoniyati cheklangan haydovchini o'ylang. Belgidagi chiziqlarni sanang.
+y327|Reversiv yo'lga burilyapsiz, bo'laklar kim uchun ochiqligini hali bilmaysiz. Unda eng xavfsiz bo'lak qaysi? Keyin svetoforga qarab o'zgartirish mumkin.
+y333|O'ng bo'lak ustida avtobus rasmi yoki harfi bor. Bu bo'lak kimlar uchun ajratilgan, o'ylang.
+y338|Chap chetki bo'lak eng tez ketayotganlar uchun. Og'ir yuk mashinasi u yerda hammani sekinlashtiradi. Demak nima degan qoida bor?
+y341|Mansabdor shaxs mashina soz, haydovchi hushyor va hujjatlar joyida ekaniga javob beradi. Variantlardan birortasi uning ishi emasmi?
+y342|Asosiy belgi yo'l ishlari, ostidagi jadvalcha yo'l yoqasi haqida. Ikkalasini birga o'qing, qayerga yaqinlashish xavfli?
+y347|Yuk mashinasi og'ir va sekin. Shaharda u boshqalarga xalaqit bermasligi uchun qaysi tomonga yaqin yuradi?
+y352|Uzunlikni ko'rsatadigan jadvalchada raqamning ikki yonida tepaga qaragan o'q bo'ladi. O'qsizi masofani aytadi. Shuni toping.
+y357|O'rta bo'lak ikkala tomonga ham umumiy, shuning uchun unda doim yurilmaydi. Faqat quvib o'tish, burilish yoki qayrilish uchun. Variantlarni tekshiring.
+y361|Avtomagistral faqat tez yuradigan transport uchun. Piyoda u yerda o'zini qanday his qiladi? Shundan xulosa qiling.
+y362|Belgida mototsikl yoki tirkama rasmi bormi? Taqiq kimga tegishli ekanini aniqlang. Shatakdagi transport ham shu yo'lga kiryapti.
+y372|Belgi yuk mashinasiga alohida gapirayotgan bo'lishi mumkin. Taqiqlangan tomonni chiqarib tashlang va chapga mumkin bo'lsa, qayrilishni ham eslang.
+y380|Sariq doirada uchta qora nuqta, ular uchburchak bo'lib turibdi. Bu haydovchi signalingizni eshitmasligi mumkin.
+y382|Yuk mashinasi taqig'idan ba'zilar ozod. Pochta mashinalarining kuzovida alohida chiziq bo'ladi. Uning rangi va shaklini eslang.
+y386|Avtobus bekatdan chiqyapti, boshqalar unga yo'l berishi kerak. Lekin avtobus haydovchisi ko'zini yumib chiqaveradimi? Avval nimani tekshiradi?
+y390|Sariq fonda nogironlik aravachasi rasmi. Bu mashinani kim boshqarayotganini bildiradi.
+y392|Tor yo'ldagi ustunlik belgilari ikkita. Sizga, kut, deydigani dumaloq va qizil hoshiyali. Ko'k to'rtburchak esa aksincha.
+y400|Belgi to'rtburchak, unda raqamlar yoki to'q sariq rang bor. U yukning turi haqida gapiradi. Bu mashinadan uzoqroq yurgan ma'qul, nega?
+y401|Ikkala mashinaning turgan joyini tekshiring, belgi, chiziq, chorraha. Birida xato topsangiz, ikkinchisini ham tekshirmay javob bermang.
+y402|Barcha cheklovlarni bekor qiladigan belgi oq doira va qora qiya chiziqlar, ichida rasm yo'q. Rasmlisi faqat bitta cheklovni tugatadi.
+y403|Har rasmda belgi, chiziq va manyovrni solishtiring. Taqiqni buzganlarini chiqarib tashlang, bittasi qoladi.
+y405|Bo'lak avtobuslar uchun. Lekin hamma avtobus ham bu yerda yura oladimi? Bekatma-bekat yuradigani bilan sayohat avtobusini solishtiring.
+y407|Bo'laklar soni chiziqdan, belgidan bilinadi. Ular bo'lmasa, haydovchi yo'l kengligiga qarab o'zi hisoblaydi. Variantlarda qaysilari bor?
+y409|Uch bo'lakli yo'l sizni chalg'itmasin. O'ngga burilish uchun har doim qaysi chetga yaqinlashasiz?
+y411|Yo'lda qolgan narsani tunda ko'rish kerak. Belgi, chiroq, to'siq, hammasi yordam beradi. Variantlarni birma-bir ko'ring.
+y412|Uchi pastga qaragan uchburchak. U, albatta to'xta, demaydi, kerak bo'lsa, yo'l ber, deydi. Kimga yo'l berasiz?
+y420|Avtopoyezdni tomdagi uchta chiroq bildiradi, eskiroq uchburchak belgi ham bor. Har ikkala rasmni tekshiring.
+y422|Kesib o'tadigan yo'ldagilarga yo'l berish belgisini qidiring. Tor joydagi belgi bilan adashtirmang, u ro'paradagi haqida.
+y432|Belgida yuk mashinasi va raqam bor, bu to'la vazn chegarasi. Variantlardagi sonlarni shu bilan solishtiring, oshmaganini toping.
+y434|Avtomagistralda o'z chiqishingizdan o'tib ketdingiz. Eng xavfli qaror nima bo'ladi? Yuk mashinasi uchun buni tasavvur qiling.
+y435|Bu avtobus bo'lagi, lekin yo'l chetida turibdi. Yo'lovchi tushirish uchun chetga yaqinlashish kerak. Hammasini chiziq hal qiladi, u uzluksizmi?
+y436|Belgilarga qarang, asosiy yo'l kimda? Teng bo'lsa, o'ng tomonga qarang. Burilayotganini ham unutmang.
+y440|Uchburchak ichida sh harfi yoki tishli g'ildirak bor. U qishki shinalar haqida gapiradi. Qanday shina muzda ushlaydi?
+y442|Belgi qayerda turibdi va nimani taqiqlayapti? U bu yo'nalishlarga umuman tegishli bo'lmasligi mumkin.
+y443|Belgida harf va raqam yoki faqat raqam bor. Bu tezlik ham, masofa ham emas. Xaritada yo'llar qanday belgilanadi?
+y444|Ajratuvchi mintaqada ochiq joy ko'rinib turibdi, qayrilib olgingiz keldi. Lekin u maxsus xizmatlar uchun. Avtomagistralda bu qanchalik xavfli?
+y447|Chap chetki bo'lak ro'paradagilarniki. O'rtadagisiga vaqtincha chiqish mumkin, chap chetkisiga-chi? Peshonama-peshona to'qnashuvni o'ylang.
+y452|Har harfning yo'lida belgi yoki uzluksiz chiziq bormi? Ko'p harf ichidan faqat bittasi toza qoladi.
+y456|Belgi va bo'lak ko'k mashinani qaysi tomonga yo'naltiryapti? Chapga ruxsat bo'lsa, orqaga qayrilish ham unga qo'shiladi.
+y458|Burilib bo'ldingiz. Noto'g'ri yoy chizsangiz, qayerga tushib qolasiz? O'sha yerda sizga qarab mashinalar kelyapti.
+y464|Avtobusga yo'l berish har doim emas. Ikki shart bor, qayerda va qayerdan qo'zg'alyapti. Ikkalasi ham bor javobni toping.
+y467|Belgi, chiziq va oldindagi vaziyatni ko'ring. Ko'k mashina oldidagi o'zi quvib o'tyaptimi? Bitta sabab yetarli.
+y472|To'xtamasdan o'tishni taqiqlovchi belgi sakkiz burchakli. Uning o'xshashi, to'xtash taqiqlangan belgisi, mutlaqo boshqa ma'noda.
+y478|Uch va undan ko'p bo'lak bor. Chap chetkisi bo'sh qoldiriladi, faqat boshqalari band bo'lsa yoki burilish kerak bo'lsa chiqiladi. Shuni aytgan javobni toping.
+y480|Mashinada qizil xoch belgisi bor. Lekin bu tez yordam emas, sirenasi ham yo'q. Rulda kim o'tirgan?
+y482|Ichi bo'sh qizil hoshiyali doira hammani to'xtatadi. Lekin shu ko'chadagi do'konga yuk olib kelgan mashina-chi? Istisnoni eslang.
+y484|Iks shaklidagi belgi, pastida yana bir yarim iks bor. Qo'shimcha chiziq izlar soniga ishora qiladi.
+y487|Avtomagistral belgisi ko'k yoki yashil fonda ikki qatorli yo'l va ko'prik rasmi. Mashina rasmi borisi boshqa belgi.
+y491|To'la vazn yetti tonna. Belgilardagi raqamlarga qarang, qaysi birining chegarasidan yetti oshib ketadi? Tirkamali bo'lgani ham muhim.
+y492|Ikki qatnov qismidan biri yopiq. Belgida to'siq va boshqa tomonga egilgan o'q bo'lishi kerak. Shunga o'xshashini toping.
+y497|Shahar tashqarisida chetga yaqinroq yurish kerak, chap bo'lakni band qilib bo'lmaydi. Haydovchi qaysi bo'lakda va o'ng tomon bo'shmi?
+y501|Yo'nalishli transport bu, raqami va bekatlari bor transport. Oddiy taksi shunga kiradimi? Ro'yxati to'liq javobni toping.
+y502|Chapga burilishga xalaqit bermaydigan belgini qidiring. Diqqat, qayrilish taqig'i chapga burilishni taqiqlamaydi. Shu tuzoqqa e'tibor bering.
+y503|Belgidagi rasm kimni taqiqlayapti? Yuk mashinasi rasmi avtobusga tegishlimi? Yo'nalishli transportga istisnolarni ham eslang.
+y512|Ko'p ogohlantiruvchi belgilar oldinroq qo'yiladi. Lekin ba'zilari aynan xavfli joyning o'zida turadi, masalan qizil oq o'qlar yoki temir yo'l iksi. Toping.
+y513|Belgi yo'l turini bildiradi yoki tirkamani taqiqlaydi. Shatakdagi mashina ham bir turdagi tirkama. Shundan o'ylang.
+y518|Sekin transport o'ng chetda yuradi. Lekin burilish, qayrilish yoki aylanib o'tish kerak bo'lib qoladi. Variantlarning qaysi biri asosli?
+y519|O'rgatuvchi yaxshi haydovchi bo'lishi yetarli emas. Shifokorga diplom kerak bo'lganidek, unga nima kerak?
+y521|To'la vaznni haydovchi o'lchamaydi, zavod belgilaydi. U ichiga mashina, yuk, haydovchi va yo'lovchilarni oladi. To'liq ta'rifni toping.
+y522|Belgi dumaloqmi, qaysi rangda? Balki u hech kimga taqiq qo'ymaydigan yoki taqiq tugaganini bildiradigan belgidir.
+y532|Bir tomonlama yo'l belgisi ko'k to'rtburchakda tepaga qaragan oq o'q. Dumaloq bo'lsa, buyuruvchi. Yotiq bo'lsa, unga chiqish. Shakliga qarang.
+y533|Mashina tepalikka sekin chiqyapti, orqada navbat. Belgi o'ng tomonda yangi bo'lak ochilganini ko'rsatyapti. U nima uchun?
+y537|Tramvay yo'li mashina bilan bir yo'nalishdami? Boshqa bo'laklar bandmi, belgi taqiqlaganmi? Shartlar bajarilsa, vaqtincha chiqish mumkin.
+y541|Ko'k belgi, avtobus rasmi. U yerda odamlar kutib turadi. Haydovchiga nimani bildiradi?
+y542|Shlagbaum devorga o'xshaydi. Belgida panjara rasmi bo'lsa, shlagbaumli. Poyezd rasmi bo'lsa, shlagbaumsiz. Kerakligini toping.
+y543|Yuk mashinasi taqig'idan kim ozod? Odam tashiyotgan maxsus jihozlangan mashina yuk emas, boshqa vazifa bajaryapti. Shuni o'ylang.
+y547|Qizil doira ichida katta g'ildirakli dala mashinasi. U yo'lda sekin yuradi. Belgi unga nima deyapti va yana kimga tegishli?
+y552|Uxlaydigan joyni bildiradigan rasmni qidiring. Chodir bo'lsa, kemping, daraxt va stol bo'lsa, dam olish joyi.
+y553|Asosiy belgi ostidagi jadvalchada mashina rasmi bor. U belgining kuchini kim bilan cheklayapti?
+y561|Belgi bo'lsa, romb turgan yo'l. Belgi bo'lmasa, yo'lning ustiga qaraysiz, asfaltmi yoki tuproqmi. Ikkalasini aytgan javobni toping.
+y562|Mashinaning trotuarga nisbatan qanday turganini ko'rsatadigan jadvalchani qidiring. Raqamli yoki o'qli jadvalchalar boshqa narsa haqida.
+y566|Belgi avtomagistralni bildiryaptimi? U yerda ajratuvchi mintaqadagi ochiq joylar oddiy haydovchilar uchun emas.
+y567|Trotuar piyodalarniki. Lekin u yerdagi do'konga mol qanday olib kelinadi? Boshqa yo'l bo'lmasa, qoida kimga ruxsat bergan?
+y570|T harfiga o'xshash belgi, bir uchi qizil. Qizil uchi, bu yoqda yo'l tugaydi, degani. Qaysi tomonga qaraganini ko'ring.
+y572|Turargoh belgisi ostidagi jadvalchada nima chizilgan? Motor bilan bog'liq taqiq bo'lsa, haydovchi to'xtab, nima qiladi?
+y581|Tuman, yomg'ir, qor va g'ira-shira. Yo'l qancha masofaga ko'rinishi muhim. Chegara uch xonali, uch futbol maydoni uzunligicha.
+y582|Harflarni belgi bilan birma-bir solishtiring. Ikki harf qoladi. Belgi ta'siri qaysi kesishmaga ekanini unutmang.
+y592|Bu yerda to'rtta harakat bor, to'g'ri, o'ng, chap va qayrilish. Belgi ulardan qaysi birini yopgan? Qolgani mumkin.
+y593|Belgi o'qqa tushadigan og'irlik haqida bo'lishi mumkin. Og'ir mashinada o'qlar ko'p bo'lsa, har biriga kamroq tushadi. Hisoblab ko'ring.
+y602|Taqiqlovchi belgini emas, ruxsat beruvchini qidiring. Qayrilish o'qi chizilgan ko'k belgi yoki chapga ruxsat beradigan belgi. Variantlarni solishtiring.
+y603|Oldinda past ko'prik, mashinangiz baland. Sekin o'tsangiz ham, balandlik kamaymaydi. Nima qilasiz?
+y610|Yo'lning nechanchi kilometrida ekaningizni aytadigan kichik belgi bor. Shaharlargacha masofani ko'rsatadigan katta belgi bilan adashtirmang.
+y612|Yo'nalishli transportga ko'p taqiqlar ta'sir qilmaydi, u o'z yo'lidan yurishi kerak. Rasmdagi belgilarning qaysi biri avtobusga istisno qiladi?
+y622|Belgida bir joy nomi boshqa rangda ajratilgan. Fon rangi yo'l turini bildiradi, yashil avtomagistral edi. Ko'k qanday yo'l bilan boriladi?
+y628|Shahar tashqarisida tez yuradiganlar chapdan o'tib ketadi. Demak siz qaysi tomonda yurasiz? Yo'l bo'sh bo'lsa ham o'ylang.
+y632|Belgi va yo'l chizig'ini mashina yo'li bilan solishtiring. Rasmlardan bittasida hammasi mos keladi.
+y638|Avtomagistralda charchadingiz. Yo'l chetida emas, maxsus belgilangan joyda to'xtaysiz. P harfi yoki dam olish belgisini eslang.
+y642|Bir tomonlama yo'l tugadi. O'sha ko'k belgi, faqat ustidan qizil chiziq o'tgan. Boshqa tugash belgilari bilan solishtiring.
+y643|Belgida chapdagi yuk mashinasi qizil. Demak taqiq kimga? Og'irlik chegarasi va juda sekin yurayotganlar istisnosini ham eslang.
+y646|Sekin transport avtomagistralda boshqalarga xavf. Uni quvib o'tish uchun hamma manyovr qiladi. Qoida nima degan?
+y650|Katta mashinaning raqami kir bo'lib qolishi mumkin. Shuning uchun orqa devoriga nimani yirik qilib yozib qo'yishadi?
+y652|Har harfni bittalab tekshiring, taqiq belgisi, sariq chiziq, chorraha, turish usuli. Uchtasi xato, bittasi to'g'ri.
+y653|Yengil avtomobil rasmi chizilgan ko'k belgi. Shu yo'lda yana kimlar yuradi? Piyoda va velosiped emas, lekin mototsikl-chi?
+y656|Tepalikka chiqayotgan mashina to'xtasa, qayta qo'zg'alishi qiyin, orqaga ketadi. Tushayotganga esa oson. Demak kim kutadi?
+y662|Ko'prik oldidagi belgidagi sonni avtopoyezdning umumiy vazni bilan solishtiring. Tirkama va yuk vaznini ham qo'shing.
+y663|Xavfli yo'l necha metr davom etishini ko'rsatadigan jadvalcha kerak. Raqam yonida ikki o'q borini qidiring.
+y672|P harfi, nogironlik rasmi va o'qli raqam. Uchalasini birga o'qing, joy kimga va qayergacha?
+y673|Orqaga yurishni taqiqlaydigan alohida belgi yo'q, lekin bitta yo'l turida bu qat'iyan mumkin emas. Rasmlardan o'sha yo'lni toping.
+y680|Bolalar tashilayotgan transportda sariq to'rtburchakda ikki bola rasmi bo'ladi. Uchburchak yoki yo'l belgisi bilan adashtirmang.
+y682|Yuk mashinasi yengil mashinaga mumkin bo'lgan joyda ham xato qilishi mumkin. Jadvalchadagi rasm va trotuarga qarang.
+y683|Qizil doira ichida ham mashina, ham mototsikl rasmi bor. Ularning umumiy tomoni nima? Motori borlarni o'ylang.
+y692|Kim yo'l beradi, belgidan boshlang. Belgi bo'lmasa, o'ng tomon. Avtobusning katta bo'lgani imtiyoz emas.
+y693|Yo'l torayishi belgisi ostida raqam bor, o'qi yo'q. O'qsiz raqam nimadan nimagacha masofani aytadi?
+y705|Yo'l chiziqlarini sanang. Bitta uzuq chiziq yo'lni nechta bo'lakka bo'ladi? Yo'l chetini bildiruvchi chiziqni hisoblamang.
+y709|Bir tomonlama yo'lning boshida haydovchini kutib oladigan belgi kerak. Yon yo'ldan chiqishda turadigani va oxiridagi boshqa. Ajrating.
+y711|Ostidagi jadvalchalarga qarang. Yomg'irdan keyingina ishlaydigan belgida ho'l yo'l rasmi yoki tomchilar bo'ladi.
+y714|Uyingiz shu ko'chada. Ba'zi taqiqlar u yerda yashovchilarga tegishli emas, lekin kirish taqiqlangan g'isht belgisi hammaga tegishli. Ajratib oling.
+y724|Yonlama masofa mashinaning yon tomonidan o'lchanadi, oldidan emas. Rasmda yonma-yon turganlar orasidagi harflarni toping.
+y726|Reversiv belgisi ko'k, unda ikki tomonga qaragan tik o'q bor. Boshlanishida chiziq yo'q, oxirida qizil chiziq tortilgan.
+y730|Shatakdagi mashina bilan ketyapsiz. Har yo'lning boshidagi belgi tirkama yoki shatakni taqiqlaydimi? Bittasi ochiq qoladi.
+y731|Mashinangiz og'ir. Yuk mashinasi rasmi bor belgilar aynan sizga gapiryapti. Yon yo'llardagi belgilarni ko'ring.
+y734|Ikki tomonga qaragan yotiq o'q, siz unga ko'ndalang kelyapsiz. U yerda harakat yo'nalishi o'zgarib turadi. Bu qanday yo'lga chiqish?
+y740|Belgi bitta tomonni yopgan. To'g'ri, o'ng, chap va qayrilishdan qaysi biri mumkin emas? Qolganini tanlang.
+y743|Chapga burilish ikki yo'l bilan taqiqlanadi, to'g'ridan-to'g'ri taqiq belgisi yoki boshqa tomonni buyuradigan ko'k belgi. Ikkalasini qidiring.
+y745|Har ikkisining bo'lagi, chirog'i va belgini tekshiring. Birida xato topib to'xtab qolmang.
+y747|Belgi yo'lda bo'laklar o'zgarishini bildiryapti. Qaysi bo'laklar ro'paradagilarniki? Belgidagi o'qlar yo'nalishini sanang.
+y756|Ta'sir oralig'i uchun ikki jadvalcha kerak, biri boshlanishini, biri tugashini aytadi. O'qlarning yo'nalishiga qarang.
+y758|Tor joyda yo'l bering degan belgilar bitta emas. Dumaloq qizil hoshiyalisi va qoida bo'yicha to'siq bilan bog'lig'ini qidiring. Ko'k to'rtburchak aksincha.
+y760|Ko'k doira ichida odam bo'lsa, bu yo'lka. Ko'k to'rtburchak ichida zebra bo'lsa, o'tish joyi. Farqini ko'ring.
+y761|Uch bosqichni eslang, o'zib ketish, qarshi bo'lakka chiqish, qaytish. Bittasi yetishmasa, bu boshqa atama.
+y762|Buyuruvchi belgi ko'k doira. O'ngga qaragan o'q kerak. Lekin yengil yuk mashinasiga tegishli bo'lishi uchun ostidagi jadvalchani ham o'qing.
+y767|Ko'p taqiqlarda istisno bor, xizmat ko'rsatuvchi yoki yo'nalishli transport uchun. Lekin xavf yozilgan belgi oldida hamma to'xtaydi. Toping.
+y771|Yo'l tor, belgi kimga ustunlik beryapti? Qizil hoshiyali doirami yoki ko'k to'rtburchakmi? O'qlarning ranglariga qarang.
+y781|Tez ketayotganda mashina chayqaladi, xato qilish vaqti ham kam. Yon tomondagi masofa bu holatda qanday bo'lishi kerak?
+y782|Uch bo'lakli yo'lda o'rta bo'lak umumiy. Quvib o'tdingiz, ish tugadi. O'ng bo'lak bo'sh bo'lsa, nima qilasiz?
+y794|Belgi yengil avtomobilga tegishlimi yoki yuk mashinasigami? Agar sizga tegishli bo'lmasa, nechta yo'nalish ochiq?
+y795|Qayrilish uchun to'g'ridan-to'g'ri ruxsat yoki chapga ruxsat yetarli. Chapga burilish taqig'i ham qayrilishni taqiqlamaydi. Har belgini tekshiring.
+y796|Diqqat, savolda bekatdan tashqarida deyilgan. Avtobusga imtiyoz faqat bekatdan chiqqanda va shaharda. Shart bajarilganmi?
+y798|Shahar qoidalari birinchi uydan emas, belgidan boshlanadi. Belgining foni qaysi rangda? Ko'k fon boshqa narsa.
+y799|Belgidagi qiya chiziqlarni sanang. Bitta bo'lsa, qisqa to'xtash mumkin. Yo'lovchi tushirish qisqa to'xtashga kiradi.
+y802|Uchburchak ichida ketma-ket uchta mashina. Ular orqasidan yurib ketolmayapsiz. Bu qanday holat?
+y803|Uchburchak ichida nima bo'lsa, xavf o'sha. Agar xavf boshqa belgilarda ko'rsatilmagan bo'lsa, undov belgisi qo'yiladi.
+y805|Bu ta'rifda transport harakatda bo'lishi va kimgadir yoki nimagadir zarar yetishi kerak. Ikkalasi bor javobni toping.
+y807|O'tish joyi belgi va zebra bilan bildiriladi va qatnov qismida bo'ladi. Trotuar yoki yo'lka bilan adashtirmang.
+y813|Qatnov qismi ajratuvchi mintaqa bilan bo'linadi, chiziq bilan emas. Har rasmda o'rtada mintaqa bormi, qarang.
+y816|Tor joyda sizga, kut, deydigan belgi dumaloq, ichida qizil va qora o'q. Ko'k to'rtburchak esa sizga ustunlik beradi.
+y817|Hamma cheklovni birdan tugatadigan belgi oq, qiya chiziqli va ichida hech qanday rasm yo'q. Raqam yoki mashina bo'lsa, u emas.
+y818|Bu joyda piyoda xo'jayin, transport esa kirmaydi. Ikkala gap ham bor ta'rifni toping. O'tish joyi emas.
+y819|Uyingizga yoki ishingizga borishingiz kerak. Qaysi taqiq u yerda yashovchi va ishlovchilarga yon bosadi? Ichi bo'sh doirani eslang.
+y820|Ajratuvchi mintaqa bu chiziq emas, balki gazon yoki ko'tarilgan yo'lakcha. Rasmlardan shunisini qidiring.
+y823|Yo'lka belgisi ko'k va dumaloq. Uchburchak bo'lsa, kesishish, qizil bo'lsa, taqiq. Velosiped rasmini shu bo'yicha ajrating.
+y824|Belgida bojxona, xavf yoki nazorat yozuvi bor. U yerda istisno bormi, kimdir to'xtamay o'tib keta oladimi?
+y826|Xavfli yuk taqig'i qizil doirada to'q sariq mashina yoki yuk rasmi bo'ladi. Portlovchi yuk belgisi unga o'xshaydi, farqini ko'ring.
+y827|Oraliq masofa oldingi mashinagacha bo'ladi. Yon tomondagi masofa boshqa atama. Rasmdagi qaysi harf oldinda?
+y828|Quvib o'tish belgilarida ikki mashina yonma-yon turadi. Biri taqiq, biri uning tugashi bo'lishi mumkin. Ikkalasini toping.
+y830|Bitta mashina qatori sig'adigan bo'ylama yo'lakcha. Chizig'i bo'lmasligi ham mumkin. Biz uni har kuni egallaymiz, nomi nima?
+y831|Yuk mashinasi quvib o'tish taqig'i nima bilan tugaydi? O'zining tugash belgisi, umumiy tugash belgisi va yana biri. Hammasini tekshiring.
+y832|Avtobus bekatdan chiqyaptimi yoki oddiy joydan? Belgi va bo'lak o'zgarishiga ham qarang. Imtiyoz shartlari bajarilganmi?
+y835|Bu atama faoliyat haqida, ya'ni nimadir qilish. Hodisaning oldini olish va oqibatini kamaytirish. Holat haqidagi ta'rif boshqa.
+y839|To'xtash chizig'i oldida albatta to'xtatadigan belgi sakkiz burchakli. Yo'l bering belgisi esa to'xtashga majburlamaydi.
+y841|Siz o'z xohishingiz bilan emas, nosozlik, xavf yoki ob-havo sabab to'xtadingiz. Bu qanday to'xtash?
+y843|Uchburchak ichida mashina va egri-bugri izlar. Shag'al sochilishi yoki notekis yo'l bilan adashtirmang.
+y844|Tormozi ishlamay qolgan mashina uchun maxsus chiqish yo'li bo'ladi. Belgida qiya yo'l yoki qumli to'siq rasmini qidiring.
+y845|To'xtash chizig'i belgisi oq yoki ko'k, unda, to'xtash chizig'i, degan ma'no bor. Sakkiz burchakli belgi emas. Chunki bu faqat qizil chiroqda ishlaydi.
+y855|Yo'lning bir tomonida to'siq bor. To'siqni aylanib o'tayotgan kimning bo'lagiga chiqadi? Demak kim kutadi?
+y856|Kesishmada yo'ldan ko'tariladigan temir to'siq bor. Belgida yerdan qiya ko'tarilgan plita rasmi bo'ladi.
+y857|Yo'nalishi almashadigan bo'lak belgisi, ikki tomonga qaragan tik o'q. Boshlanishini so'rayapti, demak ustida qizil chiziq bo'lmasligi kerak.
+y859|Imtiyoz bu birinchi o'tish huquqi, xohlaganini qilish emas. Oldin so'zi bor ta'rifni toping.
+y862|Belgi uchburchakmi yoki ko'k to'rtburchakmi? Ichida bitta do'nglik bor. Ikki do'nglik bo'lsa, notekis yo'l edi.
+y863|Mexanik degani motori bor. Traktor ham kiradi. Velosiped va arava kiradimi? Ta'rifni shunga qarab tanlang.
+y867|Notekis yo'l belgisida nechta do'nglik bor? Bitta do'nglik sun'iy notekislik edi. Farqini sanab toping.
+y869|Guruhlarni barmoq bilan sanang, ogohlantiruvchi, imtiyoz, taqiqlovchi, buyuruvchi, axborot, servis va qo'shimcha.
+y870|Belgi kimga tegishli, yuk mashinasigami? Yengil avtomobilga hech narsa taqiqlanmagan bo'lsa, tanlov keng.
+y874|Hovli, yonilg'i shoxobchasi, turargoh. U yerga kiriladi, lekin o'tib ketish uchun emas. Shuni aytgan ta'rifni toping.
+y877|Tor yo'lda sizga ustunlik beradigan belgi ko'k to'rtburchak, sizning o'qingiz oq va kattaroq. Bittasini toping.
+y879|Belgida yozuv va yotiq chiziq bor. U yerda tekshiruv bo'ladi. Haydovchi nima qilmasligi kerak?
+y880|Qizil doira ichida maxsus rangli yuk mashinasi. Bu oddiy yuk emas. Qanday yuk alohida taqiqlanadi?
+y884|Yo'l o'rtasida gazon yoki ko'tarilgan qism bor rasmni qidiring. Qo'sh chiziq mintaqa hisoblanmaydi.
+y887|Jadvalchada mashina trotuar yonida, yo'l bo'ylab turibdi, unga chiqmagan. Shunday turish hamma transportga mosmi yoki faqat yengilgami?
+y893|U qatnov qismlarini ajratadi, unda yurilmaydi va to'xtalmaydi. Chiziq emas, balandroq joy. To'liq ta'rifni toping.
+y894|Kesib o'tadigan yo'ldagilarga yo'l berish ikki belgida bor, biri uchburchak, biri sakkiz burchakli. Ikkalasini toping.
+y895|Aholi punkti uylar soni bilan emas, belgilar bilan chegaralanadi. Kirish va chiqishdagi belgilarni aytgan javobni toping.
+y896|Bu atama faoliyat emas, holat. Odamlar qanchalik himoyalangan ekanini bildiradi. Daraja so'ziga e'tibor bering.
+y900|Oldindan ogohlantiradigan belgi uchburchak bo'ladi, ichida bitta do'nglik. Ko'k to'rtburchak esa joyning o'zini bildiradi.
+y902|Belgi qizil doira, ichidagi mashinaning rangi yoki yuki oddiy emas. Bu mashinada odatda to'q sariq belgi bo'ladi. Nima tashiydi?
+y903|To'siqni ikkala tomondan aylanib o'tish mumkin bo'lsa, belgida nechta o'q bo'ladi? Ikkalasi ham pastga qaragan.
+y909|Tezlik belgisi ostida jadvalcha bor. Unda ho'l yo'l rasmi bo'lsa, belgi qachon ishlaydi? Quruq kunda-chi?
+y910|Imtiyozni, yo'lni birinchi bo'lib bosib o'tish huquqi, deb eslang. Tezlik oshirish yoki to'xtash bilan bog'lig'i yo'q.
+y911|Qatnov qismlari soni bo'laklar soni emas. O'rtada ajratuvchi mintaqa bo'lmasa, yo'l qancha keng bo'lsa ham, nechta qatnov qismi bo'ladi?
+y915|Uchburchak ichida qalin tik chiziq va uni kesib o'tgan ingichka chiziq. Bir tomondan tutashsa, boshqa belgi. Iks esa teng yo'llar.
+y917|Yuk mashinasiga tegishli belgilarni qidiring. Qaysi yo'l boshida taqiq turibdi? Qolgan ikki yo'nalishni ayting.
+y919|Berk ko'cha belgisi T harfiga o'xshaydi, qizil uchi bor. Butun yo'l emas, faqat bitta tomoni berk bo'lganini toping.
+y920|Ikki qatnov qismi uchun o'rtada ajratuvchi mintaqa bo'lishi shart. Rasmlarda faqat chiziq bo'lsa-chi? Shoshilmay qarang.
+y922|Oq jadvalchada faqat raqam va m harfi. O'qlar yo'q. Demak bu davom etish emas, balki qayergacha masofa?
+y923|Tutashish degani yon yo'l bir tomondan qo'shiladi, kesib o'tmaydi. Uchburchakda qalin chiziqqa bir yondan ingichka chiziq tegib turibdi.
+y924|Jadvalchada mashinani ko'tarib ketayotgan evakuator rasmi. Bu yerda qoldirgan mashinangizga nima bo'ladi?
+y925|Ajratuvchi mintaqa bo'yalgan chiziq emas. Rasmlarni sinchiklab ko'ring, haqiqatan gazon yoki ko'tarilgan joy bormi?
+y928|A harfi bor bo'lak avtobuslarniki. Lekin burilish, yo'lga kirish yoki yo'lovchi tushirish uchun kirsa bo'ladi, xalaqit bermasa. Variantlarni ko'ring.
+y931|Bitta keskin burilish, uchburchak ichida bir marta egilgan chiziq. Ikki marta egilgani ketma-ket burilishlar. Farqlang.
+y933|Axborot belgilari odatda ko'k yoki oq to'rtburchak. Doira, uchburchak bo'lsa, boshqa guruh. Ikkitasini toping.
+y936|Tor joyda ustunlik sizda bo'lishini aytadigan belgilar ikkita. Ko'k to'rtburchakni va umuman birinchilik beradiganini qidiring.
+y939|Belgida do'nglik rasmi bor. Uni yo'lga ataylab qurishgan, mashinalar shosha olmasin deb. Maqsadi nima?
+y945|Masofani metr bilan emas, xavf bilan o'lchang. Oldingi mashina birdan to'xtasa, siz ulgurasizmi? Shuni aytgan javobni toping.
+y946|Yerdan qiya ko'tarilgan plita rasmi. U qizil chiroqda ko'tarilib, yo'lni yopadi. Belgi nima haqida ogohlantiryapti?
+y954|Taqiqlovchi belgilar nomi nimani taqiqlasa, o'shandan kelib chiqadi. Rasmda oddiy yuk mashinasimi yoki xavfli yukli?
+y955|Yo'lning mashinalar yuradigan qismi. Trotuar va yoqa kirmaydi, tramvay ham alohida. Relssiz so'zi bor ta'rifni toping.
+y958|Chiziq ham, belgi ham yo'q. Haydovchi o'zi hisoblaydi, yo'l kengligi, mashina eni va yon oraliq. Uchalasi ham bormi?
+y960|Chapga burilish taqig'i ko'pincha avtobuslarga tegishli emas. Taqiq belgisini va boshqa tomonni buyuruvchi belgini qidiring.
+y962|Ba'zi belgilar bo'lak ustiga osiladi va pastga qaragan o'qli jadvalchasi bo'ladi. U butun yo'lga emas, bitta bo'lakka gapiradi.
+y970|Bir qator mashina sig'adigan yo'lak. Chizig'i bo'lishi yoki bo'lmasligi mumkin. Butun yo'l yoki yoqa emas.
+y971|Jadvalchadagi rasm nima haqida? O'sha mavzuga mos asosiy belgini tanlang. Masalan turish usuli turargoh belgisi bilan yuradi.
+y975|Taksi yo'lovchi tushiryapti, bu qisqa ish. Qaysi to'xtash va turish belgilari unga yon bosadi? Har birini tekshiring.
+y977|Avtomagistralda faqat maxsus maydonchada to'xtash mumkin. Bittasi P harfi, ikkinchisi dam olish joyi. Ikkalasi ham bor javobni toping.
+y985|Sekin mashinalarga yopiq yo'lni toping. Bu eng tez yo'l bo'ladi. Avtomobillar uchun yo'l belgisi bilan adashtirmang.
+y987|To'la vazn, bo'sh mashina, yuk, haydovchi va yo'lovchi birga. Uni kim belgilaydi, zavodmi yoki inspektormi?
+y988|Mashina uch yarim tonnadan oshmaydi. Raqamsiz yuk mashinasi taqig'i faqat undan og'irlarga tegishli edi. Shuni qo'llang.
+y992|Uch belgi, yo'nalishi bor, bekatlari bor, umum foydalanadi. Oddiy taksi yoki xizmat avtobusi kirmaydi.
+y994|Bo'lak chizig'i bor. Tirbandlikda ham, bo'sh yo'lda ham ikki bo'lak orasida yurish mumkinmi?
+y995|Ko'p belgilar oldinroq qo'yiladi. Ba'zilari esa turgan joyidan boshlab ishlaydi, masalan taqiqlovchi va aholi punkti belgilari. Tekshiring.
+y997|Belgi bo'lmasa, asfalt bilan tuproqni solishtirasiz. Qaysi biri asosiy bo'ladi? Yo'lning kengligi hal qilmaydi.
+y999|Oldindan ogohlantiruvchi belgi uchburchak bo'ladi. Ichida zebradan o'tayotgan odam. Ko'k to'rtburchak esa o'tish joyining o'zi.
+y1002|Yo'lovchi faqat ichkarida o'tirgan emas. Mashinaga chiqayotgan va undan tushayotgan ham. Haydovchi kirmaydi. To'liq ta'rifni toping.
+y1003|Yuk mashinasi chap chetda yurmaydi. Lekin chapga ketishi kerak bo'lsa, nima qilsin? Qaysi manyovrlar shu bo'lakdan bajariladi?
+y1011|Qarshi bo'lakka chiqish haqida gap yo'q. Faqat boshqasidan tezroq yurib, oldinga o'tish. Quvib o'tish bilan farqini eslang.
+y1012|To'siq qimirlamaydi va qatnov qismida turadi. Tirbandlik yoki yo'lda ketayotgan mashina bunga kiradimi?
+y1013|Yo'nalish o'sha-o'sha, faqat bo'lak o'zgardi. Burilish emas, qayrilish ham emas. Shunday ta'rifni toping.
+y1014|Xavf bu har qanday narsa bo'lishi mumkin, muz, bola, nosozlik. Demak ta'rif keng bo'lishi kerak. Har qanday so'ziga qarang.
+y1019|Belgining fon rangiga qarang. Oddiy belgilar oq fonda bo'ladi. Sariq fon nimani bildiradi?
+y1021|Sariq rang yo'lda ta'mir va o'zgarish bilan bog'liq. Bunday belgi abadiy turadimi?
+y1022|Qizil qiya chiziqli tik taxtacha. Chiziqlar soni kamayib boradi. U nimaga yaqinlashayotganingizni bildiradi?
+y1023|Doimiy belgilar oq yoki ko'k fonda. Vaqtincha qo'yilgani boshqa rangda bo'ladi. Rasmdan o'sha rangdagilarni toping.
+y1026|Maktab oldida qanday belgi turadi? Yorqin sariq yoki bolalar rasmi borini qidiring.
+y1032|Belgida bolalar yugurib ketyapti. Bunday belgi qayerda kerak, zavod yonidami yoki bolalar ko'p joydami?
+y1034|Har transportni belgi bilan solishtiring, vazni, turi. Kichkina yuk mashinasi va moped ham taqiqqa tushishi mumkin.
+y1037|Ko'k to'rtburchakda oq mashina rasmi. Yo'l va ko'prik rasmi bo'lsa, u avtomagistral. Farqini toping.
+y1039|Chorraha ichida to'xtab qolmaslik kerak bo'lgan maydonni bildiradigan belgi bor. Unda kataklar yoki kesishgan yo'llar chiziladi.
+y1040|Tirkama taqig'i belgisi kimga tegishli edi? Yuk mashinalari va traktorlarga. Siz esa yengil avtomobildasiz.
+y1041|Uchburchak ichida mashina yoki foizli qiyalik bor. U pastga qaraganmi yoki tepaga? Yo'nalishiga qarang.
+y1042|Belgida yo'l chetida ketayotgan odam rasmi. Zebra yo'q, demak o'tish joyi emas. U qayerdan yuradi?
+y1043|Mashina yuvish yoki yonilg'i quyish, rasmga qarab ajrating. Yer ustida so'ziga ham e'tibor bering, yer ostidagisi boshqacha chiziladi.
+y1044|Ko'k doira ichida mashina rasmi. To'rtburchak bo'lsa, boshqa nom. Qizil hoshiya bo'lsa, taqiq. Shaklini tekshiring.
+y1045|Ikki bola chopib ketyapti. Kattalar bilan piyoda yoki zebra ustidagi odam boshqa belgi.
+y1046|Diqqat, taqiqlangan tomon so'ralyapti. Belgidagi o'qlar qaysi tomonga yo'q? Bittasini toping.
+y1047|Uchburchak ichida sakrayotgan kiyik bo'ladi. Sigir bo'lsa, mol haydab o'tiladigan joy. Farqlang.
+y1049|O'n daqiqagacha, demak qisqa. O'n daqiqadan ko'pi boshqacha ataladi. Ikki o'xshash atamadan to'g'risini tanlang.
+y1052|Ikki qator bittaga qo'shilyapti, belgida mashinalar oralatib chizilgan. Bittadan, shoshilmasdan. Bu tartib qanday ataladi?
+y1053|Qor yog'gan, yo'l asfaltmi yoki tuproqmi, bilmaysiz. Xato qilsangiz, qaysi taxmin xavfsizroq, men ustunman yoki men kutaman?
+y1055|Uchburchak shaklidagilarni qidiring, uchi tepada va hoshiyasi qizil. Uchi pastga qaragani boshqa guruhdan.
+y1057|Sariq kvadratda undov belgisi. Bu mashinani boshqarayotgan odamning tajribasi haqida. Necha yilgacha qo'yiladi, eslang.
+y1062|Tramvay ko'p joyda ustun, lekin uyidan ko'chaga chiqayotganda emas. Uning uyi nima deb ataladi?
+y1063|Yo'l tor, belgida qaysi o'q qizil? Yoki to'siq kimning tomonida? Shundan kim kutishini aniqlang.
+y1065|Belgida zebra bor, u do'nglik ustiga chizilgan. Ham o'tish joyi, ham sekinlashtirgich. Nomi qanday bo'ladi?
+y1069|Belgi, chiziq, o'tish joyi yoki ko'rinishni tekshiring. Qayrilish uchun bitta to'siq ham yetarli sabab.
+y1070|O'ngga burilishni taqiqlaydigan belgi bormi? Bir tomonlama yo'l qaysi tomonga ketyapti? Mos kelsa, bemalol.
+y1074|Chapga yoki o'ngga har harfning yo'lini ko'ring. Uzluksiz chiziq yoki belgi qaysi birini yopmagan?
+y1075|Belgi va bo'lak strelkasi chapga yo'naltiryapti. Chapga ruxsat bo'lgan joyda yana bitta harakat ham qo'shiladi.
+y1076|Shaharda yuz metrdan uzoq qo'yilsa, unutib qo'yasiz, juda yaqin bo'lsa, ulgurmaysiz. Tashqaridagi masofaning uchdan biricha.
+y1077|Diqqat, savol to'xtash haqida, to'xtab turish haqida emas. Toq va juft kun belgilari qaysi birini taqiqlaydi?
+y1078|Yo'lda ta'mir ketyapti, sariq belgi qo'yilgan. U hozirgi vaziyatni ko'rsatadi. Eskisi bilan zid kelsa, qaysi biri yangiroq?
+y1080|Har yo'nalishni belgi va chiziq bilan tekshiring. Yopadigan narsa topilmasa, savol faqat sinayotgan bo'ladi.
+y1082|Belgi sizning yo'nalishingizga tegishlimi? Uning yo'nalishi va jadvalchasiga qarang. Hech narsa taqiqlanmagan bo'lishi mumkin.
+y1084|Velosiped yo'lkasi yo'lni kesyapti, bu chorrahami yoki yo'q? Chorrahadan tashqarida, belgisiz joyda kim to'xtab qaraydi, eslang.
+y1089|Qizil doirada elektr samokat rasmi. Bunday kichik vositalar umumiy nom bilan ataladi. Uni eslang.
+y1090|Hovliga burilishda chiziqni kesish kerak. Har mashina tomonidan chiziq uzukmi yoki uzluksiz? Faqat bittasi xato.
+y1091|Shaharda yo'lning chap tomonida to'xtash ba'zan mumkin, bir tomonlama yoki tor yo'lda. Belgilarni ham tekshirib, xulosa qiling.
+y1092|Har strelkaga belgi va chiziqni qo'llang. Qayrilish yoki o'ng tomon yopilgan bo'lishi mumkin. Ikkitasi qoladi.
+y1093|Harflar ostidagi joylarni tekshiring. Yo'lovchi tushirish uchun to'xtash taqiqlanmagan bittasi bor.
+y1099|Kichik jonivorlar, tipratikan, toshbaqa, kaltakesak. Kiyik yoki sigir rasmi boshqa belgi. Rasmdan toping.
+y1100|O'tish joyining o'zini bildiradigan belgi ko'k to'rtburchak bo'ladi. Uchburchagi oldindan ogohlantiradi, dumalog'i yo'lka.
+y1105|P harfi yonida tanga yoki pul belgisi bor. Demak bu turargohda nima qilish kerak bo'ladi?
+y1108|Har rasmda romb belgisi yoki yo'l qoplamasiga qarang. Asosiy yo'l ikki xil bilinadi, ikkalasini ham eslang.
+y1109|Jadvalchadagi rasm qaysi mavzuda, vaqtmi, masofami yoki turishmi? Shu mavzudagi asosiy belgini tanlang.
+y1113|Qo'shimcha axborot belgilari oq, kichik to'rtburchak bo'lib, boshqa belgi ostiga qo'yiladi. Yakka turadiganlarini chiqarib tashlang.
+y1115|Imtiyoz belgilari kim birinchi o'tishini aytadi. Bu faqat chorrahadami yoki tor joylarda hammi? Ikkalasini o'ylang.
+y1117|Har harf turgan joydagi belgi va chiziqni ko'ring. O'tish joyi yoki uzluksiz chiziq borlarini chiqarib tashlang.
+y1118|Tezlik cheklovini uning tugash belgisi, umumiy tugash belgisi, aholi punkti belgilari ham bekor qiladi. Variantlarni birma-bir ko'ring.
+y1121|Qayrilish ko'k belgida chizilgan yoki chapga o'q orqali ruxsat etilgan bo'lishi mumkin. Taqiqlaydiganini chiqarib tashlang, ikkitasi qoladi.
+y1123|Sariq mashina oldida belgi, chiziq va ro'para yo'lni tekshiring. Oldingi transport juda sekin ketayotgan bo'lishi ham mumkin.
+y1124|Diqqat, faqat mashinalar ketayotgan qatnov qismi so'ralyapti, butun yo'l emas. O'sha qismdagi chiziqlarni sanang.
+y1125|Belgi qaysi harfga yo'l ochgan? Qolganlarini taqiqlovchi belgi yoki chiziq yopgan. Birma-bir tekshiring.
+y1127|Ko'prik ustuni yoki orolcha yo'l o'rtasida. Chap tomonidan o'tsangiz, kimga ro'para bo'lasiz? Demak qaysi tomon to'g'ri?
+y1130|Birinchi marta rulga o'tirgan odam ko'chaga chiqsa, boshqalarga xavf. Unga boshqa mashina va piyoda yo'q joy kerak.
+y1131|Avtobus istagan joyida to'xtasa, orqadagilar kutib qoladi. Buning uchun nima qurilgan? Yo'nalishli taksi esa istisno.
+y1132|Quvib o'tish taqig'i qizil hoshiyali doira. Kulrang, usti chizilgani esa taqiq tugaganini bildiradi. Mashinangiz turiga ham qarang.
+y1133|Belgi, bo'lak strelkasi va chiziqni birga o'qing. Uch tomonning ikkitasi yopiq. Qaysi biri ochiq?
+y1136|Burilishni boshlagan va tugatgan bo'lagiga qarang. O'ngga burilsa, o'ng chetdan o'ng chetga. Shunga mos raqamni toping.
+y1137|Chapga burilganda qarshi bo'lakka tushib qolmaslik kerak. Ikki chiziqni solishtiring, qaysi biri o'z tomoningizga olib kiradi?
+y1138|Harflarni birma-bir belgi bilan solishtiring. Birinchi kesishma va ikkinchi kesishma farqini unutmang. Bittasi qoladi.
+y1142|A toifa mototsikl. Yengil avtomobil uchun o'n sakkiz, mototsikl uchun esa undan ikki yosh kichik.
+y1143|Ko'k doira ichida otliq rasmi. Taqiq bo'lsa, qizil hoshiya bo'lardi. Demak bu yo'l kim uchun?
+y1154|Ikki yo'nalishdan qaysi biri belgi ta'siridan keyingi kesishmaga to'g'ri keladi? Chiziqni ham tekshiring.
+y1160|Qoidalar kitobi ikki yuz bandga yetmaydi. Bir yuz sakson atrofida bo'lgan juft sonni eslab qoling.
+y1161|Kimdir shunday yurdiki, boshqalar keskin tormoz berishga yoki burilib ketishga majbur bo'ldi. Majbur qilish haqidagi ta'rifni toping.
+y1163|Har mashina qaysi bo'lakda turibdi? Tepasidagi o'qlarga qarang. Chapga ruxsat bo'lsa, qayrilishni ham qo'shing.
+y1165|Yo'nalishlarni belgi bilan solishtiring. Kirish taqiqlangan yoki bir tomonlama yo'lga teskari ketayotganini chiqarib tashlang.
+y1166|Kim noto'g'ri bo'lakda, kim belgini buzib ketyapti? Har mashinani tekshirib, toza yurganini toping.
+y1169|Yuk mashinasiga tegishli taqiqlarni qidiring. To'g'ri va o'ng yopiq bo'lsa, nima qoladi?
+y1171|Ikki yo'nalishni ham alohida tekshiring, uzluksiz chiziq, belgi, o'tish joyi. Ikkalasida ham to'siq bo'lishi mumkin.
+y1173|Hovlidan yoki dala yo'lidan chiqish joyi chorraha emas. Belgining ta'siri esa chorrahada tugaydi. Shu ikkisini birlashtiring.
+y1174|Diqqat, taqiqlangan yo'nalishlar so'ralyapti. Avval ruxsat etilganini toping, qolgan raqamlar javob bo'ladi.
+y1175|Jadvalchada yulduzcha yoki sanalar bor. Bolg'achalar ish kunini bildirardi. Bu esa aksincha, qaysi kunlar?
+y1177|Har belgida qayrilish yopiqmi? Chapga burilish taqig'i qayrilishni yopmasligini eslang. Uchalasini ham tekshiring.
+y1178|O'ngga burilish yo'l chetiga yaqin, kichik yoy bilan bajariladi. Keng aylangan yoki noto'g'ri bo'lakdan chiqqanini tashlab yuboring.
+y1179|Ikki mashina o'ngga burilyapti. Kim chetki o'ng bo'lakdan boshlab, chetki o'ng bo'lakka tushyapti?
+y1180|Ikki rasmni belgi va bo'lak bilan solishtiring. Birida haydovchi o'ziga tegishli bo'lmagan joyda. Ikkinchisini tanlang.
+y1181|Har rasmda jami bo'laklarni sanang, ikkala yo'nalishni ham qo'shing. Ajratuvchi mintaqa sonni o'zgartirmaydi.
+y1182|Ketma-ketlik belgi raqamining birinchi soniga mos. Bir raqami uchburchaklar, ikki romb, uch qizil doira. Davomini toping.
+y1184|Ikki yo'nalishning har birini tekshiring. Taqiq topolsangiz, yo'q deysiz, topolmasangiz-chi?
+y1187|Har ikki rasmda belgi, bo'lak va chiziqni ko'ring. Qoidabuzar topilmasa, bunday javob ham bo'lishi mumkin.
+y1188|Turargohga kirish uchun chiziqni kesish kerak. Sariq mashina tomonidagi chiziq qanday? Belgi ham burilishni yopgan bo'lishi mumkin.
+y1189|Harflarni birma-bir belgi bilan solishtiring. Bittasi uchun yo'l ochiq, qolganini taqiq yoki chiziq yopgan.
+y1190|Belgilar bo'yicha asosiy yo'lni toping, keyin o'ng tomon qoidasini qo'llang. Eng ko'p kutadigan mashina qaysi?
+y1191|Sariq yorqin fonda bolalar rasmi. Uni haydovchi uzoqdan ko'rishi kerak. Bolalar har kuni qayerga boradi?
+y1192|Uchburchakda foizli qiyalik. Chapdan o'ngga ko'tarilyaptimi yoki tushyaptimi? Shu yo'nalish nomini aytadi.
+y1194|Belgi yoki to'siq kimning tomonida, kim manyovr qilyapti? Shuni topsangiz, kim kutishini bilasiz.
+y1195|Ikkalasining yo'li qayerda uchrashadi? Belgi, o'ng tomon va burilishni navbat bilan tekshiring.
+y1201|Qora fonda yashil o'q. U qizil chiroqda ham ishlaydi. Yashil va sariqda-chi? Variantlarni birga o'ylang.
+y1202|Inspektor ham qonunga bo'ysunadi. Muomala, kamera, o'zini tanishtirish, hammasi belgilangan. Variantlardan birortasi noto'g'rimi?
+y1203|Eng kam tezlik ko'k doirada yoziladi. Yonida boshqa raqamlar ham bo'lsa, qaysi rangda ekaniga qarang.
+y1210|Belgi ekologiya haqida. Bu hududga havoni kam ifloslantiradigan mashinalar kiradi. Yevro yoki yashil belgisini o'ylang.
+y1213|Faqat mashinalar ketayotgan qatnov qismini oling. Uzuq chiziqlarni sanab, bitta qo'shing.
+y1214|Belgi, chiziq va yo'l turini tekshiring. Uch tomonning ikkitasi yopiq. Ochiq qolgani qaysi?
+y1217|Ikki mashina, ikki bo'lak. Har birining tepasidagi o'qqa qarang. Chapga ruxsat bor bo'lakdagi qayrila ham oladi.
+y1218|Ko'k mashinaning bo'lagidagi o'q yoki belgi bitta tomonga ruxsat beryapti. Qolganlarini belgi yopgan.
+y1220|Bitta do'nglik rasmi borini qidiring. Ikki do'nglik notekis yo'l, mashina va izlar sirpanchiq yo'l edi.
+y1222|Yo'lka yoki chorraha, kim burilyapti? Avtomobil burilib, velosipedchi yoki piyodaning yo'lini kesyaptimi, qarang.
+y1226|Belgidagi o'qlar yoki taqiqlar qaysi ikki harakatni yopgan? Javobda, tashqari, so'ziga e'tibor bering.
+y1230|Mashina og'ir. Yon yo'llarning boshidagi belgilarni o'qing, ularda yuk mashinasi bormi? Taqiqlangan tomonlar so'ralyapti.
+y1231|Yo'lda bochka yotibdi. Chapdan aylansangiz, qarshi bo'lakka chiqasiz. Xavfsizroq tomon qaysi?

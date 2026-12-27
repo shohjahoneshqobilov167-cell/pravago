@@ -1,0 +1,197 @@
+y52|Yo'l o'rtasidagi chiziqqa qarang, u uzukmi yoki uzluksizmi? Uzuq chiziqni burilishda kesib o'tsa bo'ladi. Taqiqlovchi belgi bormi, uni ham tekshiring.
+y83|Chiziqni o'qing. Uzluksiz chiziqni kesib, qarshi bo'lakka chiqib bo'lmaydi. Sizning tomoningizda qaysi chiziq turibdi, shunga qarang.
+y103|Ikki yo'nalishni alohida ko'ring. Mashina uzuq chiziq tomonidan kesib o'tsa, mumkin. Qaytishda esa uzluksiz tomondan bo'lsa ham, qatorga qaytishga ruxsat bor.
+y113|Uzluksiz chiziq devor degani. U turargoh joyini ajratib turibdi, kirish esa ochiq tomondan bo'ladi. Devordan o'tib kirsa bo'ladimi?
+y133|Ikkita uzluksiz chiziq katta yo'llarda chiziladi, qarshi oqimlarni qat'iy ajratish uchun. Bunday yo'lda har tomonga kamida ikkitadan bo'lak bo'ladi. Jamini hisoblang.
+y143|Yo'l chetidagi sariq rang doim to'xtash bilan bog'liq. Uzluksizi qattiqroq, uzug'i yumshoqroq. Ikki xil taqiqni eslang va mosini tanlang.
+y153|Belgi ham, sariq chiziq ham to'xtashni taqiqlayapti. Bir daqiqaga ham mumkin emas. Faqat bekati bor transport uchun istisno bor. U qaysi?
+y169|Belgi sariq chiziq bilan birga kelsa, uning kuchi chorrahagacha emas, chiziq bor joygacha. Rasmda chiziq qayerda tugashiga qarang.
+y193|Har bir yo'nalishning yo'lida qanday chiziq borligini ko'ring. Uzluksiz chiziqni kesadigan yo'nalish tushib qoladi. Kesmaydiganlarini sanang.
+y198|Zebra o'rtasida strelkalar bor. Ular mashinalar uchun emas. O'ylang, bu joydan kim o'tadi va kimga qaysi tomondan yurishni ko'rsatish kerak?
+y203|Rasmdagi har bir strelkaning yo'lida chiziq bormi, qarang. Uzluksiz chiziqni kesib burilib bo'lmaydi. Qaysi yo'l toza qoladi?
+y233|Strelkalar bir tomonga egilgan, sizni qo'shni bo'lakka chaqiryapti. Demak oldinda bo'lakka nimadir bo'ladi. Nima bo'lishi mumkin?
+y243|Bekat chizig'i oddiy chiziqqa o'xshamaydi, u sariq va siniq, ya'ni zigzag shaklida bo'ladi. Rasmdan shuni qidiring.
+y253|Reversiv bo'lakda yo'nalish almashib turadi, shuning uchun uni oddiy bitta chiziq bilan ajratib bo'lmaydi. Ikkita yonma-yon uzuq chiziqni qidiring.
+y263|Yo'lga ko'ndalang qalin oq chiziq, shu yerda to'xta, deydi. Uni qaysi belgi bilan juftlashtirish mumkin? Majburiy to'xtashni aytadigan belgini eslang.
+y273|Yo'lga ko'ndalang uchburchaklar qatori. Uning shakli bir belgiga o'xshaydi, u ham uchburchak va uchi pastga qaragan. Qaysi belgi?
+y283|Sariq chiziq haydovchining ko'zi tushadigan joyda bo'lishi kerak. U yo'l o'rtasida bo'lsa, ma'nosi yo'q. Yo'l cheti yoki bordyurni o'ylang.
+y293|Bu ogohlantiruvchi chiziq, chiziqchalari uzun, oralig'i kalta. U oldinda jiddiyroq narsa boshlanishini aytadi. Yo'l torayishi yoki uzluksiz chiziqni eslang.
+y324|Oddiydan ancha enli uzuq chiziq. U katta yo'lga qo'shilish yoki undan chiqish joyida bo'ladi. U yerda qanday maxsus bo'lak bo'ladi?
+y331|Yo'llar qo'shiladigan yoki ajraladigan joyda oq chiziqlar bilan bo'yalgan uchburchak maydon bor. U yerda yurilmaydi, u oqimlarni yo'naltiradi.
+y343|Chiziqchasi uzun, oralig'i uch barobar kalta. Bu oddiy bo'lak chizig'i emas, u, tez orada uzluksiz chiziq boshlanadi, deb ogohlantiradi.
+y353|Sariq zigzag chiziq. U yo'lovchi kutadigan joy yonida chiziladi. Bu yerda kimlar to'xtaydi, avtobus va yana kim?
+y363|Ko'ndalang uchburchaklar qatori, uchi sizga qaragan. Bu, shu yerda kutib, yo'l ber, degani. Har doim to'xtash shartmi yoki kerak bo'lgandami?
+y366|Bu bo'lak avtobuslar uchun ajratilgan va uzluksiz chiziq bilan o'ralgan. Siz mashinangizni qo'yib ketsangiz, avtobus qayerdan yuradi?
+y373|Yo'lga chizilgan strelkalar chorraha oldida uchraydi. Har bo'lakda o'z strelkasi bor. Ular sizga nimani aytyapti?
+y383|Reversiv chiziqni noto'g'ri tomondan kessangiz, ro'paradagi oqimga chiqib qolasiz. Agar chiziq sizdan o'ngda bo'lsa, siz qayoqqa qaytyapsiz?
+y393|Uzluksiz chiziq kesilmaydi, lekin bitta istisno bor. Yo'l chetini bildiradigan chiziqni o'ylang. Buzilib qolsangiz, yoqaga chiqishingiz kerak-ku.
+y413|Oq chiziqlar bilan bo'yalgan maydon, xuddi ko'rinmas orolcha. U oqimlarni ajratadi. Haqiqiy orolcha ustidan mashina yuradimi?
+y433|Ikki qator kvadratchalar yo'lni kesib o'tgan. Zebra emas, u piyodalar uchun. Ikki g'ildirakda yuradiganlarni o'ylang.
+y453|Bo'lak ustiga harf yozilgan. U avtobus so'zi bilan bog'liq. Demak bu bo'lakdan kimlar yura oladi?
+y463|Qora va oq qiya chiziqlar ko'prik ustuni yoki tunnel chetiga chiziladi. Maqsad, mashina ularga urilib ketmasin. Qaysi javob shuni aytadi?
+y473|Tik chiziqlar yo'l chetidagi to'siqqa chizilgan. Xavfli burilishlardagisi boshqacha bo'ladi, bu esa qolgan joylar uchun. Variantlarni solishtiring.
+y483|Yo'lovchi tushirish uchun to'xtash kerak, lekin har joyda emas. Sariq chiziq, bekat va belgiga qarang. Kim taqiqlangan joyda turibdi?
+y493|Bekat maydonchasi chiziq bilan ajratilgan, u yerda odamlar avtobusga chiqadi. Tirbandlikdan qochib u yerdan yursa bo'ladimi?
+y523|Yo'l chetidagi uzluksiz chiziq oddiy uzluksiz chiziqdan farq qiladi. Mashina buzilib qolsa, yoqaga chiqish kerak. Shu farqni eslang.
+y557|Yo'l chetidagi chiziq rangi va yaqindagi belgilarga qarang. Shuningdek chorraha, o'tish joyi yoki bekat yaqinmi, tekshiring.
+y560|Har uch chiziq avtobuslarga xalaqit beradimi? Sariq uzluksiz, sariq uzuq va zigzagni birma-bir o'ylang. Yo'nalishli transportga imtiyoz borligini unutmang.
+y563|Belgi va sariq chiziq hammaga taqiq qo'yadi, lekin yo'lovchi tashiydigan transport bekatda to'xtashi kerak. Kim uchun istisno qilingan?
+y573|Ikkita yonma-yon uzuq chiziq. Oddiy yo'lda bunday bo'lmaydi. Yo'nalishi almashib turadigan bo'lakni eslang.
+y583|Sariq chiziq uzuq, demak taqiq yumshoqroq. Uzluksizi to'xtashni taqiqlaydi, uzug'i esa faqat uzoq turishni. Unga mos belgi qaysi?
+y606|Chiziq qor ostida qolishi yoki o'chib ketishi mumkin, belgi esa ko'rinib turadi. Ikkalasi zid kelsa, qaysi biriga ishonasiz?
+y613|Qayrilib olish uchun chiziqni kesish kerak. U uzluksizmi? O'tish joyi, ko'prik yoki ko'rinmas burilish ham taqiqlaydi. Rasmdan qidiring.
+y623|Yo'lni kesib o'tgan ikki qator kvadratchalar. Piyodalarniki uzun zebra bo'ladi, bu esa mayda. Kim uchun ekan?
+y633|Kvadratchalar qatori yo'lni kesib o'tyapti. Zebra bilan adashtirmang. Bu yo'lkada piyoda emas, boshqa qatnashchi yuradi.
+y657|Yo'l chizig'i uzluksizmi, oldinda o'tish joyi yoki burilish bormi? Qarshi bo'lakka chiqish uchun hammasi toza bo'lishi kerak.
+y696|Bu tik chiziq yo'l chetidagi to'siqning yon tomonida. Xavfli burilishdagi to'siqqa boshqacha chiziladi. Demak bu qayerdagi to'siq?
+y701|Uzuq chiziq kesib o'tishga ruxsat beradi, lekin ustida doim yurib bo'lmaydi. Uni bosib o'tishning bitta to'g'ri sababi bor. Qaysi?
+y703|Yo'lga yirik harflar bilan yozib qo'yilgan. U oldinda shu nomdagi belgi va to'xtash chizig'i kelayotganini aytadi. Hozirning o'zida to'xtash kerakmi?
+y729|Chapga burilishda kerakli bo'lakdan chiqib, qarshi bo'lakka tushib qolmaslik kerak. Har bir chiziqni shu ko'z bilan tekshiring, to'g'risi bormi?
+y733|Savolda, taqiqlaydi, deyilgan, lekin shoshilmang. Rasmdagi chiziq uzukmi yoki uzluksizmi? Uzuq chiziq umuman biror narsani taqiqlaydimi?
+y788|Oldingizda ko'ndalang oq chiziq bor. Svetofor yoki belgi to'xtashni aytsa, qayerda to'xtaysiz, chorraha ichidami yoki undan oldinmi?
+y809|Yo'l ustida kvadrat naqshlar bor. Ular mashina sekinlashadigan do'nglikni uzoqdan ko'rsatadi. Bu nima?
+y873|To'siqdagi chiziqlar ko'zga tashlanadigan qilib chizilgan. Yo'lning eng xavfli joylarini eslang, keskin burilish, tik nishab. Shunga mosini tanlang.
+y932|To'siqqa chizilgan bu naqsh haydovchini hushyor qiladi. U oddiy to'g'ri yo'lda emas, xavfli joyda uchraydi. Qaysi javobda xavfli joylar sanalgan?
+y967|Yo'lga katta uchburchak chizilgan. U tik turgan bir belgining rasmi. Uchburchak belgini eslang, u oldinda nima borligini aytyapti?
+y982|Yo'lga raqam yozilgan. Xuddi shu raqam qizil hoshiyali dumaloq belgida ham bo'ladi. U nimani cheklaydi?
+y1005|Zebra odatda oq bo'ladi, bunisi qizil bilan birga. Demak bu yerda piyodalar alohida ehtiyotga muhtoj. Kimlar bo'lishi mumkin?
+y1006|Chorraha oldida bo'laklarga strelka chizilgan. Ular haydovchiga bo'lakni oldindan tanlashga yordam beradi. Nimani ko'rsatyapti?
+y1036|Maktab oldidagi zebra oddiysidan farq qiladi, unda oqdan tashqari yana bir yorqin rang bor. Rasmdan shuni toping.
+y1054|Har haydovchining g'ildiragi va old qismi qayerda turibdi? Chiziqdan o'tib ketgan yoki belgidan keyin to'xtagan xato qilgan. Ikkalasini ham tekshiring.
+y1058|Har mashina qaysi bo'lakda turibdi va qayoqqa ketyapti? Strelka va uzluksiz chiziq bilan solishtiring. Kim hammasiga amal qilgan?
+y1066|Uch o'lchamli zebra yo'l ustida turgan to'siqqa o'xshab ko'rinadi, soyasi bor. Baland o'tish joyidan farqi, u faqat chizilgan. Shuni toping.
+y1067|Bu yerda ikki belgi birga kerak, zebra ham hajmli ko'rinadi, ham o'zi do'nglik ustida. Rasmlardan ikkalasi borini qidiring.
+y1068|Baland o'tish joyi do'nglik ustiga qilingan, chetida ko'tarilishni ko'rsatadigan belgilar bo'ladi. Hajmli rasm bilan adashtirmang.
+y1088|To'xtash chizig'i yoki belgi oldida to'xtaganmi, tekshiring. Chiziq bo'lsa chiziq oldida, bo'lmasa belgi yoki yo'l chetida. Har ikki rasmni ko'ring.
+y1094|Yo'lga chizilgan belgining shakliga qarang, uchburchakmi yoki doirami? Qizil hoshiyali uchburchak qaysi guruhga kiradi?
+y1096|Mashina turgan bo'lakdagi strelkaga qarang. Chapga ruxsat bo'lsa, u bilan yana bitta harakat ham ruxsat etiladi. Qaysi?
+y1120|Har transport chiziqni bosyaptimi, bo'lagi to'g'rimi, alohida-alohida tekshiring. Birini topib, ikkinchisini unutib qo'ymang.
+y1122|Qayrilib olish uchun o'rtadagi chiziqni kesish kerak. Har mashina tomonidan qanday chiziq ko'rinyapti? Ikkalasini ham tekshiring.
+y1134|Oldingi mashina to'xtadi, siz ham orqasida to'xtadingiz. Lekin belgi har bir haydovchidan alohida to'xtashni so'raydi. Siz hali chiziqqa yetmagansiz.
+y1141|Taqiqlovchi ishorada chiziq oldida to'xtaladi. Mashinaning old qismi chiziqdan o'tib ketgan bo'lsa, xato. Rasmlarni solishtiring.
+y1148|Har yo'nalishning yo'lidagi chiziqni ko'ring. Uzluksiz chiziqni kesadigani tushib qoladi. Qolgan ikkitasini toping.
+y1158|Yo'l chiziqlari qayerga chizilishiga qarab bo'linadi. Biri yo'l yuzasiga yotiq, boshqasi ustun va to'siqlarga tik. Yana bormi?
+y1168|Haydovchi to'xtashi kerak bo'lgan joyni toping, chiziq yoki belgi oldi. Keyin har rasmda mashina o'sha joydan o'tib ketmaganini tekshiring.
+y1193|Diqqatni jamlaydigan chiziq yo'lga ko'ndalang, bir nechta qator bo'lib chiziladi va yaqinlashgan sari tig'izlashadi. Shuni toping.
+y21|Yo'lda odam hayoti xavf ostida qolsa, mashina kerak bo'ladi. Kim va nima maqsadda so'rasa, rad etib bo'lmaydi? Shifokorlarni o'ylang.
+y30|Yuk faqat tushib ketmasligi emas, atrofga zarar bermasligi ham kerak. Chang, shovqin va axlatni birga aytgan javobni toping.
+y41|Ichki ishlar xodimi mashinani shaxsiy ishi uchun so'ray olmaydi. Faqat vaqt juda qimmat bo'lgan paytda. Qaysi javob shunga o'xshaydi?
+y50|Velosipedchi yo'lning o'ng chetida yuradi. Lekin chapga ketishi kerak bo'lsa, chetdan burilolmaydi. Qachon chetdan chiqishi mumkin?
+y70|Trotuar kimlar uchun qurilgan? Velosiped piyodadan tez yuradi va urib ketishi mumkin. Shundan kelib chiqing.
+y90|Bitta tirkamali yuk mashinasi uzun bo'ladi, lekin burilishga sig'ishi kerak. Shatakdagi uzunlik chegarasini eslang, bunda ham o'sha son.
+y118|Zavod mashinaga qancha yuk ko'tarishini belgilab qo'ygan. Undan oshsa, tormoz va g'ildiraklar chidamaydi. Shu haqidagi variantni toping.
+y181|Avariya bo'ldi. Ketib qolish ham, mashinani surish ham mumkin emas. Uch qadam, to'xtash, ogohlantirish chirog'i va uchburchak. Hammasi bor javobni toping.
+y197|Yuk mashinadan chiqib turibdi, kunduzi chiroq unchalik ko'rinmaydi. Unda ko'zga tashlanadigan rangli narsa osiladi. Qaysi ikki rang?
+y200|Yukxonada odam tik turishi mumkin emas. Demak har kimga nima kerak? Sonini shu belgilaydi.
+y220|Tirkama silkinadi, haydovchi u yerni ko'rmaydi va aloqa ham yo'q. Yuk tirkamasida odam bo'lsa, nima bo'ladi?
+y230|Bola kichkina, oddiy kamar uning bo'yniga keladi. Unda maxsus o'rindiq bo'lsa, vaziyat o'zgaradimi?
+y240|Yo'lka chorrahadan tashqarida yo'lni kesib o'tyapti, svetofor yo'q. Mashinalar tez yuradi. Velosipedchi har safar nima qilishi kerak?
+y261|Boshqa odamga rul berish uchun ikkita narsa kerak, uning guvohnomasi va sug'urtasi. Faqat bittasini aytgan javob to'liq emas.
+y270|Bolalarni tashish eng mas'uliyatli ish. Kattalar kuzatuvi, belgi, chiroq, tezlik, hammasi kerak. Variantlarni birma-bir tekshiring.
+y290|Yuk mashinasi odam uchun emas, lekin yuk egasi yoki kuzatuvchi borishi kerak bo'ladi. Unga qanday shart bilan ruxsat berilgan? Bort balandligini o'ylang.
+y320|Oldingi o'rindiqda kamar kattalarga mo'ljallangan. Bola ma'lum yoshga yetgach, kamar unga to'g'ri keladi. Maxsus o'rindiqsiz necha yoshdan?
+y330|Orqada o'tirgan bola mahkam ushlab, oyog'ini tirashi kerak. Kichkina bola bunga ulgurmaydi. Oldingi o'rindiqdagi yosh chegarasini eslang.
+y340|Uzun yuk orqadan chiqib tursa, orqadagi mashina urilishi mumkin. Ruxsatsiz chegara bir odamning bo'yidan biroz ko'p. Oldindan esa kamroq.
+y350|Ko'priklar va simlar ostidan o'tish kerak. Shuning uchun balandlik chegarasi bor, taxminan bir qavatli uydan balandroq. Butun sonni tanlang.
+y370|Yuk ozgina chiqib tursa, muammo yo'q. Lekin old yoki orqadan bir qadamdan ko'proq chiqsa, belgilash kerak. Bir qadam taxminan qancha?
+y451|Avariyadagi mashinani olib ketish uchun yuk mashinasi kerak. Tashkilot mashinasi beriladi. Oddiy odamning shaxsiy mashinasi ham olinadimi?
+y460|Furgon yopiq quti, ichida havo va o'rindiq bo'lmasligi mumkin. Agar u odamlar uchun maxsus jihozlangan bo'lsa-chi?
+y461|Samolyotda uchishdan oldin nimani tushuntirishadi? Uzoq yo'lga chiqadigan avtobusda ham xuddi shunday. Xavf bo'lsa, qayerdan chiqiladi?
+y470|Bo'lakning eni uch metrdan biroz ko'p. Mashina unga sig'ishi kerak. Ikki yarimdan ozgina ortiq sonni qidiring.
+y500|Mashina qancha yuk ko'tarishini kim eng yaxshi biladi, haydovchimi, inspektormi yoki uni yasaganlarmi?
+y509|Balandlik chegarasini eslang, to'rt metr. Endi mashina balandligini shu bilan solishtiring, oshyaptimi?
+y520|Mashinaning o'zini eslang, oldida qaysi rangli chiroq, orqasida qaysi rang? Chiqib turgan yuk ham xuddi shunday belgilanadi.
+y530|Yukni kuzatib borayotgan odam yukxonada tik turmaydi. Unga qulay joy kerak va u bortdan baland bo'lmasligi shart. Nega, o'ylang.
+y571|Yengil avtomobilda odam himoyalangan o'tiradi. Arqon yoki temir ulagichda ham shunday. Faqat qisman ortilganda vaziyat o'zgaradi.
+y580|Sakkizdan ko'p odam, demak bu deyarli avtobus. Haydovchi ham yuk, ham avtobus toifasiga ega va tajribali bo'lishi kerak. Necha yillik tajriba?
+y596|Yukxonada har kim o'tirishi shart. Demak odamlar sonini nima belgilaydi, maydon kattaligimi yoki boshqa narsa?
+y621|Ba'zi dorilar uyqu keltiradi, reaksiyani sekinlashtiradi. Bunday haydovchi mast odamdan unchalik farq qilmaydi. Rulga o'tirsa bo'ladimi?
+y676|Maxsus o'rindiq yo'q. Oddiy kamar bola tanasiga to'g'ri kelishi uchun u yetarlicha katta bo'lishi kerak. Yosh chegarasini eslang.
+y728|Muammo gaplashishda emas, qo'lning band bo'lishida. Rul ikki qo'lda bo'lsa-chi? Quloqchin yoki karnaydan foydalanishni o'ylang.
+y750|Avariyadan keyin birinchi daqiqalar muhim. Avval to'xtaysiz, keyin boshqalarni ogohlantirasiz. Chiroq va uchburchak bor javobni qidiring.
+y765|Diqqat, gap oldinda tortayotgan yuk mashinasi haqida. U soz va haydovchisi bor. Uning kuzovida odam tashishga shatak xalaqit beradimi?
+y808|Moped ham yo'l qatnashchisi. Variantlardagi har bir harakat uning uchun mumkinmi, tekshiring. Birortasi taqiqlanganmi?
+y840|Mol podasi yo'lda. Qorong'ida haydovchi uni ko'rmay qoladi. Demak qachon haydab borish xavfsiz?
+y956|Yuk qayerdan chiqib turibdi, haydovchining ko'rishini to'syaptimi, belgilanganmi? Har rasmni shu uch savol bilan tekshiring.
+y978|Kunduzi yuk bir metrdan ko'p chiqsa, bayroqcha kerak, kam bo'lsa, shart emas. Rasmlarda haqiqatan qoida buzilganmi, shoshilmang.
+y983|Har rasmda yuk o'lchamdan chiqqanmi, chiqqan bo'lsa, belgi qo'yilganmi? Belgisiz chiqib turganlarini sanang.
+y1001|Tomga baland yuk qo'yilsa, mashina ag'darilishi mumkin. Shuning uchun balandlik chegarasi bitta katta qadamcha. Dumaloq sonni toping.
+y1004|O'rindiq juda past bo'lsa, tizza ko'tariladi, juda baland bo'lsa, odam bortdan oshib ketadi. Oddiy stulning balandligidan pastroq oraliqni toping.
+y1009|Bort odamni tushib ketishdan saqlaydi. O'tirgan odamning yelkasidan baland bo'lishi kerak. Bir metrdan ko'proq sonni qidiring.
+y1015|Tomdagi yuk uzun bo'lsa, oldni to'sadi yoki orqaga osiladi. Faqat ozgina chiqishiga ruxsat bor, yarim qadamcha.
+y1025|Kamar hammani saqlaydi, lekin ba'zi odamlarga u noqulay yoki zararli bo'lishi mumkin. Qoida istisno qilgan ikki toifani o'ylang.
+y1027|Velosiped tor va yengil. Yuk ko'p chiqib tursa, muvozanat yo'qoladi. Yengil mashina tomidagi yuk uzunligi chegarasini eslang.
+y1079|Mopedchi dubulg'a kiyadi, chiroq yoqadi, o'ng chetda yuradi. Variantlarning har biri uning majburiyatimi, tekshirib chiqing.
+y1126|Variantlardagi har bir holatni ko'z oldingizga keltiring. O'rindiq bormi, odam xavfsizmi? Birortasi ham xavfsiz bo'lmasa, xulosa aniq.
+y1155|Moped motorli, velosipeddan tezroq, lekin mototsikldan sekinroq. Yosh chegarasi ham ikkalasining orasida. O'n sakkiz emas.
+y1156|Velosipedda yo'lga chiqish uchun bola qoidalarni tushunadigan yoshda bo'lishi kerak. Mopednikidan ikki yosh kichik.
+y1157|Otni boshqarish uchun kuch va aql kerak, lekin guvohnoma kerak emas. Velosiped bilan bir xil yosh.
+y1159|Velosiped bitta odamga mo'ljallangan. Faqat kichkina bolani, uning uchun maxsus joy bo'lsa, olib yurish mumkin. Maktab yoshigacha deb eslang.
+y1167|Elektr samokat va shunga o'xshash vositalar haqida. Yo'lda yurish uchun yosh chegarasi velosipednikidek.
+y1176|Yonida maxsus yo'lka qurilgan bo'lsa, mashinalar orasida yurishga hojat bormi? Yo'lka nima uchun qurilganini o'ylang.
+y1196|Yo'lovchi derazadan chiqib ketsa, yonidan o'tgan mashina urib ketadi. Haydovchi aynan shu haqda ogohlantiradi. Shunga o'xshash variantni toping.
+y1199|Guvohnoma endi elektron bazada ham bor. Inspektorga faqat shaxsingizni tasdiqlash kerak. Qaysi hujjat shuni qila oladi?
+y1206|Puflagich nol ko'rsatmasligi mumkin, chunki asbob xatosi bor. Shuning uchun juda kichik chegara qo'yilgan. Noldan keyin bir uch besh deb eslang.
+y1207|Zarba yondan ham, olddan ham kelishi mumkin. Mashinaning qaysi o'rindig'i eshiklardan ham, old oynadan ham eng uzoq?
+y1208|Belgi sariq, ustida doira va alanga rasmi bor. U o'zi yonmaydi, lekin boshqa narsani yonishga undaydi. Bunday moddalar qanday ataladi?
+y1233|Orqadagi kichkina o'rindiq kimga mos? Bola katta bo'lsa, u og'ir va muvozanat buziladi. Maktabga chiqadigan yoshni eslang.
+y5|Tartibga soluvchi yoki svetofor kimga qarab turibdi? Ko'krak va orqa tomondagilar odatda to'xtaydi, yon tomondagilar yuradi. Endi mashinalarni ajrating.
+y15|Tartibga soluvchining yon tomonidan kelayotganlar yuradi. Lekin tramvay va avtomobilga ruxsat etilgan tomonlar farq qiladi. Kim to'g'riga keta oladi?
+y35|Avval ishorani o'qing, keyin har transport qaysi tomondan kelayotganini. Tramvay uchun qoida torroq, faqat ma'lum yo'nalishga. Kim mos keladi?
+y46|Uning qo'llari qayoqqa qaragan? Qo'l ko'tarilgan bo'lsa, hamma to'xtaydi. Yonga yozilgan bo'lsa, yon tomondagilar yuradi. Mashinalarni shunga qarab ajrating.
+y56|Tartibga soluvchining yelkasi tomondagi mashinalar to'g'riga va o'ngga yura oladi. Ko'krak va orqasi devor kabi. Rasmdagilarni shunday bo'ling.
+y66|Ishora va har birining burilish chirog'iga qarang. Ruxsat bor tomonga ketayotgan bitta transport bor. Boshqalar taqiqlangan yo'nalishga burilmoqchi.
+y75|O'ng qo'li oldinga cho'zilgan bo'lsa, chap yonidagilar hamma tomonga, ko'krak tomondagilar faqat o'ngga yuradi. Shu qoidani mashinalarga qo'llang.
+y81|Ko'k yo'nalishlarga va svetofor ishorasiga qarang. Tramvay va avtomobilning yo'li ruxsat etilgan tomonga to'g'ri keladimi? Uchinchisini ham tekshiring.
+y84|Svetoforda qizil iks va yashil pastga strelka bor. U chorrahada emas, bo'lak ustida osiladi. Bo'lakning yo'nalishi o'zgarib turadigan harakatni eslang.
+y101|Svetoforda qanday yashil yonyapti, oddiymi yoki strelkalimi? Oddiy yashil cheklov qo'ymaydi, agar belgi bo'lmasa. Shuni tekshiring.
+y104|Svetoforning qo'shimcha tarmog'iga qarang. U o'chiq bo'lsa, o'sha tomonga yurib bo'lmaydi. Qaysi tomonga strelka yonmayapti?
+y134|Tartibga soluvchining turishiga qarang. Kim uning yon tomonida, kim ko'kragi yoki orqasida? Har birining burilishini ham hisobga oling.
+y144|Ishora faqat o'ngga ruxsat berayotgan bo'lishi mumkin. Yo'l esa ikki qatnov qismli. O'ngga burilsangiz, qaysi birinchi yo'lga tushasiz?
+y365|Tramvay svetoforida asosiy ishora va qo'shimcha ishora farq qiladi. Qizil bilan yongan strelkada yurayotgan ustun emas. Tramvayga istisno bormi?
+y385|Svetofor qaysi tomonga ruxsat beryapti, avval shuni aniqlang. Keyin har mashinaning burilish chirog'iga qarab, mos kelganlarini tanlang.
+y415|Tartibga soluvchining qo'li va qaragan tomoni hal qiladi. Har transportni alohida ko'ring, qaysi tomonidan kelyapti va qayoqqa ketmoqchi?
+y455|Chapga burilishda chorraha o'rtasiga chiqib turib qolish xavfli. Tartibga soluvchi bo'lganda uning ruxsatini qayerda kutgan ma'qul?
+y465|Avtomobillar va mototsiklni bittalab ishora bilan solishtiring. Tramvay bo'lsa, uning qoidasi alohida. Hech kimni unutib qoldirmang.
+y475|Burilganda qaysi bo'lakdan chiqib, qaysi bo'lakka tushish muhim. Qarshi bo'lakka tushib qolmagan rasmni toping.
+y479|Qizil taqiqlaydi, sariq o'zgarish bo'lishini aytadi. Ikkalasi birga yonsa, keyingi rang qaysi bo'ladi? Hozir yurish mumkinmi?
+y485|Qaysi yo'nalishga strelka yonmayapti yoki tartibga soluvchi yo'l qo'ymayapti? Mashinalarning ketmoqchi bo'lgan tomoni bilan solishtiring.
+y495|Ishorani o'qing, keyin har mashina uchun, uning tomoni ruxsat etilganmi, deb so'rang. Faqat bittasi mos keladi.
+y505|Har mashina qayerda turibdi va qayoqqa burilyapti, qarang. Svetofor yoki tartibga soluvchi ruxsat bergan ikkitasini toping.
+y515|Bu yerda qo'l oldinga cho'zilgan bo'lsa, chap yon tomondagi transport uchun yo'l keng ochiladi. Avtomobil chapga keta olsa, yana nima qila oladi?
+y525|Ishoraga va harakat tomonlariga qarang. Ba'zan savol, kimdir taqiqlangandir, deb chalg'itadi. Balki hech kimga taqiq yo'qdir?
+y535|O'ngga burilganda yo'l chetiga yaqin, kichik yoy bilan buriladi. Keng aylanib, qo'shni bo'lakka chiqib ketgan rasmni chiqarib tashlang.
+y545|O'ngga ruxsat bor, lekin ikki yo'l ko'rsatilgan. Biri yaqin, biri uzoqda. Ishora qaysi kesishmaga tegishli?
+y585|Svetoforda qaysi strelka yonganini ko'ring. Keyin har transportning burilishini solishtiring. Mos kelmagani kutadi.
+y595|Yorug' rang ustida qora strelka konturi bor. Bu hali ruxsat emas, u keyingi yashil haqida oldindan aytib qo'yadi. Nima haqida?
+y601|Yo'lda har kim ham qo'l ko'tarib to'xtata olmaydi. Uni uzoqdan tanish uchun forma, tayoqcha, belgi kerak. Variantlarni tekshiring.
+y616|Hushtakning o'zi, to'xta yoki yur, demaydi. Uni eshitgan haydovchi nima qiladi, qayoqqa qaraydi?
+y655|Bu svetofor bo'lak ustiga osilgan. U butun yo'lga gapirmaydi. Qizil yonsa, kimga tegishli, o'ylang.
+y665|To'rtta oq chiroqli, T harfiga o'xshash svetofor. Oddiy mashinalar unga qaramaydi. U kimlar uchun qo'yilgan?
+y707|Yashil hali yonyapti, demak yurish mumkin. Lekin u miltillayapti, bu nimanidir oldindan aytadi. Keyin qaysi rang keladi?
+y735|Svetofor ishlaganda chorrahada kim birinchi ekanini kim hal qiladi? Demak qaysi belgilar vaqtincha kuchini yo'qotadi, romb va uchburchaklarni o'ylang.
+y801|Tartibga soluvchi yoki svetofor kimga yo'l ochdi, qarang. Har mashinaning tomoni va burilishini solishtiring. Ikkitasi mos keladi.
+y821|Sariq odatda to'xta degani. Lekin siz chiziqqa juda yaqin bo'lsangiz va keskin tormoz bersangiz, orqadagi uriladi. Qoida bu holatda nima deydi?
+y833|Sariq miltillayapti, demak svetofor navbat bermayapti. Bu joy tartibga solinmagan va xavfli. Variantlarning har biri shunga mosmi, tekshiring.
+y912|Ishora bo'yicha to'g'riga va o'ngga mumkin bo'lsa, kim qayoqqa burilyapti, qarang. Mototsikl va avtomobilni alohida ko'ring.
+y913|Yongan yashil strelkalarni sanang. Yonmagan tomon taqiqlangan. Shu svetoforda qaysi tomonlar yonyapti?
+y916|Faqat sariq miltillab turibdi. U navbatni belgilamaydi, faqat ogohlantiradi. Demak chorraha endi qanday chorraha hisoblanadi?
+y937|Yashil yonsa ham, qayrilib olayotgan hammani o'tkazadi. Tramvay yo'li sizning yo'lingizni kesib o'tyaptimi? U relsdan chiqolmaydi.
+y944|Har transport yo'nalishini ishora bilan solishtiring. Faqat bittasi ruxsat etilmagan tomonga ketmoqchi. Kattasiga e'tibor bering.
+y966|Belgi doim turibdi, svetofor esa hozirgi vaziyatni boshqaradi. Ikkalasi har xil gapirsa, kim kuchliroq?
+y1028|Rasmdagi harflarni birma-bir ishora bilan solishtiring. Taqiqlangan tomonlarni chiqarib tashlang, bittasi qoladi.
+y1030|Diqqat, mayoqchaning rangi va sirena bormi, shuni ko'ring. Har mayoqcha qizil chiroqdan o'tish huquqini bermaydi.
+y1056|Svetoforda yashil bormi, umuman bitta ham strelka yonyaptimi? Hech qayerga ruxsat bo'lmasa, javob oddiy.
+y1061|Tramvay svetoforida pastki chiroq yurishga ruxsat beradi. U yonmasa, yuqoridagilar yonsa ham foydasi yo'q. Pastkisiga qarang.
+y1081|Ishora chapga ruxsat berayotgan bo'lsa ham, belgi yoki chiziq qayrilishni taqiqlashi mumkin. Qo'shimcha belgini qidiring.
+y1097|Bo'lak strelkasi, belgi va svetoforni birga o'qing. Taqiqlangan burilishlarni bittalab chiqarib tashlang, ikkitasi qoladi.
+y1104|Har ikki mashinaga qaysi ishora yonyapti? Burilish tomoniga strelka yonmagan bo'lsa, u kutadi. Ikkalasini ham alohida tekshiring.
+y1135|Qizil yonib turgan bo'lsa ham, qo'shimcha strelka bitta tomonni ochishi mumkin. Qaysi tomonga yonyapti?
+y1144|Har mashinaning yo'nalishi, bo'lagi va svetoforini solishtiring. Xato topolmasangiz, balki xato yo'qdir.
+y1145|Asosiy yashil ustida qora strelka konturi chizilgan. U asosiy chiroq hamma tomonga emasligini bildiradi. Qolgan tomon uchun nima bor?
+y1150|Kim ishora bergan tomonga ketyapti? Har transportni alohida tekshiring, faqat bittasiga yo'l ochiq.
+y1164|Ikki yo'nalishni ham svetofor va belgilar bilan solishtiring. Ikkalasida ham taqiq topilmasa, ikkilanmang.
+y1172|Qizil rang miltillasa ham, qizilligicha qoladi. Temir yo'l kesishmasini eslang, u yerda miltillagan qizil nimani anglatadi?
+y1200|O'ngga burilish uchun ham ruxsat kerak. Qizil yonsa va o'ngga strelka bo'lmasa, nima qilinadi? Ikkala mashinani tekshiring.
+y1219|Tartibga soluvchi yoki svetofor bu mashinaga qaysi tomonni ochgan? Bo'lak strelkasi ham tanlovni toraytiradi. Bittasi qoladi.
+y1224|Qo'l yuqoriga ko'tarilganmi? Bu ishora hammaga bir xil gapiradi, qaysi tomondan kelayotgani muhim emas.

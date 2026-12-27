@@ -1,6 +1,6 @@
 # bash dep.sh <sha> <versiya>
 R=https://raw.githubusercontent.com/shohjahoneshqobilov167-cell/pravago/$1
-for f in konus_ai.py p52.py sign_texts.txt; do curl -sf -o $f $R/tools/$f || echo FAIL $f; done
+for f in ${3:-}; do curl -sf -o $f $R/tools/$f || echo FAIL $f; done
 for f in app.js app.html; do curl -sf -o site/$f $R/$f || echo FAIL $f; done
 sed -i "s#\(WEBAPP_URL=.*app.html?v=\)[0-9]*#\1$2#" .env
 python3.10 p52.py

@@ -1,0 +1,204 @@
+y11|Mayoqchaning rangiga qarang. Ko'k mayoqcha sirena bilan ustunlik beradi. Zarg'aldoq rang esa faqat, ehtiyot bo'ling, deydi. Shu farqni eslang.
+y40|Qorong'ida orqa chiroqsiz mashinani o'ylab ko'ring, orqadan kelayotgan sizni qachon ko'radi? Sekin yurish ham bu xavfni yo'qotmaydi.
+y69|Qattiq ulagich temir bo'ladi, cho'zilmaydi, shuning uchun mashinalar yaqinroq turadi. Taxminan bitta yengil avtomobil uzunligicha deb eslang.
+y71|Shatakka olingan mashinada kim o'tirishi mumkin, uning turiga qarab hal bo'ladi. Yengil avtomobil va avtobus bir xil emas. Qaysi birida ruxsat bor, eslang.
+y91|Ko'k mayoqcha yonyapti, sirena ham bor, demak shoshilinch xizmat. Bunday mashina yaqinlashganda hamma haydovchi bir xil ish qiladi.
+y96|Haydovchisi yo'q mashina o'zi rulni bura olmaydi. Demak ulagichning o'zi uni oldingi mashina izidan olib yurishi kerak. Qaysi ulagich shunga yaraydi?
+y109|Ulangan ikki mashina uzun bo'lib ketsa, burilishda xalaqit beradi. Shuning uchun chegara bor. Avtopoyezdlar uchun ham aynan shu uzunlik olinadi.
+y139|Shatakda muvozanat muhim. Ikki g'ildirakli transport shatakda ag'darilib ketadi, kajavasi bo'lsa, tik turadi. Shundan xulosa qiling.
+y151|Qisman ortilganda orqadagi mashinaning bir tomoni ko'tarilgan bo'ladi, u yerda o'tirish xavfli. Unda yo'lovchilar qaysi mashinada bo'lgani ma'qul?
+y166|Yo'l yoritilgan, uzoqni yoritsangiz, boshqalarning ko'zi qamashadi. Faqat gabarit esa kamlik qiladi. O'rtachasini tanlang.
+y168|Shatakdagi mashina boshqalarga, menda muammo bor, deb bildirib turishi kerak. Buning uchun maxsus miltillovchi ishora bor. U buzilgan bo'lsa, orqaga nima qo'yiladi?
+y176|Yo'lda chiroq yo'q, demak yo'lni o'zingiz yoritasiz. Gabarit chirog'i yo'lni yoritmaydi, faqat sizni ko'rsatadi. Qaysi faralar yo'lni ko'rsatadi, eslang.
+y179|Orqadagi shatakka olingan mashina yukxonasida odam bo'lsa, xavf katta. Oldindagi mashina esa haydovchi nazoratida. Shu farqqa qarang.
+y188|Shatakdagi mashina oddiy mashina emas, u boshqalarni ogohlantirib turishi kerak. To'rtta burilish chirog'i birga miltillaydigan ishorani eslang.
+y201|Ko'k mayoqchali mashina ro'parangizdan kelyapti. Uning yo'lini to'smaslik kerak, lekin siz o'z yo'lingizda ham ketaverasiz. Chetroqdan yurish yetarlimi, o'ylang.
+y206|Qorong'ida chiroqsiz turgan mashina juda xavfli. Eng yaxshisi, uni yo'ldan butunlay olib tashlash. Iloji bo'lmasa, boshqalarga ko'rinadigan qilib belgilash kerak.
+y209|Orqa tuman chirog'i juda yorqin, oddiy havoda orqadagining ko'zini oladi. Shuning uchun u faqat bir xil sharoitda yoqiladi. Qaysi sharoitda yo'l ko'rinmaydi?
+y216|Ko'zingiz qamashib, hech narsa ko'rmayapsiz. Rulni burish xavfli, keskin tormoz ham. Avval boshqalarni ogohlantiring, keyin bo'lakni o'zgartirmay sekinlang.
+y218|Tunnel yoritilgan bo'lsa ham, u yopiq joy. Boshqalar sizni aniq ko'rishi kerak. Gabarit chirog'i yetarlimi yoki farani yoqish kerakmi?
+y229|Rul ishlamasa, orqadagi mashinani boshqarib bo'lmaydi. Demak uning old g'ildiraklari yerda turmasligi kerak. Shunga mos usulni toping.
+y246|Tumanga qarshi old faralar faqat tuman uchun emas. Ular qorong'i yo'lda ham, ba'zan kunduzi ham ishlatiladi. Variantlarni birma-bir tekshiring.
+y251|Muzda egiluvchan arqon bilan tortilsa, orqadagi mashina sirpanib, oldingiga urilishi mumkin. Temir ulagich esa oradagi masofani ushlab turadi.
+y266|Uzoqni yorituvchi chiroq ro'paradagining ko'zini oladi. Uni oldindan almashtirish kerak, yaqinlashganda kech bo'ladi. U sizga miltillatsa, masofa kattaroq bo'lsa ham almashtirasiz.
+y279|Yengil avtomobilda va yuk mashinasining kabinasida odam himoyalangan o'tiradi. Avtobus yoki yukxonada esa boshqacha. Shu farqni izlang.
+y286|Projektor chirog'i juda kuchli. Shaharda va ro'parada mashina bo'lsa, u ko'zni qamashtiradi. Demak ikkala xavf ham yo'q joyni tanlang.
+y291|Avval mayoqchalarning rangiga va sirenasiga qarang. Shoshilinch xizmat ustun, u yerda oddiy qoidalar ikkinchi o'ringa tushadi. Kim kutishi kerak?
+y306|Shatakda yurganda ikkita mashina bitta bo'lib ketadi, tormoz yo'li uzayadi. Shuning uchun tezlik odatdagidan ancha past. Shahar tezligidan ham sekinroq deb eslang.
+y351|Piyoda ham yo'l harakati qatnashchisi. Sirena chalib kelayotgan mashina tez yuradi. Yo'lga chiqish yoki kutish, qaysi biri xavfsiz?
+y441|Mayoqchali mashinaga yo'l berish kerak, lekin har doim to'xtash shart emas. Siz ro'paradan kelyapsiz. Unga xalaqit bermay ketaversangiz bo'ladimi?
+y549|Egiluvchan ulagich, ya'ni arqon, qattiq ulagichdan uzunroq bo'ladi. Juda kalta bo'lsa, tormozda uriladi, juda uzun bo'lsa, siltanadi. Qattig'i to'rt metrgacha edi.
+y559|Arqon bilan shatakka olganda orqadagi mashina o'zi tormoz beradi. Yo'l sirpanchiq bo'lsa, tormoz ushlamaydi. Shu ikki narsani birlashtiring.
+y569|Oddiy mototsikl shatakda muvozanatini yo'qotadi. Yon kajavasi bo'lsa, u uchta g'ildirakda turadi. Shundan javobni toping.
+y587|Arqon uzoqdan ko'rinmaydi, birov orasidan o'tib ketishi mumkin. Shuning uchun unga ko'zga tashlanadigan, chiroqda yaltiraydigan narsa osiladi. Ranglari yo'l to'siqlaridagidek.
+y589|Orqadagi mashina tormoz bera olmaydi, demak uni faqat oldingi mashina to'xtatadi. Shuning uchun oldingisi ancha og'ir bo'lishi va arqon ishlatilmasligi kerak.
+y598|Avtobusda bolalar bor, bu doim alohida e'tibor. Quyosh chiqib turganmi yoki yo'qmi, avtobus boshqalarga yaxshi ko'rinishi kerak. Istisno bormi?
+y608|Tunnel kunduzi ham yopiq va xira joy. Chiroq faqat ko'rish uchun emas, ko'rinish uchun ham kerak. Faqat gabarit yetarli emas.
+y639|Avtopoyezd tomidagi uchta chiroq u uzun ekanini bildiradi. Yurganda kerak, tunda to'xtab turganda ham boshqalar bilishi kerak. Eng to'liq variantni tanlang.
+y660|Moped ikki g'ildirakli va juda yengil. Shatakda muvozanat ushlash qiyin. Kajavasiz mototsikl haqidagi qoidani eslang.
+y666|Orqa tuman chirog'i juda yorqin. Yaxshi havoda yoqilsa, orqadagi haydovchiga xalaqit beradi. Qoida shuning uchun bitta sharoitni aytadi.
+y667|Sirena eshitilsa, shoshilinch xizmatga yo'l ochish kerak. Zarur bo'lsa, chetga chiqib to'xtaysiz. Qaysi chetga, o'ylab ko'ring, u doim yuradigan tomoningizda.
+y704|Arqon bilan tortilgan mashina o'z tormoziga ishonadi. Yo'l qanday bo'lsa, tormoz yordam bermaydi? Shu holatni toping.
+y719|Qattiq ulagich temir, cho'zilmaydi, shuning uchun masofa kalta bo'ladi. Arqonniki to'rtdan boshlanadi, qattig'iniki esa shundan oshmaydi.
+y725|Old va orqa tuman chiroqlari birga kerak bo'ladigan bitta vaziyat bor. Tuman, kuchli yomg'ir, qor, bularni birlashtiradigan so'zni toping.
+y746|Kunduzi ham chiroq kerak bo'ladigan hollar ko'p, masalan bolalar tashiganda, shatakka olganda, tunnelda. Variantlarning har birini shu ro'yxatga solishtiring.
+y751|Shahar ko'chasi yoritilgan. Uzoqni yoritsangiz, ro'paradagini qiynaysiz, gabarit esa kamlik qiladi. O'rtadagisi qaysi?
+y753|Faralar va orqa chiroq ishlamasa, siz ko'rmaysiz va sizni ham ko'rishmaydi. Bu qachon xavfli, qorong'idami, yomon ko'rinishdami yoki ikkalasidami?
+y764|Tumanda kunduzgi chiroq xira ko'rinadi va orqa chiroqlarni yoqmaydi. Uch yuz metrdan kam ko'rinsa, boshqalar sizni vaqtida ko'ra oladimi?
+y779|Miltillovchi ishora ishlamayapti, lekin orqadagilarni baribir ogohlantirish kerak. Avariyada yo'lga qo'yiladigan qizil uchburchakni eslang.
+y786|Diqqat, gap oldinda tortayotgan yengil avtomobil haqida. U soz, haydovchisi ham bor. Uning salonida odam o'tirishiga nima xalaqit beradi?
+y792|Orqadagi mashinaning tormozi yo'q, siz uni ham to'xtatasiz. Buning uchun siz undan kamida ikki barobar og'ir bo'lishingiz kerak. Bu yerda shart bajarilyaptimi?
+y850|Avtobusda odam ko'p bo'ladi, shatakda esa xavf katta. Yengil avtomobil haqidagi ruxsat avtobusga ham tegishlimi, eslang.
+y860|Qorong'i, yoritilmagan yo'lda qancha yaxshi ko'rsangiz, shuncha xavfsiz. Tuman faralari yo'l chetini ham yoritadi. Boshqa faralar bilan birga yoqish zararlimi?
+y892|Old tuman faralari yo'lning yaqin va chet qismini yoritadi, oddiy faralar esa uzoqni. Qorong'i yo'lda ular bir-birini to'ldiradi.
+y908|Arqonning kamchiligi bor, u faqat tortadi, to'xtata olmaydi. Bu kamchilik qanday yo'lda xavfga aylanadi?
+y949|Avtobus shatakda, tormozi va ruli to'liq ishlamasligi mumkin. Ichida odamlar bo'lsa, nima bo'ladi? Yengil avtomobil bilan adashtirmang.
+y963|Arqon uzun, uni bitta joyidan belgilasa, yarmi ko'rinmay qoladi. Shuning uchun bitta bayroqcha yetmaydi. Eng kami nechta, o'ylang.
+y998|Chiroqlar yo'q, demak qorong'ida ham, tumanda ham siz ko'rinmaysiz. Variantlardagi har bir holatni shu ko'z bilan tekshiring.
+y1020|Ikki mashina ulanganda uzun avtopoyezdga o'xshab qoladi. Uzunlik chegarasi ham avtopoyezdlarnikidek. Dumaloq sonni eslang.
+y1087|Ko'k mayoqcha ko'zga, sirena quloqqa signal beradi. Bittasi bilan ustunlik bo'lmaydi, chunki boshqalar sezmay qolishi mumkin. Shundan xulosa chiqaring.
+y3|Tibbiyot qutichasi va o't o'chirgich qaysi mashinalarda kerak, o'ylab ko'ring. Yengil, yuk, avtobus, har birida odam bor va yong'in bo'lishi mumkin.
+y20|Variantlarni birma-bir o'qing va o'zingizga savol bering, shunday nosoz mashinada yurish xavfsizmi? Bittasi ham xavfsiz bo'lmasa, javob ravshan.
+y60|M ikki va M uch, bular avtobuslar. Ichida odam ko'p, shuning uchun shina talabi eng qattiq. Yengil avtomobilnikidan kattaroq sonni izlang.
+y80|Yamalgan shinalar haqida gap bor. Birinchi sinf ta'mir sifatli hisoblanadi, uni oldingi o'qqa ham qo'yish mumkin. Ikkinchisini esa yo'q. Variantlarda shuni toping.
+y100|Har bir holatni alohida tasavvur qiling. Shunday mashina bilan yo'lga chiqsangiz, kimdir zarar ko'rishi mumkinmi? Hammasiga ha desangiz, javob tayyor.
+y120|Lyuft bu rulning bekor aylanishi. Yengil mashinada eng kichik, avtobusda kattaroq, og'ir yuk mashinasida eng katta ruxsat beriladi. N harfi yuk mashinasi.
+y130|Tuman faralari mashinaning ikki chetiga simmetrik qo'yiladi. Bitta bo'lsa, moped deb o'ylashadi, ko'p bo'lsa, ko'zni qamashtiradi.
+y137|Bir o'qdagi ikki g'ildirak yo'lni bir xil ushlashi kerak. Naqshi har xil bo'lsa, tormozda mashina bir tomonga tortadi. Shunday bo'lishi kerakmi?
+y150|Bu qo'l tormozi haqida. M toifa yengil avtomobil va avtobus. Yuk mashinasida talab boshqa, u yerda o'ttiz birdan boshlanadi, yengilda esa kamroq.
+y160|Variantlarning har biriga qarang, birortasi zararsizmi? Texnik nosozlik kichik ko'rinsa ham, tezlikda katta xavfga aylanadi.
+y170|M bir, bu yengil avtomobil. Shina naqshi suvni chiqarib tashlaydi, u juda yupqa bo'lsa, mashina suvda suzadi. Avtobusda ikki, mototsiklda nol butun sakkiz, bunisi orada.
+y180|N ikki va N uch katta yuk mashinalari. Ularda naqsh kamida bir millimetr bo'lishi kerak. Variantlardagi sonni shu bilan solishtiring, yetadimi?
+y190|Mototsikl yengil, shuning uchun unga talab eng kichik. Bir millimetrdan ham kamroq sonni qidiring.
+y210|Ikki g'ildirak orasida tosh qolib ketsa, tezlikda otilib chiqib, orqadagi mashinaga tegadi yoki shinani teshadi. Shunday yurish mumkinmi?
+y250|Yonilg'i oqyapti, bu yong'in xavfi. Avval joyida tuzatishga urinasiz. Bo'lmasa, juda ehtiyot bo'lib ustaxonaga borasiz. Shu ikki qadamli javobni toping.
+y260|Eski mashinaning farasi endi ishlab chiqarilmasa, nima qilasiz? Qoida bunday mashinaga boshqasinikini qo'yishga yon bosgan. Qolgan variantlarda esa xavf bor.
+y280|Orqa ko'zgusiz mashinada bo'lak almashtirib ko'ring, orqada kim borligini bilmaysiz. Zavod ko'zguni bekorga qo'ymagan.
+y309|Bu og'ir yuk mashinalari va tirkamalar. Talab avtobus va yengil mashinadan kichikroq, lekin mototsiklnikidan kattaroq. Dumaloq sonni toping.
+y430|Rul ishlamasa, mashina qayoqqa borishini siz emas, yo'l hal qiladi. Sekin yurish ham yordam bermaydi. Faqat shatak yoki evakuator qoladi.
+y450|Tormoz yomon ishlayapti. O'zingiz haydab borsangiz, to'xtay olmaysiz. Avval joyida tuzatish, bo'lmasa, mashinani boshqa kuch bilan olib borish kerak.
+y510|Bu havo tormozi haqida. O'ttiz daqiqada bosim juda oz tushishi mumkin. Nol butun yuzdan besh, ya'ni juda kichik son deb eslang.
+y540|Har variantda bitta nosozlik bor. O'zingizga savol bering, shunday mashinaga oilangizni o'tqazasizmi? Hammasiga yo'q desangiz, javob ma'lum.
+y550|Diqqat, savol harakatni davom ettirish haqida. Hatto ustaxonaga ham borib bo'lmaydigan nosozlikni qidiring. Yomg'irda oldingizni ko'rmasangiz, yura olasizmi?
+y590|Mashina yo'lga chiqishi uchun nafaqat soz, balki tekshirilgan bo'lishi kerak. Belgilangan ko'rikdan o'tmagan mashina haqida o'ylang.
+y600|M ikki, M uch, bu odam tashiydigan avtobuslar. Shuning uchun naqsh eng chuqur bo'lishi kerak. Yengilnikidan katta, dumaloq son.
+y620|Birinchi toifada ta'mirlangan shina sifatli hisoblanadi va yengil avtomobilning oldiga ham mumkin. Ikkinchi toifa esa oldinga qo'yilmaydi. Shunga mosini tanlang.
+y630|Bitta o'qning chap va o'ng g'ildiragi egizakdek bir xil bo'lishi kerak. Aks holda tormozda mashina yonga ketadi.
+y640|Ikkinchi daraja ta'mir zaifroq. Shina yorilsa, oldingi g'ildirakda xavfliroq, chunki u rulni boshqaradi. Demak qaysi o'qqa qo'ysa bo'ladi?
+y670|Gaz balloni xavfli narsa, shuning uchun uning hujjati va ustidagi yozuvi mos bo'lishi, tekshiruv sanalari turishi kerak. Hammasi joyida bo'lgan variantni toping.
+y690|Taksi va tashkilot mashinalarida yurgan yo'lni nazorat qilish kerak, shuning uchun spidometr tamg'alanadi. Kimga bu nazorat shart emas?
+y700|Tirkama mashinadan uzilib ketsa, u boshqarib bo'lmaydigan snaryadga aylanadi. Shunga olib keladigan nosozlikni toping.
+y712|Oldinda oq yoki sariq chiroq odatiy hol. Orqada oq, oldinda qizil bo'lsa esa boshqalar adashadi. Zararsiz variantni tanlang.
+y737|M uch katta avtobus. Rul bo'shlig'i yengil mashinanikidan kattaroq, og'ir yuk mashinanikidan kichikroq bo'ladi. O'rtadagi son.
+y738|Variantlardan qaysi biri boshqalarni xavfdan ogohlantirish imkonini yo'qotadi? Oldingizga bola chiqib qoldi deb tasavvur qiling, nima kerak bo'ladi?
+y741|Yengil avtomobilda tibbiyot qutichasi, o't o'chirgich, uchburchak bo'lishi shart. G'ildirak tagiga qo'yiladigan tirgak esa kimga kerak, og'ir mashinalargami?
+y748|Charchagan odamni ko'z oldingizga keltiring. Ko'zi yumiladi, fikri chalg'iydi, reaksiyasi sekinlashadi. Shunga o'xshash variantni toping.
+y755|O't o'chirgich salonli mashinalarda turadi. Ikki g'ildirakli transportda uni qayerga qo'yasiz? Shundan kelib chiqing.
+y777|Orqa oynani parda to'ssa, orqani qanday ko'rasiz? Yon ko'zgular yordam beradi. Bitta ko'zgu yetarlimi yoki ikkalasi kerakmi?
+y815|N toifa yuk mashinalari. Bo'sh holatda qo'l tormozi yengil avtomobilnikidan kuchliroq ushlashi kerak. Yengilniki yigirma besh edi, bunisi undan kattaroq.
+y875|Katta avtobus ruli haqida. Yengil mashinada eng kam, og'ir yuk mashinasida yigirma besh, avtobus ikkalasining o'rtasida.
+y881|M ikki, bu kichik avtobus. Rul bo'shlig'i chegarasi katta avtobusniki bilan bir xil. Og'ir yuk mashinasinikidan kamroq.
+y914|N bir, bu yengil yuk mashinasi. Uning chegarasi avtobuslarniki bilan bir xil, og'ir yuk mashinalarinikidan kichik.
+y953|M harfi odam tashiydigan mashinalar, N yuk, O tirkama, L mototransport. G'ildiraklar soniga ham e'tibor bering.
+y974|G'ildirak tirgagi og'ir mashinalar va avtobuslarga shart. Bu yerda esa kichik yuk mashinasi. Qolgan jihozlar hammaga kerak.
+y1110|Rasmdagi mashina nima tashiydi, odammi yoki yukmi? M odam uchun. Sakkiztadan ortiq o'rin bo'lsa, ikki yoki uch, kam bo'lsa, bir.
+y1111|Bu xavfli yuk belgisi. Rangiga va pastidagi raqamiga qarang. Beshinchi sinfning ikkinchi turi, kislorod chiqaradigan organik moddalar.
+y1223|Toifalarni eslang, M odam tashiydigan, N yuk, O tirkama. L esa ikki va uch g'ildirakli kichik transport.
+y1234|Tormoz yo'li uzun bo'lsa, mashina yonga tortsa yoki qiyalikda turmasa, bu yaxshi tormozmi? Har variantni shunday tekshiring.
+y1235|Bu juda eski mashinalar haqida. Ularning tormozi zaifroq, shuning uchun qoida biroz uzunroq tormoz yo'liga rozi bo'lgan. Variantlarni shu ko'z bilan solishtiring.
+y47|Aholi punktidan chiqdingiz, yo'l ochiq. Yengil avtomobil uchun chegara dumaloq uch xonali son. Tirkama ulasangiz, yigirma kam bo'ladi.
+y57|Belgi yo'l turini bildiradi, lekin siz tirkama bilan ketyapsiz. Tirkama tormoz yo'lini uzaytiradi, shuning uchun yengil mashinanikidan yigirma kam.
+y87|Uch yarim tonnagacha bo'lgan yuk mashinasi yengil avtomobil bilan bir xil qoidada yuradi. Belgi ko'rsatgan yo'lda yengil mashinaga qancha mumkin?
+y89|Bu yerda fizika ishlaydi. Tormoz yo'li tezlikning kvadratiga bog'liq. Tezlik ikki barobar bo'lsa, ikkini ikkiga ko'paytiring.
+y217|To'xtash yo'li ikki qismdan iborat, siz o'ylab turgan vaqtda bosilgan yo'l va tormoz yo'li. Demak u qaysi paytdan boshlab o'lchanadi?
+y257|Quvib o'tishdan oldin oldinga, orqaga va qaytib kirishga joy borligiga qaraysiz. Bittasini unutsangiz, xavf bo'ladi. Variantlarni shunday tekshiring.
+y267|Shahar tashqarisida yengil avtomobilga yuz mumkin. Tirkama ulansa, mashina og'irlashadi va chayqaladi, shuning uchun yigirma olib tashlang.
+y278|Chegaradan oshirish kimgadir ruxsat etilganmi? Quvib o'tishda ham, bo'sh yo'lda ham chegara bitta. Variantlarni birma-bir ko'ring.
+y317|Tezlik faqat belgiga bog'liq emas. Yo'lning holati, ob-havo, mashinalar soni va o'zingizning ahvolingiz ham muhim. Eng to'liq javobni tanlang.
+y335|Belgidagi son hammaga ham mumkin degani emas. Tirkamali va yuk mashinasining o'z chegarasi bor, u kichikroq. Kimniki belgidagidan past emas?
+y348|Har mashinaning chegarasini eslang, yuk mashinasiga ham, yengilga ham. Sakson ulardan birortasining chegarasidan oshadimi? Yo'l belgisiga ham qarang.
+y349|Tormoz yo'li bilan to'xtash yo'lini adashtirmang. Birida o'ylash vaqti ham bor. Bunisi esa aynan oyoq tepkini bosgandan boshlanadi.
+y358|Taniqlik belgisi bor mashina o'z tezligidan oshirolmaydi, hatto yo'l belgisi ko'proq ruxsat bersa ham. Rasmdagi ikki sonning kichigiga qarang.
+y367|Mototsiklning chegarasi yengil avtomobilnikidan past, chunki u himoyasizroq. Avtobus va tirkamalilar bilan bir qatorda turadi.
+y377|Shaharlararo avtobus tezroq yura oladi, oddiy avtobusga esa kamroq ruxsat bor. Belgi yo'l turini ko'rsatyapti. Mototsikl bilan bir xil son.
+y431|Yukxonada odamlar ketyapti, kamar ham, o'rindiq ham qulay emas. Shuning uchun chegara juda past, shahar tezligi bilan teng.
+y459|Burilish kutilganidan keskin ekan. Rulni ko'proq burish yoki gaz bosish mashinani yo'ldan chiqaradi. Eng birinchi nima qilish kerak?
+y507|Uch yarim tonnadan og'ir yuk mashinasi sekin to'xtaydi. Belgi tez yo'lni bildirsa ham, unga yengil mashinanikidan pastroq chegara qo'yilgan.
+y556|Oddiy avtobusga sakson mumkin. Shaharlararo avtobus esa uzoq yo'lga moslangan, uning chegarasi biroz kattaroq. Demak javob qanday?
+y568|Shaharlararo avtobus oddiy avtobusdan tezroq, yengil avtomobildan sekinroq. Sakson va yuzning o'rtasini toping.
+y586|Bunday katta yuk uchun umumiy son yo'q, har safar yo'l va yuk alohida ko'rib chiqiladi. Tezlikni kim belgilab beradi, o'ylang.
+y626|Mashina orqasidagi dumaloq raqamli belgi bezak emas. U aynan shu mashinaning o'z chegarasi. Haydovchi unga qanday qarashi kerak?
+y637|Zavod mashinani sinab, undan tezrog'i xavfli, deb yozib qo'ygan. Yo'l bo'sh bo'lsa ham, texnika imkoniyati o'zgarmaydi.
+y649|Reaksiya bu miya ishlagan vaqt. Siz xavfni ko'rdingiz, tushundingiz va oyog'ingiz harakatga keldi. Qayerdan boshlanib, qayerda tugaydi?
+y658|Sababsiz juda sekin yurish ham, keskin tormoz berish ham boshqalarga xavf. Variantlardagi har ikki harakatga shu ko'z bilan qarang.
+y686|Arqon bilan tortib ketyapsiz, orqadagi mashina siltanishi mumkin. Qattiq ulagichda ham shu chegara. Shahar tezligidan ham pastroq.
+y736|Hisoblaymiz. Soatdagi kilometrni sekunddagi metrga aylantirish uchun uch butun oltidan oltiga bo'lasiz. Bir yuz sakkizni bo'lib ko'ring.
+y739|Formula bitta, tezlikni uch butun oltidan oltiga bo'lasiz. Yetmish ikki oson bo'linadi, dumaloq son chiqadi.
+y868|Tirkamali yuk mashinasi eng og'ir va eng uzuni. Uning chegarasi yengil avtomobilnikidan ham, yolg'iz yuk mashinasinikidan ham past.
+y882|Turar joy dahasida bolalar o'ynaydi, odamlar yo'lda yuradi. Tezlik velosipednikidek bo'lishi kerak. Juda kichik sonni tanlang.
+y883|Qorong'ida yo'l qancha ko'rinsa, shuncha masofada to'xtay olishingiz kerak. Demak tezlikni nima hal qiladi?
+y930|Hovlilar orasida ketyapsiz, istalgan payt bola chiqib qolishi mumkin. Maktab yonidagi tezlikdan ham pastroq bo'ladi.
+y1010|Maktab atrofida bolalar to'satdan yo'lga chiqadi. Shahar tezligining yarmi deb eslang. Turar joy dahasinikidan esa biroz ko'proq.
+y1151|Rasmdagi belgi va chiziqlarni har bir yo'nalish bilan solishtiring. Belgi yoki uzluksiz chiziq taqiqlagan yo'nalishni chiqarib tashlang. Qolganlari mumkin.
+y1162|Siz sekin va uzun mashinadasiz, orqadagilar quvib o'tmoqchi. Ular oldingizga qayta kirib olishi uchun nima qoldirishingiz kerak?
+y77|Quvib o'tish xavfli bo'ladigan joylarni eslang, piyodalar o'tish joyi, ko'prik, tunnel, burilish. Variantlarda ulardan birortasi xavfsizmi?
+y97|Oldinga qancha masofa ko'rinayotganiga, belgi va chiziqqa qarang. Ro'paradan kelayotganni ko'rmasangiz, qarshi bo'lakka chiqish mumkinmi?
+y127|O'zib o'tish bilan quvib o'tish har xil narsa. Qarshi bo'lakka chiqmasdan, o'z bo'lagingizda oldinga o'tsangiz, bu o'zib o'tish. Bunga to'siq bormi?
+y147|Quvib o'tishning siri bitta, mashina qarshi bo'lakka chiqib, keyin qaytadi. Yonma-yon bo'laklarda oldinga ketish esa boshqacha ataladi.
+y227|Oldingi mashina chapga burilmoqchi bo'lsa, u chaproqqa o'tadi va o'ng tomon ochiladi. Shunday paytda o'ngdan o'tsa bo'ladimi, rasmga qarang.
+y248|Belgi, chiziq va yo'lning ko'rinishiga qarang. Shulardan bittasi taqiqlasa, quvib o'tib bo'lmaydi. Oldingi mashinaning ishorasini ham tekshiring.
+y287|Signal faqat xavf tug'ilganda kerak. Siz yoniga chiqdingiz, u esa sizni ko'rmay, xuddi shu tomonga burilmoqchi. Qaysi variant shunga o'xshaydi?
+y326|Qizil mashinaning oldini va orqasini tekshiring. Oldindagi o'zi quvib o'tayotgan bo'lsa yoki orqadagi boshlagan bo'lsa, siz chiqolmaysiz.
+y397|Bu joyda oldinda nima bor, o'tish joyimi, burilishmi, tepalikmi? Xavfli joylarda quvib o'tilmaydi. Chiziqqa ham e'tibor bering.
+y408|Sekin yurayotgan mashinani ba'zan quvib o'tish mumkin, lekin faqat belgi taqig'ida. Uzluksiz chiziq yoki xavfli joy bo'lsa, bu yengillik ishlamaydi.
+y417|Sizni quvib o'tishyapti. Tezlashsangiz, u qarshi bo'lakda qolib ketadi. Unga yordam bering, xalaqit bermang. Qaysi javob shunday?
+y421|Avval belgini, keyin yo'l chizig'ini, so'ng oldindagi manzarani ko'ring. Yopiq burilish yoki tepalik bo'lsa, ro'paradagini ko'rmaysiz.
+y428|Ulgurmasligingizni sezdingiz. Tezlashish tavakkal, qarshi chetga chiqish xavfli. Eng xavfsizi, boshlagan joyingizga qaytish. Buning uchun avval nima qilasiz?
+y439|Orqangizda uzun navbat yig'ilib qoldi, siz esa sekin ketyapsiz. Boshqalar xavfli quvib o'tmasligi uchun nima qilib bera olasiz?
+y496|Chiziq uzuqmi, belgi taqiqlaganmi, ro'para bo'shmi, shularni tekshiring. Hammasi joyida bo'lsa, qo'rqish shart emas.
+y526|Bu qoida shahar tashqarisi uchun edi, orqadagilarni o'tkazib yuborish. Aholi punktida esa bo'laklar ko'p, u normal tezlikda ketyapti. Chetga chiqishi shartmi?
+y527|Oldindagi yo'lga qarang, piyodalar o'tish joyi, chorraha yoki ko'rinmas burilish bormi? Belgi va chiziq nima deyapti?
+y531|Quvib o'tishda uch qadam bor, oldinga o'tish, qarshi bo'lakka chiqish va o'z qatoriga qaytish. Uchalasi ham bor javobni toping.
+y577|Oldingi mashina chap chirog'ini yoqqan bo'lsa, u ham shu tomonga chiqadi va siz to'qnashasiz. Demak undan nimani tekshirasiz?
+y607|Har bir mashina qayerdan quvib o'tayotganiga qarang. Uzluksiz chiziqni bosgan yoki taqiq belgisidagi xato qilyapti. Kimning yo'li toza?
+y618|Sizni quvib o'tishyapti, bu musobaqa emas. Gaz bosib yuborsangiz, u ro'paradagi mashinaga duch keladi. Nima qilish mumkin emas?
+y629|Eng xavfli joylarni eslang. Poyezd bilan bog'liq joyda qarshi bo'lakda qolib ketish dahshatli. Oldindan qancha masofada to'xtash kerakligini ham eslang.
+y647|Avtobus qayerda ketyapti yoki turibdi, chiziq va belgiga qarang. Taqiqlovchi hech narsa bo'lmasa, xavfsiz masofada o'tib ketish mumkin.
+y651|Har variantni ko'z oldingizga keltiring, ro'paradagini ko'rasizmi, qaytib kirishga joy bormi? Hammasida javob yo'q bo'lsa, xulosa bitta.
+y691|Ikki mashinani solishtiring. Kim ruxsat berilgan joyda, uzuq chiziqdan chiqyapti, kim esa chiziqni bosib yoki navbatsiz ketyapti?
+y969|Poyezd kelayotganda quvib o'tayotgan mashina qochishga ulgurmaydi. Shuning uchun taqiq kesishmaning o'zida emas, undan oldinroq boshlanadi. Uch xonali dumaloq son.
+y1024|Tunnel, ko'prik, o'tish joyi, burilish oxiri, bular quvib o'tish uchun xavfli joylar. Variantlarni shu ro'yxat bilan solishtiring.
+y1038|Mototsiklchi qarshi bo'lakka chiqdimi, uzluksiz chiziqni bosdimi, taqiq belgisi bormi? Uchalasiga ham yo'q bo'lsa, u aybdor emas.
+y1073|Belgiga, chiziqqa va oldindagi yo'lning ko'rinishiga qarang. Bittasi ham yo'l qo'ymasa, sabr qiling. Qarshi bo'lakka chiqish hazil emas.
+y1106|Qarshi bo'lakka chiqib qaytgan mashinalarni qidiring. O'z yo'nalishidagi yonma-yon bo'lakda oldinga ketgani esa o'zib o'tish. Rasmlarni shunday ajrating.
+y1185|Shaharda signal chalish odamlarni bezovta qiladi, shuning uchun taqiqlangan. Oldingi haydovchiga ko'zguda ko'rinadigan boshqa ishora bor. Qaysi?
+y1186|Shahar tashqarisida uylar yo'q, signal hech kimni bezovta qilmaydi. Faralarni miltillatish ham mumkin. Demak nechta usul bor?
+y1216|Har rasmda mashina qanday chiqib, qanday qaytayotganiga qarang. Uzluksiz chiziqni kesgan rasmni chiqarib tashlang, qolganlari qoidaga mos.
+y51|Yaqinda o'tish joyi yo'q. Unda yo'lni eng qisqa va eng xavfsiz tarzda kesib o'tish kerak, qiyalab emas. Ikki tomon ko'rinishi va o'rtada to'siq bo'lmasligi ham shart.
+y61|Bekat maydonchasi yo'q. Mashinadan tushganda oyog'ingiz qayerga tegishi xavfsiz? Qatnov qismidan uzoqroq ikkita joyni ayting.
+y92|Bu hovlilar orasidagi hudud, bolalar ko'p. Endi haydashni o'rganayotgan odamga bu yer to'g'ri keladimi? Variantlardan shunga bog'liqini qidiring.
+y231|Piyodalar yo'lning qaysi tomonida va qayoqqa qarab ketyapti? Mashinalarga yuzma-yuz yurish to'g'ri. Guruh bo'lsa, qoida boshqacha. Ikkala rasmni tekshiring.
+y281|O'tish joyi ko'rinmasa, qayerdan o'tish mumkin? Chorraha, trotuar davomi, yo'l yoqasi chizig'i, bularning hammasi mantiqan to'g'ri joylar.
+y289|Mashina burilyaptimi, qayerdan chiqyapti, oldida kim bor? Piyoda yoki asosiy yo'ldagi transport bo'lsa, kutish kerak. Rasmdan qidiring.
+y321|Haydovchi bir soniya chalg'isa, mashina o'nlab metr yo'l bosadi. Yo'lovchining gapi yoki hazili shunga sabab bo'lishi mumkin. Qoida nima deydi?
+y336|Rulda o'rganuvchi bor. Unga ba'zi yo'llarga kirish mumkin emas, masalan avtomagistralga. Belgiga qarab, taqiqlangan tomonni chiqarib tashlang.
+y360|Piyoda qayerda turibdi va siz qayoqqa ketyapsiz? U o'tish joyida yoki siz burilayotgan yo'lda bo'lsa, qoida uni himoya qiladi.
+y371|Yo'l tomondan tushish xavfli, eshikni ochsangiz, mashina urib ketadi. Lekin boshqa iloj bo'lmasa, qanday shartlar bilan mumkin?
+y381|Ajratuvchi mintaqa yo'lni ikkiga bo'lib turibdi, bunday yo'lda mashinalar tez yuradi. O'tish joyidan tashqarida kesib o'tish xavfsizmi?
+y661|Trotuar yo'q, mashinalar orasida yurish xavfli. Yonida velosiped yo'lkasi bor. Piyodaga u yerdan yurish mumkinmi, faqat velosipedchiga xalaqit bermasdan?
+y671|Yo'l chetida ketyapsiz. Mashina orqadan kelsa, ko'rmaysiz, oldindan kelsa, ko'rasiz. Demak qaysi tomonga qarab yurish xavfsiz?
+y720|Dahada bolalar va qariyalar yuradi. O'tib ketish, haydashni o'rgatish, motorni yoqib turish, bular ularga yoqadimi? Har variantni tekshiring.
+y744|Turar joy dahasi piyodalar hududi, bu yerda ular mehmon emas, mezbon. Faqat trotuarda yurishga majburmi yoki erkinroqmi?
+y785|Avtobusning oldidan chiqsangiz, uni aylanib o'tayotgan mashina sizni ko'rmaydi. Orqasidan o'tsangiz, yo'l yaxshiroq ko'rinadi. Tramvayda esa aksincha.
+y858|Hovlidan katta yo'lga chiqyapsiz. Bu yondosh hudud, chorraha emas. U yerda o'ng tomon qoidasi ishlamaydi. Kim kimni kutadi?
+y950|To'xtab turgan avtobus katta devorga o'xshaydi. Uning qaysi tomonidan chiqsangiz, yaqinlashayotgan mashinani vaqtida ko'rasiz? Tramvay bilan adashtirmang.
+y961|Yo'lovchi ham qoidaga bo'ysunadi. Harakatda eshik ochish, haydovchini chalg'itish, tik turish, bular xavfli. Variantlarning har birini tekshiring.
+y965|Dahadan chiqyapsiz, bu asosiy yo'l emas. Faqat o'ngdagilarni emas, yo'lda kim bo'lsa, hammasini o'ylang.
+y980|Bolalar guruhi trotuarsiz yo'lda. Qorong'ida ular ko'rinmaydi, yolg'iz esa boshqarib bo'lmaydi. Demak ikkita shart kerak, qaysilari?
+y989|Turar joy dahasida piyodalar ustun. Ularga bitta joy belgilab qo'yilmagan. Shu erkinlikni ko'rsatadigan javobni toping.
+y1031|Tramvay avtobus emas. Relslar yo'l o'rtasida, tramvayning orqasidan chiqsangiz, qarshi tramvayni ko'rmaysiz. Demak oldidan o'tish qanday baholanadi?
+y1048|Har rasmda piyoda qayerdan va qanday burchakda o'tyapti? O'tish joyi yaqin bo'la turib, undan tashqarida yoki qiyalab o'tayotganini toping.
+y1051|Trotuar yo'q joyda piyoda mashinalarga yuzma-yuz yurishi kerak. Rasmlarda kim ro'parasidan kelayotgan mashinani ko'rib ketyapti?
+y1107|Uyushgan guruh alohida qoida bilan yuradi, yo'lning o'ng tomonida, mashinalar bilan bir yo'nalishda va to'rt kishidan ko'p emas. Rasmdan shuni toping.
+y1205|Svetofor yoki belgiga, chiziqlarga qarang. O'tish joyi yaqindami, yo'l o'rtasida ajratuvchi mintaqa yoki to'siq bormi? Shular javobni aytadi.
+y1232|Piyoda uchun maxsus qurilgan joylar bor, chiziqli o'tish joyi va yer osti yo'li. Shu ikkalasi ham bor javobni qidiring.

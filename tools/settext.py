@@ -2,7 +2,7 @@
 import json, os
 import voicelib
 P = os.path.join(voicelib.OUT, "manifest.json"); M = json.load(open(P)); n = 0; d = 0
-for f, pre, suf in (("sign_texts.txt", "sign_", ""), ("cross_fix.txt", "q_", "_x2")):
+for f, pre, suf in (("sign_texts.txt", "sign_", ""), ("cross_fix.txt", "q_", "_x2"), ("hint_texts.txt", "q_", "_x2")):
     if not os.path.exists(f):
         continue
     for l in open(f):
@@ -19,3 +19,10 @@ json.dump(M, open(P + ".tmp", "w"), ensure_ascii=False); os.replace(P + ".tmp", 
 import db
 db.run("DELETE FROM ai_voice")
 print("MATN", n, "ESKI OVOZ", d)
+
+# eski (endi ishlatilmaydigan) mp3 fayllarni tozalash
+use = {voicelib.name_of(k) for k in M}; dl = 0
+for f in os.listdir(voicelib.OUT):
+    if f.endswith(".mp3") and f not in use:
+        os.remove(os.path.join(voicelib.OUT, f)); dl += 1
+print("TOZALANDI", dl)

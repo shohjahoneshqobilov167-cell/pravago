@@ -1,0 +1,284 @@
+y7|Belgi, sariq chiziq, chorraha, o'tish joyi, bekat, bularni birma-bir qidiring. Taqiqlaydigan narsa topilmasa, ikkilanmang.
+y9|Umurtqa singan bo'lishi mumkin. Asosiysi, orqasi egilmasligi kerak. Yumshoq zambil egiladi. Unda nimaning ustida va qanday yotqizasiz?
+y28|Ikki qator qo'yish uchun transport juda kichik bo'lishi kerak. Yengil avtomobil sig'maydi. Kajavali mototsikl ham keng. Kimlar qoladi?
+y29|Og'rigan qo'lni bukish qiyin. Kiyim hali bo'sh turganda uni kiygizish oson. Demak qaysi qo'ldan boshlaysiz? Yechishda esa aksincha.
+y32|Belgi va uning ostidagi jadvalchaga qarang, u kimga tegishli? Og'ir va katta transportni alohida tekshiring. Qolganlariga taqiq bormi?
+y38|Burchak ostida turgan mashina ko'proq joy egallaydi. Shuning uchun yo'l qanday bo'lishi kerak? Va boshqalarga nima qilmasligi shart?
+y39|Shina singan joyni qimirlatmasligi kerak. Demak u qattiq, tekis va yetarli uzun bo'lsin. Uyda yoki yo'lda topiladigan qaysi narsa shunday?
+y58|Burilish chirog'i siz yo'nalishni o'zgartirganda kerak. Yo'lning o'zi egilib ketsa, siz esa shu yo'lda ketaversangiz, kimga xabar berasiz?
+y64|Oq hassa ko'tarilgan bo'lsa, bu odam sizni ko'rmaydi. O'tish joyi bormi, siz avtobusdamisiz, bularning ahamiyati bormi?
+y74|O'tish joyi oldida bir mashina to'xtab turibdi. Balki uning oldidan piyoda o'tayotgandir va siz uni ko'rmayapsiz. O'tishdan oldin nimaga ishonch hosil qilasiz?
+y78|Kunduzi fara yoqsangiz, yo'l yorishmaydi, lekin sizni uzoqdan ko'rishadi. Demak bu boshqalarga xabar berishmi?
+y88|To'xtagan mashina yonidan boshqasi uzluksiz chiziqni bosmasdan o'tib ketishi kerak. Yo'l bo'lagining eni qancha? Undan kam bo'lsa, o'tib bo'lmaydi. Rasmdagi sonlarni solishtiring.
+y94|Shlagbaum ochiq, lekin svetofor taqiqlayapti. Svetoforga ishonasiz. Qayerda to'xtaysiz, chiziqda, belgida, ular bo'lmasa, shlagbaumdan bir mashina uzunligicha oldin.
+y98|Ogohlantirish chiroq bilan ham, tovush bilan ham, qo'l bilan ham bo'ladi. Variantlardan birortasi bunga kirmaydimi?
+y106|Qorong'i va xira yo'lda turibsiz. Faralar kerak emas, ko'zni oladi. Lekin mashinaning chetlari ko'rinib turishi shart. Buning uchun qaysi chiroq bor?
+y108|Burilish chirog'ini yoqdingiz, bu, men burilmoqchiman, degani, lekin, menga yo'l bering, degani emas. Shundan xulosa qiling.
+y111|Yo'l tor, bo'laklar kam. Ko'prik ustida, uning ostida, shunga o'xshash joylarda to'xtasangiz, yo'l yopiladi. Variantlarni shunday tekshiring.
+y114|Shlagbaum yopiq, mashinalar navbatda turibdi. Aylanib o'tsangiz, qarshi bo'lakka chiqasiz va poyezd oldida qolasiz. Arziydimi?
+y117|Mashina qayerda turibdi va yaqinida nima bor? Belgi, chiziq, chorraha yoki tor joyni qidiring. Bittasi ham yetarli.
+y122|Har mashina uchun masofani va joyni tekshiring. O'tish joyidan oldin, chorraha yaqinida yoki sariq chiziqda turganlarni sanang.
+y124|Xatar ishorasi oddiy signaldan farq qilishi kerak. Bitta cho'ziq, keyin bir nechta qisqa. Qisqalari nechta? Toq sonni eslang.
+y128|Shahar tashqarisida signal hech kimni bezovta qilmaydi. Fara bilan ham, tovush bilan ham bildirsa bo'ladi. Haydovchi xato qildimi?
+y129|O'mrov yelka bilan ko'krak orasida. Qo'l pastga osilsa, u og'riydi. Shuning uchun qo'ltiqqa yumshoq narsa qo'yib, qo'lni qayerga bog'laysiz?
+y131|Lat yeganda shish chiqadi. Shishni sovuq va siqish kamaytiradi, balandroq qo'yish ham yordam beradi. Issiq esa oshiradi. Shu tartibni toping.
+y138|Uzoq chiroqni qisqa miltillatish bilan bildirsa bo'ladi. Lekin u ko'zgu orqali ham ko'z oladi. Demak qanday shart qo'yiladi?
+y146|Ishora boshqalarga yordam berishi kerak. Agar u ularni chalg'itsa, foydasi yo'q. Demak har doimmi yoki istisno bormi?
+y148|Mashinani qoldirib ketyapsiz. U o'zi yurib ketmasligi va birov haydab ketmasligi kerak. Shu ikkalasini aytgan javobni toping.
+y149|Son katta suyak. Uni ushlab turish uchun oyoqning ikki tomoniga uzun taxtakach kerak, tashqisi tanagacha, ichkisi chovgacha. Shunga mosini tanlang.
+y154|Rels ustidan istalgan joydan o'tish mumkin emas, mashina tiqilib qolishi mumkin. Buning uchun maxsus joylar qurilgan.
+y159|Tos singanda oyoqlarni cho'zsangiz, og'riq kuchayadi. Tizza bukilib, ikki yonga ochilsa, mushaklar bo'shashadi. Tagiga nima qo'yiladi? Qurbaqa holatini eslang.
+y164|Tramvay yo'l o'rtasida, trotuar esa chetda. Odamlar tramvaygacha yo'lni kesib o'tadi. Siz esa shu yo'ldan ketyapsiz. Nima qilasiz?
+y174|Tramvay yo'l o'rtasida to'xtadi. Undan tushgan odam qayerga boradi? Aynan sizning yo'lingizga. Ular oldida qanday yo'l tutasiz?
+y189|Arteriya yuqoridan pastga qon olib keladi. Oqimni to'sish uchun yaradan yuqorida bog'lanadi, juda yaqin ham emas. Bir kaftcha masofa.
+y194|Shlagbaum ochiq, lekin bu har doim ham, yur, degani emas. Yana nimaga qaraysiz? Ikki ishoradan biri taqiqlasa, kirilmaydi.
+y207|Yaqinda chorraha, o'tish joyi, bekat, ko'prik yoki egri yo'l bormi? Belgi va sariq chiziqni ham tekshiring. Bittasi yetarli.
+y219|Qutichani har kim istagan joyiga tashlab qo'ysa, kerak paytda topilmaydi. Uning joyini mashinani yasaganlar belgilagan.
+y224|Kimning oldida to'xtash belgisi, qizil chiroq yoki piyoda bor? Har ikki haydovchining oldini alohida ko'ring.
+y234|Poyezd mashinisti sizni uzoqdan ko'rishi kerak. Oddiy qo'l siltash ko'rinmaydi. Katta doira chizib aylantirsangiz-chi? Qo'lda nima bo'lsa yaxshi?
+y238|Avtobus bekatga bemalol kirib chiqishi kerak, uning uzunligi o'n ikki metrcha. Demak masofa shundan biroz ko'p.
+y239|Charchagan odam kitob o'qiganda satrni yo'qotadi. Rulda ham shunday bo'ladi. Diqqat qayoqqa ketadi?
+y241|Tramvay hali yurib turganda yo'lga chiqsangiz, mashinalar ham yuryapti. Qachon hamma to'xtaydi va xavfsiz bo'ladi?
+y247|Belgi va jadvalchaga qarang, yuk avtomobiliga tegishlimi? Joyi qanday, chorraha yoki o'tish joyi yaqin emasmi?
+y254|Shoshilinch ishda bo'lsangiz ham, poyezd kutmaydi va to'xtay olmaydi. Xizmat vazifasi bu xavfni yo'qotadimi?
+y268|Taqiqlovchi belgi, sariq chiziq, chorraha va o'tish joyini qidiring. Hech biri topilmasa, savol sizni qo'rqitmoqchi, xolos.
+y269|Yod teriga yaxshi, lekin ochiq yaraning ichini kuydiradi. Demak uni qayerga suriladi?
+y276|Chiziq yoki belgi bo'lsa, o'zingiz masofa o'lchab o'tirmaysiz. Ular aynan to'xtash joyini ko'rsatadi. Metrlar ular yo'q bo'lganda kerak.
+y288|Rasmda taqiqlaydigan biror narsa bormi, belgi, chiziq, chorraha chegarasi? Uch tomonlama chorrahada yon yo'l ro'parasi ham alohida qoida.
+y298|Mashina shu yerda tursa, kimga xalaqit beradi? Belgi, uning jadvalchasi va yo'lning kengligiga qarang.
+y307|Yo'l chetida maxsus yoqa bor. Mashinani qatnov qismida qoldirib, yo'lni toraytirish kerakmi yoki undan foydalanish?
+y308|Mashina qayerda va qanday turibdi? Yurish qoidasini emas, turish joyini tekshiring. Shundan qaysi qoida buzilganini topasiz.
+y318|Bu yerda ko'pi bilan nima mumkin, qisqa to'xtashmi yoki uzoq turishmi? Belgidagi chiziqlar sonini sanang va joyga qarang.
+y323|Yo'lovchi tushirish qisqa to'xtash hisoblanadi. Kim bekat, o'tish joyi yoki taqiq belgisi yonida turibdi? Ularni chiqarib tashlang.
+y328|Mashinangizni shunday qoldirdingizki, boshqalar chiqolmay qoldi yoki piyoda o'tolmayapti. Qaysi javob shuni tasvirlaydi?
+y339|Ko'zguga qarang, charchagan odamning ko'zi, yuzi va uyqusi o'zgaradi. Uchalasini ham aytgan javobni toping.
+y344|Tramvay yo'l o'rtasida turibdi, odamlar unga sizning bo'lagingizdan o'tib boradi. Signal chalib shoshiltirasizmi yoki kutasizmi?
+y346|Sizga yashil yondi, lekin bir buvi hali yo'l o'rtasida. Yashil chiroq uni ko'rmaydi, siz esa ko'rasiz. Nima qilasiz?
+y356|Shlagbaumni qo'l bilan ko'tarib o'tish oson, lekin poyezdni to'xtatib bo'lmaydi. Kimgadir bunga ruxsat bormi?
+y359|Bosh jarohati eng xavflisi. Yo'lda uning holati birdan yomonlashishi mumkin. Unda yonida shifokor va asbob bo'lishi kerak. Qaysi mashinada bor?
+y376|Bitta poyezd o'tib ketdi, lekin boshqasi qarshidan kelayotgan bo'lishi mumkin. Joyidan qo'zg'alishdan oldin nimani tekshirasiz?
+y378|Ikki haydovchini alohida tekshiring. Birida sabab topganda to'xtab qolmang, ikkinchisining joyini ham ko'ring.
+y387|Har mashinaning turgan joyi va tomoniga qarang. Taqiq, burchak ostida turish, trotuar, bularni eslang.
+y396|O'tish joyidan keyin tiqilinch. Kirsangiz, zebra ustida turib qolasiz va piyodalar o'tolmaydi. Qayerda kutgan ma'qul?
+y398|Navbatchi ham tartibga soluvchiga o'xshaydi. Ko'kragi yoki orqasi sizga qaragan, qo'lida qizil. Yoki qo'llari yonga ochilgan. Bu nima degani?
+y406|Ko'krak jarohatida nafas olish qiyin. Sog' tomoni erkin nafas olishi kerak, demak qaysi yoni bilan yotadi? Yoki qanday o'tiradi?
+y418|Qo'l bilan ishora berib turib, rulni burish qiyin. Demak qo'lni qachon rulga qaytarish mumkin?
+y419|Hushsiz odamga qon miyaga borishi kerak. Demak bosh pastroqmi yoki oyoqmi? Tinchlik va issiqlik ham kerak. Jgutga tegmaslikni eslang.
+y425|Rasmda bolalar bor. Ular yugurib ketishi mumkin. Belgi yoki svetofor nima desa ham, avval kimni o'ylaysiz?
+y427|Avtobus odam tushirmoqchi, lekin bu yer bekatmi? Belgi, o'tish joyi va chorrahaga qarang. Avtobusga istisno faqat bekatda.
+y429|Ishora foydali bo'lishi kerak. Ba'zi joylarda u boshqalarni adashtiradi. Qoida shu holatga ham joy qoldirganmi?
+y448|To'xtamoqchisiz. Orqangizda kimdir bor yoki yo'q, bilmay qolishingiz mumkin. Ishora berish kamida zarar qilmaydi. Istisno bormi?
+y449|Har transportni bittadan tekshiring, chorraha, o'tish joyi, bekat, sariq chiziq. Birortasi toza turibdimi?
+y457|Orqadagi sizning niyatingizni oldindan bilishi kerak. Rulni burgan paytda yoqsangiz, kech. Demak qachon?
+y468|Har rasmda mashina qayerda va qanday turibdi? Belgi va joyga solishtiring. Ikkitasida xato bor, bittasi toza.
+y474|Oq hassa ko'zi ojizlik belgisi. U zebra qayerdaligini ko'rmaydi. Demak qoida faqat zebrada ishlaydimi?
+y476|Jadvalchadagi rasm mashina qanday turishi kerakligini ko'rsatadi. Har ikki mashinani o'sha rasm bilan solishtiring.
+y481|Belgi umuman to'xtashni taqiqlayaptimi yoki faqat turishni? Ko'k doirada nechta chiziq bor, sanang. Chorrahagacha masofa ham muhim.
+y489|Nafas yo'li to'silgan bo'lsa, puflash foyda bermaydi. Demak birinchi qadam nima? Keyin nafas, keyin yurak.
+y498|Temir yo'l yonida uzoq turgan mashina ko'rinishni to'sadi. Quvib o'tish yuz metrdan taqiqlanadi, turish esa uning yarmidan.
+y499|Yurakni bosish ko'p, puflash kam bo'ladi. Nisbat o'ttiz va yana kichik bir son. Ikkalasi navbat bilan. Variantlardan shuni toping.
+y506|Kim bekatda, kim o'tish joyida, kim ikkinchi qatorda turibdi? Yo'lovchi tushirish uchun toza joyda turganini toping.
+y516|Rasmda yo'l bo'laklarini sanang. Ko'prik yoki shunga o'xshash joyda bo'laklar soni hal qiladi. Uchta va undan ko'p bo'lsa, vaziyat o'zgaradi.
+y536|Har birining joyini tekshiring. Chorraha, o'tish joyi, egri yo'l yaqinidagini toping. Boshqalari toza turibdimi?
+y539|Singan suyakning pasti ham, yuqorisi ham qimirlamasligi kerak. Demak shina ikki bo'g'imni ushlaydi, tovondan boshlab qayergacha? Ikki tomondan qo'yiladi.
+y544|Temir zanjir relsni buzadi va tiqilib qolishi mumkin. O'zi yurib o'tolmasa, uni qanday olib o'tsa bo'ladi?
+y558|Yo'l chetida uxlab qolish xavfli, tunda sizni ko'rishmaydi. Uzoq dam olish uchun yo'ldan tashqarida qanday joylar bor?
+y564|Juda sekin mashina rels ustida uzoq qolib ketadi. Piyoda soatiga besh kilometr yuradi. Chegara undan biroz ko'p.
+y576|Kesishmada qoidalar ko'p, ishora, shlagbaum, navbatchi, poyezd. Variantlarni birma-bir ko'ring, birortasi ortiqchami?
+y578|To'xtagan mashina yonidan boshqasi chiziqni bosmasdan sig'ib o'tishi kerak. Yuk mashinasi kengligini va ozgina oraliqni qo'shing. Butun sonni toping.
+y579|Benzin hidi odamni mast qilgandek ta'sir qiladi. Bosh aylanishi, ko'ngil aynishi bor. Eng to'liq tasvirni tanlang.
+y584|Chiziq ham, belgi ham yo'q. Shlagbaum yopilganda mashinaga tegmasligi kerak. Taxminan bir yengil avtomobil uzunligicha masofa.
+y588|Ko'prik ustida to'xtasangiz, orqadagilar qayerdan o'tadi? Yo'l keng bo'lsa, bir gap, tor bo'lsa, boshqa gap. Bo'laklar soniga e'tibor bering.
+y597|Ikkala mashinani belgi, chiziq va joy bo'yicha tekshiring. Biri aniq xato bo'lsa ham, ikkinchisini tekshirmasdan javob bermang.
+y599|Jgut qonni to'liq to'xtatadi, oyoq esa qonsiz uzoq tura olmaydi. Sovuqda bu yanada xavfli, shuning uchun qishda vaqt qisqaroq. Eng ehtiyotkor variantni o'ylang.
+y615|O'tish joyida yoki undan keyin nima bor, piyodami yoki tiqilinchmi? Kirib, zebra ustida qolib ketish mumkin emas.
+y617|Diqqat, savolda, taqiqlanmaydi, deb so'ralgan. Teskari so'z ko'pchilikni adashtiradi. Har variantga, bu yerda mumkinmi, deb savol bering.
+y619|Bint pastdan yuqoriga qarab o'ralsa, sirg'alib tushmaydi. Oyoqni bog'lashni eslang. Ko'krak qafasida ham shu qoida.
+y627|Shaharda mashinalar sekinroq yuradi, shuning uchun uchburchak yaqinroq qo'yiladi. Tashqarida o'ttiz metr, shaharda esa yarmi.
+y631|Yo'lovchi tushirish uchun ham joy to'g'ri bo'lishi kerak. Rasmlarning har birida taqiqlaydigan narsani qidiring.
+y648|Miltillovchi ishora, menda muammo bor, degani. Avariya, majburiy to'xtash, ko'z qamashishi, shatak. Variantlarning har biri shunga kiradimi?
+y659|Kiydirishda og'rigan qo'ldan boshlagan edik. Yechish esa aksincha. Bo'shagan kiyimni og'rigan qo'ldan oson sirg'atib olasiz.
+y668|Trotuar piyodalarniki. Unga chiqish uchun maxsus belgi kerak va mashina yengil bo'lishi kerak. Ikkala shart bor javobni toping.
+y677|Eshikni ochdingiz, orqadan velosipedchi kelyapti. Nima bo'ladi? Demak ochishdan oldin kimni o'ylaysiz?
+y678|Har joyni ko'z oldingizga keltiring, mashina shu yerda tursa, ko'rinish yoki yo'l to'siladimi? Hammasida ha bo'lsa, javob ma'lum.
+y681|Tramvay yo'li, temir yo'l, tunnel, ko'prik, bularda to'xtab bo'ladimi? Variantlarni shu ro'yxatga solishtiring.
+y687|Chapga burilishni qo'l bilan ikki xil ko'rsatadi, chap qo'l yonga yoki o'ng qo'l tirsakdan yuqoriga. Rasmdan toping.
+y689|Yopiq jarohatda ichkarida qon ketayotgan bo'lishi mumkin. Sovuq qonni sekinlashtiradi, tik turish esa zarar. Qanday tashiladi?
+y697|Har variantda mashina kimgadir xalaqit beradimi, belgini to'sadimi yoki yo'lni toraytiradimi? Birma-bir tekshiring.
+y710|Mashinani bu yerda uzoq qoldirmoqchi. Belgi, chiziq va joyga qarang. Bitta taqiq ham yetarli.
+y713|Yuk mashinasi yengil mashinaga ruxsat berilgan joyda ham xato qilishi mumkin, masalan trotuarda. Jadvalcha kimga tegishli?
+y715|Kim mashinalar uchun mo'ljallanmagan joyga chiqib olgan? Piyodalarning yo'lini to'sganini qidiring.
+y716|Shaharda signal chalish taqiqlangan, odamlar dam oladi. Faqat bitta sabab bor, u odam hayoti bilan bog'liq.
+y721|Mashina buzilib, burilish ortida qolib ketdi. Boshqalarni uzoqdan ogohlantirish uchun nima qo'yiladi? Qizil uchburchakni qidiring.
+y732|Shaharda tovush mumkin emas. Demak chiroq qoladi. Kunduzi qaysi chiroqni qisqa almashtirsangiz, oldingi haydovchi ko'zguda sezadi?
+y752|Majburiy to'xtash bu sizning xohishingiz emas. Yo'lovchi tushirish yoki dam olish xohish bilan bo'ladi. Qaysi biri majburan?
+y754|Shahar tashqarisida tovush ham, chiroq ham mumkin. Ikkalasini birga ishlatishga nima xalaqit beradi?
+y772|Kesishmaga kirishdan oldin to'rt narsani ko'ring, svetofor, shlagbaum, navbatchi va narigi tomondagi tiqilinch. Bittasi taqiqlasa, kutasiz.
+y780|Harflar bilan belgilangan joylarni bittalab tekshiring. O'tish joyidan oldin emas, keyin to'xtash yengilroq. Bittasi qoladi.
+y787|Belgi, sariq chiziq, chorraha yoki tor joyni qidiring. Yengil avtomobil bo'lgani hamma joyda yordam bermaydi.
+y790|Shahar tashqarisidasiz. Oldingi haydovchi sizni sezishi kerak. Fara ham, tovush ham bor, ularni birga ham ishlatsa bo'ladimi?
+y791|Har mashina qayerda turibdi, harfiga qarab tekshiring. Faqat bittasi taqiqlangan joyda.
+y800|Burilib bo'ldingiz, chiroq hali yonib turibdi. Boshqalar sizni yana buriladi deb o'ylaydi. Demak qachon o'chiriladi?
+y811|Bosh jarohatida hush yo'qolishi, bosh og'rishi, qusish, xotira yo'qolishi bo'ladi. Variantlarda shulardan boshqa narsa bormi?
+y825|Shokda odam oqaradi, terisi sovuq ter bosadi, tomir urishi tezlashadi. Variantlarni birma-bir shunga solishtiring.
+y834|Bosh zarbidan keyin nimalar bo'lishini o'ylang, hushdan ketish, ko'ngil aynish, bosh aylanish. Birortasi begonami?
+y836|Yo'l kengaymagan, tor. Mashina ko'proq joy olmasligi uchun qanday turishi kerak, qiyami yoki yo'l bo'ylab?
+y846|Chap qo'l qaysi tomonga cho'zilyapti? O'ng qo'l yuqoriga bukilsa ham, o'sha tomonni bildiradi. Bu tomonga yana qanday harakat bajariladi?
+y847|Arteriya yurakdan bosim bilan keladi. Demak qon qanday chiqadi, sizibmi yoki otilibmi? Rangi ham tiniqroq bo'ladi.
+y852|Vena qoni yurakka qaytayotgan bo'ladi, bosimi past va kislorodi kam. Rangi va oqishi qanday bo'ladi?
+y861|Qorin ichida shikast bor, balki operatsiya kerak bo'lar. Oshqozonga biror narsa tushsa, nima bo'ladi? Suv so'rasa ham o'ylang.
+y876|Bo'yin yoki miya shikastlangan. Eng katta xavf, bosh qimirlashi. Qattiq, tekis joy va mahkam bog'lashni aytgan javobni toping.
+y889|Oyog'ingiz qayrilganini eslang. Shish, og'riq, keyin ko'karish. Suyak chiqib turishi esa boshqa narsa.
+y899|Shok bu tananing kuchli zarbaga javobi. Teri, tomir, nafas va hush o'zgaradi. Variantlarni birma-bir tekshiring.
+y904|Yo'lovchi tushirish qisqa to'xtash. Belgi faqat turishni taqiqlagan bo'lishi mumkin. Ko'k doiradagi chiziqlarni sanang.
+y906|Ikkalasining joyini solishtiring. Kim chorraha, o'tish joyi yoki egri yo'lga juda yaqin? Faqat bittasi xato.
+y940|Qo'l tepaga tik ko'tarilgan. Yonga cho'zilsa, burilish edi. Tik ko'tarish esa orqadagilarga nimani bildiradi?
+y972|O'tish joyidan keyin yo'l band. Zebra ustida qolib ketmaslik uchun qayerda kutasiz? Undan oldinroqni o'ylang.
+y979|Reanimatsiya yurak va nafas ishlamaganda kerak. Odam nafas olayotgan bo'lsa, shart emas. Uch belgini birga aytgan javobni toping.
+y984|Shina yo'q. Unda odamning o'z tanasi yordam beradi. Qo'l tanaga, oyoq esa ikkinchi oyoqqa bog'lanadi. Orasiga nima qo'yiladi?
+y986|Shaharda signal salomlashish yoki shoshiltirish uchun emas. Bittagina jiddiy sabab bor. Xavfni o'ylang.
+y1007|Chorraha yaqinida turgan mashina ko'rinishni to'sadi. O'zbekistonda bu masofa ancha katta, bir necha avtobus uzunligicha. Variantlarni solishtiring.
+y1008|Qayrilayotgan mashinaga keng joy kerak. Masofa chorrahanikiga teng. O'shani eslang.
+y1016|O'tish joyi oldida turgan mashina piyodani to'sib qo'yadi. Masofa ikki yengil mashina uzunligicha. Dumaloq son.
+y1017|Avtobus bekatga kirib chiqishi kerak. Avtobus o'n ikki metr atrofida, ozgina joy ham qo'shing.
+y1018|Mashina shu yerda tursa, ko'rinish yoki yo'l to'silmaydimi? Belgi, chiziq va yaqin atrofni ko'ring.
+y1085|Kichkina transportga ba'zan ruxsat kengroq. Har birining turishini belgi va joy bilan solishtiring, bittasi toza.
+y1086|To'xtash chizig'i, belgi yoki shlagbaumga nisbatan mashina qayerda turibdi? Juda yaqin borib qolgan bo'lsa, bu xavfli.
+y1095|Velosipedchi yo'lkadan birdan chiqadi, uni oldindan ko'rish kerak. Piyodalar o'tish joyi uchun qanday masofa bo'lsa, bu ham shunga teng.
+y1098|Shlagbaum yo'q. Poyezd relsdan kengroq, shamoli ham kuchli. Birinchi relsgacha ikki yengil mashina uzunligicha joy qoldiring.
+y1102|Rasmlarni raqami bo'yicha tekshiring. Kim taqiqlangan joyda turibdi? Ikkitasida xato bor, bittasi to'g'ri.
+y1112|Oldinda to'xtashga majbur qiladigan narsa bormi, piyoda, qizil chiroq, belgi? Bo'lmasa, bekorga to'xtash ham xavfli.
+y1119|Belgi va chiziqdan keyin, atrofni ko'ring, o'tish joyi, chorraha, bekat, ko'prik. Bittasi yaqin bo'lsa, yetarli.
+y1128|To'xtash qisqa, to'xtab turish uzoq. Oradagi chegara bitta dumaloq son. Yo'lovchi yoki yuk bo'lsa, ko'proq ham mumkin.
+y1129|Bu uzoqroq turish, yuk yoki yo'lovchi bilan bog'liq emas va atayin qilingan. Uchala belgisi bor javobni toping.
+y1140|Shahar tashqarisida uzoq turish faqat maxsus joyda yoki yo'ldan tashqarida mumkin. Kim qatnov qismida, kim undan chetda?
+y1146|Avtobus bo'lsa ham, bekatdan boshqa joyda qoida hammaga bir xil. Bu yerda bekat belgisi bormi yoki taqiqmi?
+y1152|Qizil mashina to'xtash chizig'i yoki belgidan o'tib ketmaganmi? Relsgacha qancha qolgan, solishtiring.
+y1197|Qo'rqitadigan narsa bormi, tekshiring, taqiq belgisi, sariq chiziq, o'tish joyi. Topilmasa, to'xtash mumkin.
+y1198|Joyga va belgiga diqqat bilan qarang. Taqiq boshqa tomonga yoki boshqa transportga tegishli bo'lishi mumkin.
+y1227|Bir daqiqaga ham mumkin bo'lmagan joylar bor. Ko'k doirada ikki chiziq bormi yoki o'tish joyi, chorraha yaqinmi?
+y1228|Yo'lning bu qismida taqiqlaydigan belgi yoki chiziq bormi? Yo'l kengmi, ko'rinish yaxshimi? Hammasi joyida bo'lsa, xotirjam bo'ling.
+y1229|Bu joy yo'lni toraytiradimi yoki ko'rinishni to'sadimi? Egri yo'l, tepalik, ko'prik va belgilarni qidiring.
+y8|Mashinani yurgizdingiz. Gaz bosishdan oldin bir soniya to'xtang, yon va orqada kim bor? Xavfsizlik va boshqalarga xalaqit bermaslikni aytgan javobni toping.
+y17|Orqaga yurganda ko'rinish yomon. Hech kimga xalaqit bermaslik kerak, ko'rinmasa-chi, kimdan yordam so'raysiz?
+y19|Burilishda dvigatel g'ildiraklarni ushlab tursa, mashina barqaror bo'ladi. Uzatma uzilsa, u erkin dumalaydi. Qaysi biri xavfsiz?
+y27|Tormoz berganda mashina oldinga egiladi, og'irlik old tomonga o'tadi. Orqasi yengillashadi. Qaysi g'ildiraklar yo'lni yomon ushlaydi?
+y49|Oyoq tormozini uzoq bosib turish charchatadi, ulagichda ushlash esa uni kuydiradi. Qo'l bilan tortiladigan tormoz nima uchun bor?
+y68|Uzun mashina chetki bo'lakdan burilolmaydi, sig'maydi. Qoida buni tushunadi, lekin shart qo'yadi. Kimga xalaqit bermasligi kerak?
+y79|Gazni qattiq bosdingiz, yo'l esa sirpanchiq. Mashina joyida, g'ildirak nima qiladi? Muzda qo'zg'alishni eslang.
+y86|Yarim to'la chelakni ko'tarib ko'ring, suv chayqaladi. To'la bo'lsa, chayqalmaydi. Sisternada ham shunday.
+y112|Tormoz berganingiz uchun g'ildirak sirpanib ketdi. Sababni yo'qotsangiz, sirpanish ham to'xtaydi. Demak birinchi ish nima?
+y116|Piyoda o'tish joyida, burilishda, tramvay bekatida. Har variantda piyoda xavf ostidami, tekshiring.
+y119|Keskin tormoz, keskin rul, keskin gaz, bularning hammasi g'ildirak ushlashini yo'qotadi. Variantlardan birortasi beozormi?
+y126|Orqa o'q yonga ketyapti. Old g'ildiraklar mashina ketayotgan tomonga qarasa, u to'g'rilanadi. Rulni qayoqqa burasiz?
+y136|Muzda tormozni bosib turib qolsangiz, g'ildirak qulflanadi. Bosib, qo'yib yuborib tursangiz, u aylanishda davom etadi. Dvigatel ham yordam bersin.
+y156|Baland shkaf oson ag'dariladi, past stol esa yo'q. Mashinada ham shunday. Og'irligi qayerda bo'lsa yaxshi?
+y157|Yo'l tiqilinch, hamma sekin. Belgi va chiziq taqiqlamasa, qayrilishga tiqilinchning o'zi taqiq bo'ladimi?
+y158|Chiroqni yoqish yetarli emas. Ko'zguga qaraysiz, yon tomonni ko'rasiz. Nimaga ishonch hosil qilish kerak?
+y177|O'tish joyi, tunnel, ko'prik, temir yo'l, bekat, bularda qayrilish mumkin emas. Variantlarni shu ro'yxat bilan solishtiring.
+y178|Yashil mashina bo'lak almashtiryapti, ko'k esa o'z bo'lagida to'g'ri ketyapti. Kim yo'lini o'zgartirsa, o'sha kutadi.
+y186|Oyoq tormozi ishlamadi. Qanday yordamchilar bor, dvigatel, qo'l tormozi, yo'l chetidagi to'siq? Uchalasidan ham foydalangan javobni toping.
+y187|Qayrilish sekin va yo'lni to'sadi. Odamlar o'tadigan joyda shunday qilish mumkinmi? Variantlardan xavflisini tanlang.
+y196|Avtobusda birdan oldinga uchib ketganingizni eslang. O'sha payt haydovchi nima qilgan edi?
+y199|Bu gazni birdan bosish degani. Muzda shunday qilsangiz, g'ildirak bo'sh aylanadi va mashina qayoqqa ketadi?
+y226|Tomda yuk bo'lsa yoki kuzov to'la bo'lsa, mashina balandroq va chayqaladi. Qaysi rasmda og'irlik eng pastda?
+y228|Kim bo'lagini o'zgartiryapti yoki yon hududdan chiqyapti? O'sha boshqalarni kutadi. To'g'ri ketayotganga tegmang.
+y236|Ikkalasi bir vaqtda bo'lak almashtiryapti, ya'ni teng. Tenglar orasida qaysi tomondagiga yo'l beriladi?
+y249|G'ildirak aylanib tursa, shina yo'lni ushlaydi. Qulflanib sirpansa, u faqat ishqalanib suriladi. Tormoz yo'liga bu qanday ta'sir qiladi?
+y259|Tormozda og'irlik oldinga o'tadi va mashina burni bilan cho'kadi. Unda qaysi g'ildiraklar yengil bo'lib, tez qulflanadi?
+y296|Burilishda sizni tashqariga itaradigan kuch bor. Sekin bursangiz, u kam seziladi. Demak uni nima kamaytiradi?
+y299|Uzun poyezdcha burilganda orqa vagonlari ichkaridan kesib o'tadi. Tirkama ham shunday. U qaysi tomonga suriladi?
+y311|Quruq yo'l, darhol to'xtash kerak. Dvigatel ham tormozlashga yordam beradi, faqat uni uzib qo'ymaslik kerak. Qaysi javob shunday?
+y319|Avtopoyezd burilganda faqat o'z eni bilan o'tmaydi. Tirkama chayqaladi va ichkariga suriladi. Uchala narsani hisobga olgan javobni toping.
+y329|Tirkama og'ir, keskin tormozda u oldinga itaradi va mashinani buklaydi. Demak oldindan, tekis va dvigatel yordamida.
+y364|Orqaga yurish xavfli bo'ladigan joylarni o'ylang, chorraha, tunnel, ko'prik, temir yo'l. Variantlar shu ro'yxatdami?
+y369|Hamma yaqin-yaqin ketyapti. Siz birdan to'xtadingiz. Orqadagi ulguradimi? Natijani o'ylang.
+y379|Gaz birdan ochilsa, g'ildiraklar ushlashni yo'qotadi. Muzda bunday mashina to'g'ri ketadimi yoki boshqa tomongami?
+y388|Qizil mashina hovlidan chiqyapti. U yo'lga mehmon bo'lib kiryapti. Trotuarda piyoda, yo'lda mashinalar bor. Kimlarni kutadi?
+y389|Sirpanchiqda hamma harakat yumshoq bo'lishi kerak. Tormoz sekin, rul sekin, dvigatel ulangan. Keskin so'zi bor javoblarni tashlab yuboring.
+y399|Suvdan chiqdingiz, tormoz ho'l va ushlamaydi. Uni qanday quritasiz? Ishqalanish issiqlik beradi, shuni o'ylang.
+y410|G'ildirak chuqur izga tushib qoldi. Avval teskari tomonga burib, tezlik olasiz, keyin birdan kerakli tomonga. Belanchakni eslang.
+y416|Har ikki haydovchining yo'lini chiziqlar bilan solishtiring. Taqiq buzilganmi? Topolmasangiz, balki ikkalasi ham to'g'ridir.
+y426|Aylanaga kirishda oddiy chorrahadan farqli erkinlik bor. O'ng bo'lakdan ham, chap bo'lakdan ham kirsa bo'ladimi, eslang.
+y438|Siz bo'lak almashtiryapsiz, u esa o'z bo'lagida ketyapti. Kim yo'lini o'zgartirsa, o'sha kutadi. Shu qoidani qo'llang.
+y446|Tezlashish bo'lagi tezlik olish uchun. Undan foydalanmay, birdan katta yo'lga chiqib olgan mashinani toping.
+y469|Dvigatel bilan tormozlaganda g'ildirak qulflanmaydi, aylanib turadi. Muzda bu mashinaga foydami yoki zararmi?
+y477|Yo'l tor, chapdan qayrilib bo'lmaydi. O'ng chetdan boshlasangiz sig'asiz. Lekin bunda ikkala tomondan kelayotganlarni ham kutish kerak.
+y486|Yo'ldan chiqmoqchi bo'lsangiz, avval sekinlashish bo'lagiga o'tib, keyin sekinlashasiz. Kim shunday qilmagan?
+y488|Oldinda to'siq chiqdi. Ikki yo'l bor, to'xtash yoki xavfsiz aylanib o'tish. Boshqalarni ham o'ylagan javobni tanlang.
+y490|Variantlar ichida tormozga tegishlisini qidiring. Tormoz suyuqligi oqsa, pedal nimani ushlaydi?
+y508|Sariq mashina ko'kni quvib o'tyapti, ko'k esa chapga burilmoqchi. Hozir burilsa, nima bo'ladi? Kim kimga imkon berishi kerak?
+y511|Shina yorildi, mashina tortib ketyapti. Keskin tormoz ag'daradi. Avval rulni mahkam ushlang, keyin sekin-asta. Shu tartibni toping.
+y517|Qayrilish uzoq davom etadi, shu vaqtda ro'paradan mashina yetib keladi. Shuning uchun yo'l qancha ko'rinishi kerak? Uch xonali dumaloq son.
+y528|Orqadagi sizni quvib o'tishni boshlagan. Siz chapga chiqsangiz, to'qnashasiz. Chiroqni hozir yoqish kerakmi yoki u o'tgachmi?
+y529|Bir tomon yo'lni yaxshi ushlaydi, ikkinchisi sirpanadi. Tormozda mashina aylanib ketadi. Eng yomon oqibatni o'ylang.
+y538|Bo'laklar chizilgan bo'lsa, ustida yurilmaydi, orasida yuriladi. Uzuq chiziqni faqat qachon kesish mumkin?
+y609|Keskin tormozda g'ildirak qulflandi. Uni yana aylantirish uchun oyoq bilan nima qilasiz?
+y611|Karuselda tez aylansangiz, tashqariga uloqtiradi. Bu kuchni nima oshiradi, sekinlikmi yoki aksincha?
+y636|Bu istisno holat, yo'l tor bo'lganda. Chorrahada esa boshqa qoida. Ikkala shart bor javobni toping.
+y669|Eski kalishda muzda yurganmisiz? Tagi silliq bo'lsa, ushlamaydi. Shina ham shunday. Ishqalanish qanday o'zgaradi?
+y679|Uzun pastlikda faqat oyoq tormozini bosib tushsangiz, u tinmay ishqalanadi. Ishqalanish nima beradi va keyin nima bo'ladi?
+y688|Qayrilib olish mumkin bo'lmagan joylarni eslang va variantlar bilan solishtiring. Birortasi xavfsiz joy bo'lib chiqadimi?
+y698|Dalada yo'l belgisi yo'q, asosiy yo'l ham yo'q. Traktor yoki yuk mashinasi, farqi yo'q. Tenglar uchun qaysi qoida bor?
+y699|Uzatma uzilsa, mashina o'zi tezlashib ketadi va dvigatel uni ushlamaydi. Tik pastlikda bu nimaga olib keladi?
+y702|Mototsiklchi qayoqqa ketyapti, siz qayoqqa? Kim yo'lini o'zgartiryapti yoki chapda turibdi? Shuni aniqlang.
+y717|Sirpanish boshlandi. Rulni teskari tomonga burasangiz, mashina aylanib ketadi. Sirpanayotgan tomonga burib, keyin tekislaysiz.
+y722|Hovliga orqa bilan kirib qayrilish oddiy usul. Bu chorraha emas. Unda bitta shart qoladi, boshqalar haqida o'ylang.
+y723|ABS g'ildirakni o'zi qulflanishdan saqlaydi. Demak sizga bosib qo'yib yuborish kerak emas. Pedalni qanday ushlaysiz?
+y742|Quvib o'tib, o'z qatoringizga qaytdingiz. Chiroq yonib qolsa, boshqalar nima deb o'ylaydi? Demak qachon o'chadi?
+y757|Birinchi uzatmada motor baqiradi, mashina esa sekin yuradi. Bu velosipedda yengil pedalni tez aylantirishga o'xshaydi. Yoqilg'iga nima bo'ladi?
+y759|Mashina ichiga odam va yuk qo'shilsa, og'irlik markazi ko'tariladi. Burilishda qaysi holat eng barqaror?
+y763|Tirkamaning o'z tormozi yo'q, uni ham sizning mashinangiz to'xtatadi. Og'irroq narsani to'xtatish uchun ko'proq yo'l kerakmi yoki kam?
+y766|Tormoz bosishdan oldin ko'zguga qarash odat bo'lishi kerak. Faqat keskin tormozdami yoki har safarmi?
+y769|Burilishga kirib bo'lgach, tormoz kech. Demak asosiy ish burilishdan oldin qilinadi. Shunday boshlanadigan javobni toping.
+y770|Qorong'ida ro'paradagi mashinaning faqat chirog'i ko'rinadi, tezligini sezish qiyin. Odam odatda uni sekinroq deb o'ylaydimi yoki tezroqmi?
+y773|Tepalikda turibsiz. Qo'l tormozini erta tushirsangiz, orqaga ketasiz, kech tushirsangiz, motor o'chadi. Demak aynan qachon?
+y774|ABS g'ildirak qulflanishini oldini oladi. Lekin burilishga juda tez kirsangiz, fizikani yenga oladimi?
+y778|Uch butun oltidan oltiga bo'lish formulasini eslang. To'qsonni bo'lsangiz, chorak yuzlik chiqadi.
+y783|Orqani ko'rmayapsiz, lekin yurish kerak. Mashinadan tushib, sizga ko'rsatib turadigan kimdir kerak emasmi?
+y784|Uzoq vaqt bir xil tez yursangiz, ko'z o'rganib qoladi. Shaharga kirganda sekin yuryapman deb o'ylaysiz. Bu qanday aldanish?
+y789|Daraxtlar yoki tepalik shamolni to'sib turardi, birdan tugadi. O'sha lahzada mashinaga nima bo'ladi? Qayerda shunday o'tish bor?
+y793|Gazni qattiq bosganingiz uchun sirpandingiz. Sababni kamaytirsangiz, natija ham kamayadi. Demak oyog'ingiz nima qiladi?
+y797|Birinchi tomchilar yo'ldagi chang va moy bilan aralashib, sovunga o'xshab qoladi. Eng sirpanchiq payt aynan shu. Nima qilasiz?
+y806|Birdan gaz, birdan tormoz, yoqilg'i bekorga yonadi. Motorga mehr bilan munosabat qanday bo'ladi?
+y812|G'ildirak suv ustida suzyapti. Keskin tormoz yoki rul foyda bermaydi. Tezlikni yumshoq kamaytirishning yana qanday yo'li bor?
+y814|Qiyalikda turibsiz. Mashina o'zi yurib ketmasligi uchun maxsus tormoz bor. Uni qo'l bilan tortasiz.
+y838|Pastlik qancha tik bo'lsa, mashina shuncha tezlashadi. Uni ushlab turish uchun motor kuchliroq qarshilik qilsin. Qaysi uzatma ko'proq ushlaydi?
+y842|Tejamkor haydovchi shoshmaydi. Tezlashishi ham, sekinlashishi ham silliq. Keskin so'zi yo'q javobni toping.
+y848|Kim bo'lak almashtiryapti yoki burilyapti? Katta mashina bo'lsa ham, qoida bir xil. Kattasining yo'liga qarang.
+y849|Asosiy bo'lakda sekinlashsangiz, orqadagi uriladi. Shuning uchun maxsus bo'lak qurilgan. Demak avval nima, keyin nima?
+y851|Suv ko'p, g'ildirak yo'lni ushlamayapti. Oyoq tormozi sirpantiradi. Gazni qo'yib yuborsangiz, motor o'zi nima qiladi?
+y853|Uzun transport burilganda orqasi yo'lni qisqartirib o'tadi. Tirkama mashina izidan yuradimi yoki ichkariroqdanmi?
+y864|Tez yurganda yon tomondagi daraxtlar xiralashadi, faqat oldingiz ko'rinadi. Xuddi quvurdan qaragandek. Bu qanday o'zgarish?
+y865|Tormoz yo'lida o'ylash vaqti hisoblanmaydi. Demak u qaysi harakatdan boshlanadi va qayerda tugaydi?
+y871|Mashinaning oldi tortadi, orqasi yonga ketyapti. Tormoz yomonlashtiradi. Oldinga tortib chiqarish uchun nimani ohista bosasiz?
+y872|Ko'zingiz ko'rdi, miyangiz tushundi, oyog'ingiz qimirladi. Bunga juda oz vaqt ketadi. Bir marta, bir, deb ayting.
+y886|O'ng g'ildiraklar ho'l yoqada, chaplari asfaltda. Tormoz bersangiz, mashina aylanib ketadi. Unda qanday qaytasiz, keskinmi yoki yumshoqmi?
+y891|Tik nishab, motor bilan ushlab tushyapsiz. Yuqori uzatmada mashina qochib ketadi. Nishab tiklashgan sari uzatmani nima qilasiz?
+y897|Kimning yo'li o'zgaryapti, mototsiklningmi yoki boshqasiningmi? Bo'lak almashtirayotgan yoki chapdagi kutadi.
+y898|Yarmi ho'l, yarmi quruq yo'lda tormoz juda xavfli. Rulni ham silkitmang. Yumshoq qaytishni tasvirlagan javobni toping.
+y901|Siz o'z bo'lagingizda to'g'ri ketyapsiz. U esa sizning bo'lagingizga kirmoqchi. Kim yo'lini o'zgartiryapti, shu kutadi.
+y929|Yo'l yoqasi ho'l, g'ildiraklar har xil ushlaydi. Ikki narsadan saqlaning, keskin tormoz va keskin rul. Qolgan yo'l qanday?
+y934|Oldingi uzatmali mashinada old g'ildirak tortadi. Orqasi sirpansa, ozgina gaz uni to'g'rilaydi. Tormozni aytgan javoblarni chiqarib tashlang.
+y935|ABS sehrgar emas. U tormozda rulni boshqarishga yordam beradi. Burilishga katta tezlikda kirsangiz-chi?
+y941|Yo'lovchi va yuk mashinani balandroq va og'irroq qiladi. Burilishda qaysi holat eng yengil va past?
+y942|Orqaga yurish xavfli joylarni eslang, chorraha, ko'prik, tunnel, o'tish joyi. Har variantda shulardan bormi?
+y943|Bir yuz sakkizni uch butun oltidan oltiga bo'ling. Dumaloq son chiqadi. Bu uch qavatli uy balandligidan uzunroq masofa.
+y948|Yon hududdan foydalanib qayrilyapsiz. Katta yo'lga orqa bilan chiqish xavfli, oldi bilan chiqish esa yaxshi. Rasmlarni shu bo'yicha solishtiring.
+y951|Yo'l belgisi va chiziqlarga qarang. Chapga burilgandan keyin bo'lak tanlash cheklanganmi yoki erkinmi?
+y952|Qaysi rasmda haydovchi katta yo'lga oldi bilan chiqyapti va yo'lni ko'rib turibdi? Orqa bilan oqimga chiqish xavfli.
+y959|Mashina yurib ketsa, g'ildirak bordyurga tiralib qolishi kerak. Pastga qaragan bo'lsa bir tomonga, tepaga qaragan bo'lsa boshqa tomonga buriladi. Rasmlarni tasavvur qiling.
+y964|Kichkina sirpanchiq joy. Tormoz, gaz yoki rulga tegsangiz, sirpanasiz. Hech narsani o'zgartirmasangiz-chi?
+y1000|Tirkama tormozsiz, u orqadan itaradi. To'xtash uchun bosib o'tiladigan yo'l qisqaradimi yoki aksincha?
+y1033|Ikkalasi bir vaqtda qayrilyapti, ya'ni teng. O'ng tomon qoidasini qo'llang. Avtobusning o'ngida kim bor?
+y1035|Siz turargohdan chiqyapsiz, u esa yo'lda ketyapti yoki o'ng tomoningizda. Harakatga yangi qo'shilayotgan nima qiladi?
+y1050|Har mashinaning yo'nalishini chizib ko'ring. Kim boshqasining yo'liga kirib boryapti yoki kimning o'ngida mashina bor?
+y1059|Kim o'z bo'lagida to'g'ri ketyapti, kim esa o'zgartiryapti? Ikkalasi o'zgartirsa, o'ng tomondagi ustun.
+y1060|Kim manyovr qilyapti, kim to'g'ri ketyapti? Yengil avtomobil kichik bo'lgani uchun imtiyoz olmaydi. Yo'liga qarang.
+y1139|Burilishda kerakli bo'lakdan boshlab, kerakli bo'lakka tushish kerak. Ikki yo'nalishni alohida tekshiring, ikkalasi ham to'g'rimi?
+y1147|Qayrilish yo'lidagi chiziqni ko'ring. Uzluksiz bo'lsa, mumkin emas. Orolcha yoki belgi qaysi tomondan aylanishni ko'rsatyapti?
+y1204|Qora mashina boshqalarni keskin tormoz berishga majbur qilyaptimi? Bu oddiy bo'lak almashtirish emas. Unga qanday nom beriladi?
+y1209|Oldinda nimadir bo'lishi mumkin, lekin hali aniq emas. Birdan tormoz ham, beparvolik ham yomon. O'rtacha tayyorgarlik qanday bo'ladi?
+y1211|Bordyur yo'q. Mashina yurib ketsa, yo'l o'rtasiga emas, chetga chiqib ketishi kerak. G'ildiraklar qaysi tomonga qarasin?
+y1215|Har ikki haydovchining chiqqan va tushgan bo'lagini ko'ring. Chapga burilgandan keyin bo'lak tanlash erkinroq bo'ladi.
+y1221|Har rasmda qayrilishni taqiqlaydigan narsa bormi, belgi, uzluksiz chiziq, o'tish joyi? Ikkitasida bor, bittasida yo'q.

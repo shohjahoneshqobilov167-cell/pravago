@@ -16,11 +16,10 @@ def done(k):
     return a.endswith(voicelib.name_of(k)) and os.path.exists(os.path.join(BASE, "site", a))
 
 
-Q = [key(j) for j in sorted(JOBS, key=lambda j: j["kind"] == "sign") if (M.get(key(j)) or {}).get("text")]
+Q = sorted((k for k in M if M[k].get("text") and k[:2] in ("q_", "si")), key=lambda k: k[0] == "s")
 nx = os.path.join(BASE, "need_cross.json")
 if os.path.exists(nx):
     print("CHORRAHA ROYXATDA YOQ", [i for i in json.load(open(nx)) if f"q_{i}_x2" not in M][:40], flush=True)
-print("MATNSIZ", len(JOBS) - len(Q), flush=True)
 ONLY = os.environ.get("ONLY", "")   # "sign_" yoki "q_"
 Q = [k for k in Q if k.startswith(ONLY) and not done(k)]
 print("NAVBAT", len(Q), flush=True)
@@ -87,4 +86,4 @@ for t in T:
 for t in T:
     t.join()
 json.dump(M, open(MAN + ".tmp", "w"), ensure_ascii=False); os.replace(MAN + ".tmp", MAN)
-print("TUGADI", sum(1 for k in M if done(k)), "/", len(JOBS), flush=True)
+print("TUGADI", sum(1 for k in M if done(k)), "/", len(M), flush=True)

@@ -1211,11 +1211,12 @@ async function apPlay(key){const a=AV[key];if(!a||a.loading)return;
 async function apText(key){const a=AV[key];if(a.req.kind==='sign'&&SGT[a.req.id]){a.text=SGT[a.req.id];render();return}
  try{const r=await fetch(TGAPI+'/api/ai/voice',{method:'POST',headers:{...authH(),'Content-Type':'application/json'},body:JSON.stringify(a.req)});const j=await r.json();if(!r.ok)throw new Error(j.error||'Xato '+r.status);a.text=j.text;a.err=''}catch(e){a.err=e.message}render()}
 const qImgPath=q=>{const m=(q.img||'').match(/src="(img\/(?:q|cq)\/[^"]+)"/);return m?m[1]:''};
-const qPlayer=q=>aplayer('q_'+q.id,{kind:'q',id:q.id,q:q.q,o:q.o,ok:q.o[0],img:qImgPath(q),cross:isCross(q)?1:0},isCross(q)?'Chorraha izohi':'Savol izohi');
+const hasHint=q=>!!q&&q.t!==13&&(isCross(q)||/^y\d+$/.test(q.id));
+const qPlayer=q=>aplayer('q_'+q.id,{kind:'q',id:q.id,q:q.q,o:q.o,ok:q.o[0],img:qImgPath(q),cross:1},tx('Maslahat','Подсказка'));
 const sPlayer=s=>aplayer('s_'+s.f,{kind:'sign',id:s.f,name:s.n,code:s.code,cat:s.c,m:s.m||''},'Belgi izohi');
-{const _q=vQuiz;vQuiz=function(){let h=_q();if(!quiz||quiz.mode==='real')return h;const it=quiz.items[quiz.v??quiz.i];const q=it&&QI[it.id];if(!q)return h;
- const ans2=quiz.v!=null||quiz.picked!=null;if(!ans2&&!isCross(q))return h;
- const ix=quiz.v??quiz.i,pk=quiz.picks[ix],wr=pk!=null&&it.opts[pk]!==q.o[0],cr=isCross(q);if(q.t!==13&&cr){const pl=`<div class="apwrap"><div class="aph">${IC.ai} Qanday topiladi — ovozli maslahat</div>${qPlayer(q)}</div>`;
+{const _q=vQuiz;vQuiz=function(){let h=_q();if(!quiz||quiz.mode==='real'||quiz.mode==='exam')return h;const it=quiz.items[quiz.v??quiz.i];const q=it&&QI[it.id];if(!q)return h;
+ const ans2=quiz.v!=null||quiz.picked!=null;if(!ans2&&!hasHint(q))return h;
+ const ix=quiz.v??quiz.i,pk=quiz.picks[ix],wr=pk!=null&&it.opts[pk]!==q.o[0],cr=hasHint(q);if(q.t!==13&&cr){const pl=`<div class="apwrap"><div class="aph">${IC.ai} Qanday topiladi — ovozli maslahat</div>${qPlayer(q)}</div>`;
   h=h.includes('class="pic')?h.replace(/(<div class="pic[^"]*">[\s\S]*?)(<\/div>)/,'$1'+pl+'$2'):h.replace('<div class="next nav2">',pl+'<div class="next nav2">')}
  else{const s=sgOf(q);if(s)h=h.replace(/(<div class="pic[^"]*">[\s\S]*?)(<\/div>)/,'$1'+`<div class="apwrap">${sPlayer(s)}</div>`+'$2')}
  return h}}
