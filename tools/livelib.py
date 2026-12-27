@@ -26,9 +26,14 @@ def say(text, model, key, voice="Sulafat", system=SOFT, timeout=150):
         ws.send(json.dumps({"setup": {"model": "models/" + model, "generationConfig": {"responseModalities": ["AUDIO"],
                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}},
                 "systemInstruction": {"parts": [{"text": system}]}, "outputAudioTranscription": {}}}))
-        t0 = time.time(); pcm = b""; tr = ""; sent = False
+        t0 = time.time(); pcm = b""; tr = ""; sent = False; gen = False; ws.settimeout(25)
         while time.time() - t0 < timeout:
-            raw = ws.recv()
+            try:
+                raw = ws.recv()
+            except websocket.WebSocketTimeoutException:
+                if gen or (pcm and ratio(text, tr) >= 0.97):   # ovoz to'liq keldi, faqat turnComplete kechikyapti
+                    break
+                raise RuntimeError(f"jim qoldi: {round(len(pcm) / 48000)}s, matn {len(tr)}/{len(text)}")
             if not raw:
                 raise RuntimeError("yopildi")
             m = json.loads(raw)
@@ -41,6 +46,8 @@ def say(text, model, key, voice="Sulafat", system=SOFT, timeout=150):
                 if d and "audio" in d.get("mimeType", ""):
                     pcm += base64.b64decode(d["data"])
             tr += (c.get("outputTranscription") or {}).get("text", "")
+            if c.get("generationComplete"):
+                gen = True; ws.settimeout(2.5)
             if c.get("turnComplete"):
                 break
         else:
