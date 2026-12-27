@@ -1074,3 +1074,17 @@ y1222|Yo'lka yoki chorraha, kim burilyapti? Avtomobil burilib, velosipedchi yoki
 y1226|Belgidagi o'qlar yoki taqiqlar qaysi ikki harakatni yopgan? Javobda, tashqari, so'ziga e'tibor bering.
 y1230|Mashina og'ir. Yon yo'llarning boshidagi belgilarni o'qing, ularda yuk mashinasi bormi? Taqiqlangan tomonlar so'ralyapti.
 y1231|Yo'lda bochka yotibdi. Chapdan aylansangiz, qarshi bo'lakka chiqasiz. Xavfsizroq tomon qaysi?
+drv_0|Birinchi mashq. Kamarni taqing, chap chiroqni yoqing, qo'l tormozini tushiring va yo'lga chiqing.
+drv_1|Oldinda piyodalar o'tish joyi. Chiziqqacha to'xtang va uch soniya kuting.
+drv_2|Estakada. Qiyalikda to'xtang, keyin orqaga ketmasdan qo'zg'aling.
+drv_3|To'qson gradusli burilishlar. Sekin yuring, chiziqni bosmang.
+drv_4|Boksga orqa bilan kiring. Boksdan o'tib to'xtang, orqaga uzatmani tanlang va rulni o'ngga buring.
+drv_5|Chorraha. O'ng chiroqni yoqing va svetoforga qarang.
+drv_6|Ilon izi. Konuslarni navbat bilan aylanib o'ting, tegib ketmang.
+drv_7|Parallel parkovka. Joydan o'tib to'xtang va orqaga sekin kiring.
+drv_8|Temir yo'l kesishmasi. Chiziqda to'xtang, uch soniya kuting va ikki tomonga qarang.
+drv_9|Tezlashish bo'lagi. Gazni bosing, oxirida yana sekinlang.
+drv_10|Diqqat! Signal chalinsa, darhol to'xtang va avariya chirog'ini yoqing.
+drv_11|Oxirgi mashq. O'ng chiroqni yoqing, belgilangan joyda to'xtang va qo'l tormozini torting.
+drv_pass|Tabriklayman! Topshirdingiz, zo'r haydadingiz.
+drv_fail|Bu safar bo'lmadi. Xafa bo'lmang, xatolarni ko'rib, yana urinib ko'ring.
