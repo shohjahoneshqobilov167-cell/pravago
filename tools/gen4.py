@@ -54,9 +54,11 @@ def work(n):
             try:
                 pcm, tr = livelib.say(voicelib.lat2(t), m, kk, voice=voicelib.VOICE, system=voicelib.YIGIT, timeout=60)
                 sec0 = len(pcm) / 48000; r = livelib.ratio(t, tr)
-                if r < 0.9 or sec0 < len(t) / 26:
+                if sec0 < len(t) / 26 or not pcm:
                     print(f"{n} {k} RAD {r:.2f} {sec0:.0f}s {m}", flush=True); continue
                 pcm = voicelib.trim(pcm); b = voicelib.mp3(pcm); h = voicelib.hear(b, kk); q = voicelib.same(t, h) if h else -1
+                if q < 0 and r < 0.9:
+                    continue
                 if best is None or q > best[0]:
                     best = (q, b, len(pcm) / 48000, m)
                 bad = 0
