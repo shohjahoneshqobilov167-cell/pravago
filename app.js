@@ -459,7 +459,7 @@ function vMe(){
  <p class="pg">Seriya nishonlari</p><div class="card">${vBadges()}</div>
  ${passed?'<div class="card psd">🎓 <b>Siz imtihondan o\'tgansiz — tabriklaymiz!</b></div>':'<button class="btn acc full" style="margin-top:18px" data-act="passed">🎓 Men imtihondan o\'tdim!</button>'}
  ${INTG?'':'<button class="btn ghost full" style="margin-top:18px;color:var(--no)" data-act="logout">⎋ Chiqish</button>'}
- <p class="note" style="margin-top:18px;text-align:center">PRAVA.GO · ${BANK.length} savol · versiya 2.0</p></div>`;
+ <p class="note" style="margin-top:18px;text-align:center">PRAVA.GO · ${BANK.length} savol · versiya ${(document.querySelector('script[src*="app.js"]')||{}).src?.split('v=')[1]||'2'}${IS_ADMIN?' · admin PRO':''}</p></div>`;
 }
 function vQuiz(){
  const fk=quiz.i+':'+(quiz.v??'')+':'+(quiz.picked!=null);const fresh=vQuiz._k!==fk&&quiz.picked==null&&quiz.v==null;vQuiz._k=fk;
@@ -1434,8 +1434,7 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
  const W='<div class="wrap hm hm2">',i=h.indexOf(W);return i>=0?h.slice(0,i+W.length)+b+h.slice(i+W.length):b+h}}
 acts.nudge=()=>openSheet(vNudge);
-/* v81: versiya belgisi (qaysi versiya ochilganini tekshirish uchun) */
-{const _vm=vMe;vMe=function(){return _vm()+`<p class="vtag">Prava.Go · v${(document.querySelector('script[src*="app.js"]')||{}).src?.split('v=')[1]||'?'}${IS_ADMIN?' · admin (PRO)':''}</p>`}}
+
 
 {const _vl2=vLearn;vLearn=function(){const h=_vl2();const c=`<button class="card rlcard" data-act="tab" data-v="reels"><span class="rli">▶</span><span class="tx"><b>Reels</b><small>${tx("Qisqa foydali postlar — varaqlab ko'ring","Короткие полезные посты — листайте")}</small></span>${IC.chev}</button>`;
  const k=h.indexOf('</div>',h.indexOf('<div class="head"'));if(k<0)return h;const k2=h.indexOf('</div>',k+6);return h.slice(0,k2+6)+c+h.slice(k2+6)}}
