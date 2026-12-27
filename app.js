@@ -1186,7 +1186,8 @@ function apSync(){const k=AVk;if(!k||!AVa)return;const p=AVa.duration?AVa.curren
  document.querySelectorAll(`.apt[data-k="${k}"]`).forEach(t=>t.textContent=fmtT(AVa.currentTime)+' / '+fmtT(AVa.duration))}
 /* bitta Audio element: telefonda birinchi bosish paytida ochiladi, ovoz keyinroq tayyor bo'lsa ham ijro etadi */
 const APE=new Audio();const SIL='data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQQAAAAAAAAA';
-APE.addEventListener('timeupdate',()=>AVk&&apSync());APE.addEventListener('loadedmetadata',()=>{if(AVk&&AV[AVk]){AV[AVk].dur=APE.duration;apSync()}});['ended','pause','play'].forEach(e=>APE.addEventListener(e,()=>{if(AVk)render()}));
+APE.addEventListener('timeupdate',()=>AVk&&apSync());APE.addEventListener('loadedmetadata',()=>{if(AVk&&AV[AVk]){AV[AVk].dur=APE.duration;apSync()}});const apBtn=()=>document.querySelectorAll('.aplay[data-k] .apb').forEach(b=>{const k=b.dataset.v;if(b.dataset.act!=='apl'||(AV[k]&&AV[k].loading))return;b.innerHTML=k===AVk&&!APE.paused?IPAUSE:IPLAY});
+['ended','pause','play'].forEach(e=>APE.addEventListener(e,()=>{if(AVk)apBtn()}));
 const APR=1.12;APE.defaultPlaybackRate=APR;let APU='';
 const apSet=u=>{if(APU!==u||APE.src!==u){APU=u;APE.preload='auto';APE.src=u}APE.playbackRate=APR};
 /* ovoz fayli nomi serverdagidek hisoblanadi va savol ochilishi bilan yuklab qo'yiladi */
@@ -1195,7 +1196,7 @@ async function apPre(key){const a=AV[key];if(!a||a.pre||a.audio||!window.crypto|
   if(APE.paused&&!Object.values(AV).some(x=>x.loading)&&document.querySelector(`.aplay[data-k="${key}"]`)){AVk=null;AVa=null;apSet(TGAPI+'/w/'+a.cand)}}catch(e){}}
 async function apStart(key){const a=AV[key];AVa=APE;AVk=key;if(KA)KA.pause();apSet(TGAPI+'/w/'+a.audio);if(APE.ended)APE.currentTime=0;try{await APE.play()}catch(e){if(a.fast){const er=APE.error;if(er||e.name==='NotSupportedError'){a.fast=0;a.cand='';a.audio='';AVk=null;APU='';return apPlay(key)}}render();toast(tx("Ovoz tayyor — ▶ ni bosing","Готово — нажмите ▶"))}}
 async function apPlay(key){const a=AV[key];if(!a||a.loading)return;
- if(AVk===key&&AVa&&a.audio){if(AVa.paused){AVa.play().catch(()=>{})}else{AVa.pause()}render();return}
+ if(AVk===key&&AVa&&a.audio){if(AVa.paused){AVa.play().catch(()=>{})}else{AVa.pause()}apBtn();return}
  AVk=null;APE.pause();
  if(!a.audio&&a.cand){a.audio=a.cand;a.fast=1}
  if(a.audio)return apStart(key);
