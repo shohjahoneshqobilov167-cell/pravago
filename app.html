@@ -1062,14 +1062,30 @@ nav.tabs .bub::before{width:calc(100% - 6px)!important;height:100%!important;bor
 .pn:has(.pbub){margin-top:22px}
 @keyframes pnp{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
 @media (prefers-reduced-motion:reduce){.pnb.cur{animation:none}}
+/* v80 Reels */
+.rlcard{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:0 0 14px;padding:14px 16px;background:linear-gradient(135deg,#3A506B,#1C2541)!important}
+.rlcard .rli{display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:linear-gradient(135deg,#5BC0DE,#D97706);color:#0B132B;font-size:16px;flex:none}
+.rlcard .tx{flex:1}.rlcard .tx b{display:block}.rlcard .tx small{color:#C9D6E6}
+.rlw{position:fixed;inset:0;z-index:60;background:#000}
+.rls{height:100%;overflow-y:auto;scroll-snap-type:y mandatory;-webkit-overflow-scrolling:touch;overscroll-behavior:contain}
+.rl{position:relative;height:100dvh;scroll-snap-align:start;scroll-snap-stop:always;overflow:hidden;display:flex;align-items:flex-end}
+.rlbg{position:absolute;inset:0;background:#1C2541 center/cover no-repeat}
+.rlsh{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.15) 30%,rgba(11,19,43,.92) 78%)}
+.rlc{position:relative;padding:0 20px calc(28px + env(safe-area-inset-bottom));color:#fff;max-width:640px;margin:0 auto;width:100%}
+.rlc h2{margin:6px 0 8px;font-size:22px;line-height:1.25}
+.rlc p{margin:0 0 14px;font-size:15px;line-height:1.55;white-space:pre-line;color:#E6ECF5}
+.rln{font-size:12px;font-weight:800;opacity:.7}
+.rlb{display:flex;gap:10px}.rlb .btn{flex:1;justify-content:center;text-decoration:none}
+.rlx{position:fixed;top:calc(14px + env(safe-area-inset-top));right:14px;z-index:61;width:40px;height:40px;border-radius:50%;border:0;background:rgba(0,0,0,.45);color:#fff;display:grid;place-items:center}
+.rlx svg{width:20px;height:20px}
 
 </style>
 </head>
 <body>
 <div id="root"><p style="padding:24px">Yuklanmoqda…</p></div>
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
-<script src="bank.js?v=79"></script>
-<script src="data.js?v=79"></script>
-<script src="app.js?v=79"></script>
+<script src="bank.js?v=80"></script>
+<script src="data.js?v=80"></script>
+<script src="app.js?v=80"></script>
 </body>
 </html>

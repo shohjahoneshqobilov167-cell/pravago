@@ -736,7 +736,7 @@ function render(){
  if(!INTG&&!(prof&&(prof.tok||prof.guest))){root.innerHTML=vLogin();return}
  if(!prof){root.innerHTML=vOnboard();return}
  const inQ=tab==='quiz'||tab==='result'||tab==='duel'||tab==='chat';
- const v=({path:vPath,bilets:vBilets,bank:vBank,today:vToday,train:vTrain,signs:vSigns,learn:vLearn,me:vMe,quiz:vQuiz,result:vResult,cat:vCat,qpage:vQPage,duel:vDuel,chat:vChat,cheat:vCheat,centers:vCenters,instr:vInstr,faq:vFaq,ai:vAI,ach:vAch,lb:vLB,ref:vRef}[tab]||vToday)();
+ const v=({reels:vReels,path:vPath,bilets:vBilets,bank:vBank,today:vToday,train:vTrain,signs:vSigns,learn:vLearn,me:vMe,quiz:vQuiz,result:vResult,cat:vCat,qpage:vQPage,duel:vDuel,chat:vChat,cheat:vCheat,centers:vCenters,instr:vInstr,faq:vFaq,ai:vAI,ach:vAch,lb:vLB,ref:vRef}[tab]||vToday)();
  if(tab==='learn'&&ytOn&&ytCur!=null&&!sheet){const yb=document.getElementById('ytbox');if(yb&&yb.dataset.v===VC[ytCur][0])return}
  root.innerHTML=`<div class="shell" ${inQ?'style="display:block"':''}>${inQ?'':`<nav class="tabs" aria-label="Bo'limlar"><div class="brand"><span class="mk"><img src="img/logo-mk.png" alt="" style="width:100%;height:100%;border-radius:inherit;display:block"></span><span>Prava.Go</span></div>${NAV.map(n=>`<button class="${tab===n[0]||(n[0]==='train'&&(tab==='cat'||tab==='qpage'))?'on':''}" data-act="tab" data-v="${n[0]}"><span class="ic">${IC[n[2]]}</span>${n[1]}</button>`).join('')}</nav>`}<main class="${tab!==render._t?'anim':''}" ${inQ?'style="padding-bottom:40px"':''}>${v}</main></div>`;
  if(tab==='result'&&quiz&&quiz.done&&render._rs!==quiz.done){render._rs=quiz.done;const sc=root.querySelector('.score[data-count]');if(sc&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const to=+sc.dataset.count,sp=sc.querySelector('span').outerHTML,t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/700),e=1-Math.pow(1-k,3);sc.innerHTML=Math.round(to*e)+sp;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)}}
@@ -1141,7 +1141,7 @@ function snowOn(){if(!NY||document.getElementById('snow')||matchMedia('(prefers-
  let fr=0,clr=false;(function f(){fr++;if(!document.hidden&&tab==='today'&&!sheet){clr=false;if(fr%2){requestAnimationFrame(f);return}x.clearRect(0,0,W,H);x.fillStyle='rgba(255,255,255,.85)';for(const p of F){p.y+=p.v*2;p.w+=.04;p.x+=Math.sin(p.w)*.8;if(p.y>H){p.y=-5;p.x=Math.random()*W}x.beginPath();x.arc(p.x,p.y,p.r,0,7);x.fill()}}else if(!clr){x.clearRect(0,0,W,H);clr=true}if(document.hidden||tab!=='today'){setTimeout(()=>requestAnimationFrame(f),400);return}requestAnimationFrame(f)})()}
 snowOn();
 /* --- bo'limlar, sahifalar va tugmalar --- */
-SECS.splice(1,0,['ai','AI yordamchi','#3A506B','tab','ai']);
+SECS.splice(1,0,['ai','AI yordamchi','#3A506B','tab','ai']);SECS.splice(2,0,['play','Reels','#D97706','tab','reels']);
 SECS.push(['cup','Reyting','#D97706','tab','lb'],['medal','Yutuqlar','#D97706','tab','ach'],['gift',"Do'st taklif",'#3A506B','tab','ref']);
 {const _t=vToday;vToday=function(){return nyBanner()+_t()}}
 {const _m=vMe;vMe=function(){let h=_m();h=h.replace('<p class="pg">Sizning tarifingiz</p>',statCard()+'<p class="pg">Sizning tarifingiz</p>');
@@ -1434,6 +1434,17 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
  const W='<div class="wrap hm hm2">',i=h.indexOf(W);return i>=0?h.slice(0,i+W.length)+b+h.slice(i+W.length):b+h}}
 acts.nudge=()=>openSheet(vNudge);
+{const _vl2=vLearn;vLearn=function(){const h=_vl2();const c=`<button class="card rlcard" data-act="tab" data-v="reels"><span class="rli">▶</span><span class="tx"><b>Reels</b><small>${tx("Qisqa foydali postlar — varaqlab ko'ring","Короткие полезные посты — листайте")}</small></span>${IC.chev}</button>`;
+ const k=h.indexOf('</div>',h.indexOf('<div class="head"'));if(k<0)return h;const k2=h.indexOf('</div>',k+6);return h.slice(0,k2+6)+c+h.slice(k2+6)}}
+/* v80: Reels — kanaldagi foydali postlar vertikal lenta ko'rinishida (/api/news) */
+let RL=null;async function rlPull(){try{const r=await fetch(TGAPI+'/api/news?limit=30');const j=await r.json();RL=(j&&j.items)||[]}catch(e){RL=[]}if(tab==='reels')render()}
+const rlTxt=h=>{const d=document.createElement('div');d.innerHTML=String(h||'').replace(/<br\s*\/?>/gi,'\n').replace(/<\/(p|blockquote)>/gi,'\n');return (d.textContent||'').replace(/\n{3,}/g,'\n\n').trim()};
+function vReels(){if(RL===null){rlPull();return `<div class="wrap">${back}<div class="head"><h1>Reels</h1></div><div class="card"><p class="mut">${tx('Yuklanmoqda…','Загрузка…')}</p></div></div>`}
+ if(!RL.length)return `<div class="wrap">${back}<div class="head"><h1>Reels</h1></div><div class="card"><p class="mut">${tx("Hozircha post yo'q. Tez orada shu yerda paydo bo'ladi.","Пока нет постов. Скоро появятся.")}</p></div></div>`;
+ return `<div class="rlw"><button class="rlx" data-act="tab" data-v="learn" aria-label="${tx('Yopish','Закрыть')}">${IC.x}</button><div class="rls">${RL.map((it,i)=>{const t=rlTxt(it.html),ln=t.split('\n'),ttl=ln[0]||'',body=ln.slice(1).join('\n').trim();
+  return `<article class="rl"><div class="rlbg" style="background-image:url('${TGAPI}${it.img}')"></div><div class="rlsh"></div><div class="rlc"><span class="rln">${i+1}/${RL.length}</span><h2>${esc(ttl)}</h2><p>${esc(body.slice(0,420))}${body.length>420?'…':''}</p>
+  <div class="rlb"><button class="btn acc" data-act="start" data-v="smart">${tx('Mashq qilish','Тренироваться')}</button><a class="btn ghost" href="${esc(it.link)}" target="_blank" rel="noopener">${tx('Kanalda','В канале')}</a></div></div></article>`}).join('')}</div></div>`}
+
 /* v79: Yo'l xaritasi — mavzular bo'limlarga, bo'limlar 20 savollik darslarga bo'lingan; ✓ tugagan, BOSHLASH — navbatdagi, 🔒 — keyingilar */
 function pathData(){const U=[];let cur=null,gi=0;
  BT.forEach((t,ui)=>{const L=BANK.filter(q=>q.t===t),n=Math.ceil(L.length/20),les=[];
