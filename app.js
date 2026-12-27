@@ -1643,7 +1643,7 @@ document.addEventListener('visibilitychange',()=>{if(document.hidden&&KC&&KC.rea
  const i=h.indexOf('<button class="card ex2"');return i>0?h.slice(0,i)+b+h.slice(i):h}}
 
 /* v94: 3D avtodrom (VIP) — drive.js faqat ochilganda yuklanadi */
-{let ld=null;const nn=(document.querySelector('script[src*="app.js"]')||{src:''}).src.split('v=')[1]||'1';
+{let ld=null;const nn=(document.querySelector('script[src^="app.js"]')||{src:''}).src.split('v=')[1]||'1';
 const get=()=>window.PDRIVE?Promise.resolve():ld||(ld=new Promise((ok,no)=>{const s=document.createElement('script');s.src='drive-'+nn+'.js';s.onload=ok;s.onerror=()=>{ld=null;s.remove();no()};document.head.appendChild(s)}));
 acts.drive=()=>{if(!isVip())return vipLock(tx('3D avtodrom','3D автодром'),tx("Amaliy imtihonni telefonda haydab mashq qiling: 12 ta mashq, estakada, boks, ilon izi, parkovka va jarima ballari.","Практический экзамен на телефоне: 12 упражнений, эстакада, бокс, змейка, парковка и штрафные баллы."));
  try{APE.pause()}catch(e){}toast(tx('Avtodrom yuklanmoqda…','Автодром загружается…'));get().then(()=>PDRIVE.open({api:TGAPI,ru:tx(0,1)===1,onClose:()=>render()})).catch(()=>toast(tx("Yuklanmadi. Internetni tekshiring.","Не загрузилось. Проверьте интернет.")))};
