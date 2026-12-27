@@ -46,7 +46,7 @@ const solved=()=>Object.values(ans).filter(v=>v===1).length;
 const wrongIds=()=>Object.keys(ans).filter(k=>ans[k]===0&&QI[k]);
 let PLAN='free',IS_ADMIN=false,PUNTIL=null,PSINCE=null;                       // free | vip | max — faqat server (bot) tasdiqlaydi
 const TGAPI=(()=>{const v=new URLSearchParams(location.search).get('tgapi')||'';return /^https:\/\/[\w.-]+(:\d+)?$/.test(v)?v:'https://00001111.pythonanywhere.com'})();
-const isPro=()=>PLAN==='vip'||PLAN==='max'||!!(API&&prof&&prof.pro);
+const isPro=()=>PLAN==='vip'||PLAN==='max'||IS_ADMIN||!!(API&&prof&&prof.pro);
 const FREE_Q=20,FREE_S=20;
 const usage=()=>{const u=st.get('usage',{});return u.date===today()?u:{date:today(),q:0,s:0}};
 const remain=()=>{if(isPro())return{q:1e9,s:1e9};const u=usage();return{q:Math.max(0,FREE_Q-u.q),s:Math.max(0,FREE_S-u.s)}};
@@ -1434,6 +1434,9 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
  const W='<div class="wrap hm hm2">',i=h.indexOf(W);return i>=0?h.slice(0,i+W.length)+b+h.slice(i+W.length):b+h}}
 acts.nudge=()=>openSheet(vNudge);
+/* v81: versiya belgisi (qaysi versiya ochilganini tekshirish uchun) */
+{const _vm=vMe;vMe=function(){return _vm()+`<p class="vtag">Prava.Go · v${(document.querySelector('script[src*="app.js"]')||{}).src?.split('v=')[1]||'?'}${IS_ADMIN?' · admin (PRO)':''}</p>`}}
+
 {const _vl2=vLearn;vLearn=function(){const h=_vl2();const c=`<button class="card rlcard" data-act="tab" data-v="reels"><span class="rli">▶</span><span class="tx"><b>Reels</b><small>${tx("Qisqa foydali postlar — varaqlab ko'ring","Короткие полезные посты — листайте")}</small></span>${IC.chev}</button>`;
  const k=h.indexOf('</div>',h.indexOf('<div class="head"'));if(k<0)return h;const k2=h.indexOf('</div>',k+6);return h.slice(0,k2+6)+c+h.slice(k2+6)}}
 /* v80: Reels — kanaldagi foydali postlar vertikal lenta ko'rinishida (/api/news) */
