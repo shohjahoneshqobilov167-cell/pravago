@@ -26,3 +26,9 @@ for f in os.listdir(voicelib.OUT):
     if f.endswith(".mp3") and f not in use:
         os.remove(os.path.join(voicelib.OUT, f)); dl += 1
 print("TOZALANDI", dl)
+
+# ilovaga belgi: matnlar tayyor, maslahat tugmasi hamma savolda ochiladi
+import base64
+if sum(1 for k in M if k.startswith("q_") and M[k].get("text")) > 1200:
+    open(os.path.join(voicelib.OUT, "ready.png"), "wb").write(base64.b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg=="))
+    print("READY")
