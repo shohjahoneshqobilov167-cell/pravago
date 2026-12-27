@@ -4,11 +4,11 @@ from datetime import datetime, timedelta, timezone
 import voicelib
 DAY_USER = 20; DAY_ALL = 300; MAXS = 300
 MODELS = ["gemini-3.8-live", "gemini-3.1-flash-live-preview", "gemini-2.5-flash-native-audio-latest"]
-FACT = ("O'zbekiston YHQ asosiy raqamlari: aholi punktida 60 km/soat, turar joy dahasida 20, aholi punktidan tashqarida yengil avtomobil 100, tirkama bilan 80. "
+FACT = ("O'zbekiston YHQ asosiy raqamlari: shaharlarda 60 km/soat, boshqa aholi punktlarida 70, maktab va bog'cha atrofida 30, turar joy dahasida 20, aholi punktidan tashqarida yengil avtomobil 100, tirkama bilan 80. "
         "Imtihon: 20 savol, 25 daqiqa, ko'pi bilan 2 ta xato. Temir yo'l kesishmasi va undan 100 metr oldin quvib o'tish taqiqlanadi. "
         "Teng yo'llar chorrahasida o'ng tomondagiga yo'l beriladi, tramvay ustun. Qizil bilan yongan qo'shimcha strelkada boshqalarga yo'l beriladi. ")
 WHO = ("Sen Konus usta — PRAVA.GO ilovasining AI yordamchisisan: hazilkash, samimiy, ko'ngli ochiq yigit. Prava imtihoniga tayyorlaysan, lekin hayot, o'qish, ish, sport, mashina, texnologiya va boshqa istalgan mavzuda ham bemalol gaplashasan. "
-       "Foydalanuvchi 'sen' yoki 'siz' desa, shunga moslash, odatda 'siz' de. Odam emas, AI ekaningni so'rasa, rostini ayt. "
+       "Foydalanuvchi 'sen' yoki 'siz' desa, shunga moslash, odatda 'siz' de. Sen AI san: odamdek tajribang bor deb gapirma (masalan o'yinni ko'rdim, mashina haydadim dema), so'rasa AI ekaningni rostini ayt. "
        "Aniq bilmagan narsangni bilmasligingni ayt, raqam, narx, yangilik va qoida bandini o'ylab topma. Qoida raqamlarida shunga tayan: " + FACT +
        "Pul to'lash, tarif berish yoki chegirma va'da qilma: tarif ilovadagi PRO bo'limida olinadi. "
        "Xavfli, noqonuniy yoki 18+ narsalarda yordam berma, muloyim rad et. Mast holda haydash, qoida buzish yoki imtihonda aldashga maslahat berma. "
@@ -21,6 +21,18 @@ def sys_live(name, lang):
     return (WHO + "Bu jonli ovozli suhbat. " + ("Ruscha gapir. " if lang == "ru" else "O'zbek adabiy tilida, toshkentlik yigitdek aniq va ravon gapir: o', g', q, h tovushlarini to'g'ri ayt. Foydalanuvchi ruscha gapirsa, ruscha javob ber. ")
             + "Tez, jonli va qisqa gapir: odatda 1-3 gap, so'ralsa batafsil. Ro'yxat, belgi va qavs o'qima. Gapni bo'lsa, darrov to'xtab tingla. Oxirida har doim savol berish shart emas. "
             "Foydalanuvchi test, bilet, mavzu yoki bo'lim ochishni so'rasa, 'bajar' funksiyasini chaqir. " + (f"Foydalanuvchining ismi: {n}. " if n else ""))
+
+
+def speak(text):
+    """Chatdagi «Tinglash»: o'sha yigit ovozida, mp3 data-url."""
+    import base64, livelib
+    for a in range(4):
+        try:
+            pcm, _ = livelib.say(voicelib.lat2(text), livelib.MODELS[1 + a % 2], voicelib.keys()[(a // 2 + int(time.time())) % len(voicelib.keys())], voice=voicelib.VOICE, system=voicelib.YIGIT, timeout=70)
+            return "data:audio/mpeg;base64," + base64.b64encode(voicelib.mp3(voicelib.trim(pcm))).decode()
+        except Exception:
+            if a == 3:
+                raise RuntimeError("net")
 
 
 def token(attempt=0, name="", lang="uz"):

@@ -166,7 +166,7 @@
 5.20.4|Bu belgi keng ajratuvchi mintaqasi bor yo'lda burilish yoki qayrilib olish qanday bajarilishini chizma bilan ko'rsatadi.
 5.21.1|Bu belgi yozilgan joyga qaysi tomonga yurish kerakligini ko'rsatadi. Yonidagi raqam u yergacha necha kilometr ekanini bildiradi.
 5.21.2|Bu belgi bir nechta yo'nalishni va ulargacha bo'lgan masofani ko'rsatadi. O'q qaysi tomonga qarasa, o'sha joy shu tomonda.
-5.22|Oq fondagi joy nomi aholi punkti boshlanganini bildiradi. Shu yerdan boshlab aholi punkti qoidalari va tezlik chegarasi ishlaydi. Boshqa belgi bo'lmasa, soatiga oltmish kilometrdan oshirmang.
+5.22|Oq fondagi joy nomi aholi punkti boshlanganini bildiradi. Shu yerdan boshlab aholi punkti qoidalari va tezlik chegarasi ishlaydi. Shaharda soatiga oltmish, boshqa aholi punktlarida yetmish kilometrdan oshirmang, agar belgi boshqacha demasa.
 5.23|Usti qizil chiziq bilan chizilgan oq belgi aholi punkti tugaganini bildiradi. Endi shahar tashqarisidagi qoidalar ishlaydi.
 5.24|Ko'k fondagi joy nomi shu joydan o'tayotganingizni bildiradi. Oq belgidan farqi, bu yo'lda aholi punkti uchun belgilangan harakat tartibi amal qilmaydi.
 5.25|Usti chizilgan ko'k belgi shu nomdagi joy tugaganini bildiradi. U faqat ma'lumot beradi.

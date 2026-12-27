@@ -10,6 +10,8 @@ s = s[:i] + '''import konus_ai as _kn  # p52 konus
 _AI_SYS = _kn.SYS_TEXT
 ''' + s[j:]
 s = s.replace('_VOICE_SYS = ("Sen PRAVA.GO', '_VOICE_SYS = ("Sen PRAVA.GO', 1)
+i = s.index('            jj = _gem([{"text": say}], sys_text=None'); j2 = s.index('        except RuntimeError as ex:', i)
+s = s[:i] + '            return _cors(jsonify(audio=_kn.speak(say)))\n' + s[j2:]
 s = s.rstrip('\n') + '''
 
 
