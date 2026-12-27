@@ -1,0 +1,74 @@
+{
+"ok": [
+[
+"Mana bu boshqa gap!",
+"Вот это другое дело!"
+],
+[
+"Barakalla, usta!",
+"Молодец, мастер!"
+],
+[
+"Ha, aynan shunday!",
+"Да, именно так!"
+],
+[
+"Imtihonchi ham qoyil qoladi.",
+"Экзаменатор оценит."
+],
+[
+"Ko'rdingmi? O'qisang bo'ladi!",
+"Видишь? Можешь, когда учишь!"
+]
+],
+"no": [
+[
+"Shu bilan guvohnoma olmoqchimisan?!",
+"И с этим ты хочешь получить права?!"
+],
+[
+"Svetoforni ham shunday ko'rasanmi?",
+"Ты и светофор так видишь?"
+],
+[
+"Imtihonda shunday qilsang — avtobusda yurasan!",
+"Так на экзамене — будешь ездить на автобусе!"
+],
+[
+"Yana bir bor o'qi. Diqqat bilan!",
+"Прочитай ещё раз. Внимательно!"
+],
+[
+"Rulni men bermayman hali!",
+"Руль я тебе пока не доверю!"
+]
+],
+"q": [
+[
+"Savolga diqqat!",
+"Внимание на вопрос!"
+],
+[
+"Shoshma, o'ylab javob ber.",
+"Не спеши, подумай."
+],
+[
+"Qani, ko'raylik-chi…",
+"Ну-ка, посмотрим…"
+],
+[
+"Bu savolda ko'pchilik adashadi.",
+"На этом вопросе многие ошибаются."
+]
+],
+"st": [
+[
+"Ketma-ket 3 ta! Instruktor bo'lasanmi?",
+"3 подряд! В инструкторы метишь?"
+],
+[
+"Zo'r ketyapsan, to'xtama!",
+"Отлично идёшь, не останавливайся!"
+]
+]
+}

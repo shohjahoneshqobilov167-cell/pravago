@@ -198,6 +198,14 @@ todo.sort(key=lambda x: 0 if x[1]["kind"] != "sign" else 1)   # avval chorraha s
 print("NAVBAT", len(todo), "ta; guruh", N, flush=True)
 i = 0; wait = 60
 while i < len(todo):
+    try:   # foydalanuvchilar so'ragan izohlar — navbat boshiga
+        P = os.path.join(BASE, "gen3_prio.txt")
+        if os.path.exists(P):
+            want = list(dict.fromkeys(open(P).read().split())); os.remove(P)
+            rest = todo[i:]; hot = [x for x in rest if x[0] in want]
+            todo[i:] = hot + [x for x in rest if x[0] not in want]
+    except OSError:
+        pass
     g = todo[i:i + N]; t0 = time.time()
     try:
         ok, msg = batch(g)

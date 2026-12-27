@@ -1051,7 +1051,12 @@ Object.assign(IC,{
  tag:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></svg>',
  cup:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M8 4h8v5a4 4 0 0 1-8 0zM8 6H4.5a3 3 0 0 0 3.5 4M16 6h3.5a3 3 0 0 1-3.5 4M12 13v4M8.5 20.5h7M10 17h4"/></svg>'
 });
-const aiPost=async body=>{const r=await fetch(TGAPI+'/api/ai',{method:'POST',headers:{...authH(),'Content-Type':'application/json'},body:JSON.stringify(body)});let j={};try{j=await r.json()}catch(e){}if(!r.ok)throw new Error(j.error||("Xato: "+r.status));return j};
+const aiPost=async body=>{const H={...authH(),'Content-Type':'application/json'};
+ const r=await fetch(TGAPI+'/api/ai',{method:'POST',headers:H,body:JSON.stringify({...body,_img:undefined,async:1})});let j={};try{j=await r.json()}catch(e){}
+ if(!r.ok)throw new Error(j.error||("Xato: "+r.status));if(!j.job)return j;
+ for(let i=0;i<70;i++){await new Promise(z=>setTimeout(z,i<4?900:1800));let q,k={};try{q=await fetch(TGAPI+'/api/ai/job?id='+j.job,{headers:authH()});k=await q.json()}catch(e){continue}
+  if(k.pending)continue;if(!q.ok)throw new Error(k.error||("Xato: "+q.status));return k}
+ throw new Error("AI juda uzoq o'yladi. Qaytadan urinib ko'ring.")};
 const mdx=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/^#{1,4}\s*(.+)$/gm,'<b>$1</b>').replace(/^\s*[-*•]\s+/gm,'• ').replace(/\n/g,'<br>');
 const AIWARN='<small class="aiw">🤖 AI izohi. Huquqiy band va raqamlarni YHQ rasmiy matni bilan tekshiring.</small>';
 let AIH=[],aiBusy=false,REC=null;
@@ -1434,6 +1439,8 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
  const W='<div class="wrap hm hm2">',i=h.indexOf(W);return i>=0?h.slice(0,i+W.length)+b+h.slice(i+W.length):b+h}}
 acts.nudge=()=>openSheet(vNudge);
+{const _m9=vMe;vMe=function(){const h=_m9(),k=h.lastIndexOf('<p class="note"');const b=`<div class="card kset"><b>🚧 ${tx('Konus usta','Конус-мастер')}</b><div><button class="btn ghost" data-act="${kOn()?'konusoff':'konuson'}">${kOn()?tx('Yashirish','Скрыть'):tx("Ko'rsatish",'Показать')}</button><button class="btn ghost" data-act="konussnd">${kSnd()?tx('🔊 Ovoz yoqilgan','🔊 Звук вкл.'):tx("🔇 Ovoz o'chiq",'🔇 Звук выкл.')}</button></div></div>`;return k>0?h.slice(0,k)+b+h.slice(k):h}}
+
 
 
 {const _vl2=vLearn;vLearn=function(){const h=_vl2();const c=`<button class="card rlcard" data-act="tab" data-v="reels"><span class="rli">▶</span><span class="tx"><b>Reels</b><small>${tx("Qisqa foydali postlar — varaqlab ko'ring","Короткие полезные посты — листайте")}</small></span>${IC.chev}</button>`;
@@ -1483,13 +1490,17 @@ const KL={ok:[["Mana bu boshqa gap!","Вот это другое дело!"],["B
  no:[["Shu bilan guvohnoma olmoqchimisan?!","И с этим ты хочешь получить права?!"],["Svetoforni ham shunday ko'rasanmi?","Ты и светофор так видишь?"],["Imtihonda shunday qilsang — avtobusda yurasan!","Так на экзамене — будешь ездить на автобусе!"],["Yana bir bor o'qi. Diqqat bilan!","Прочитай ещё раз. Внимательно!"],["Rulni men bermayman hali!","Руль я тебе пока не доверю!"]],
  q:[["Savolga diqqat!","Внимание на вопрос!"],["Shoshma, o'ylab javob ber.","Не спеши, подумай."],["Qani, ko'raylik-chi…","Ну-ка, посмотрим…"],["Bu savolda ko'pchilik adashadi.","На этом вопросе многие ошибаются."]],
  st:[["Ketma-ket 3 ta! Instruktor bo'lasanmi?","3 подряд! В инструкторы метишь?"],["Zo'r ketyapsan, to'xtama!","Отлично идёшь, не останавливайся!"]]};
+/* Konus ovozi: oldindan yozilgan mp3; bitta Audio element (iOS'da birinchi bosishdan keyin ochiladi) */
+let KA=null,KSK='';const kSnd=()=>st.get('konus_snd',1)!==0;
+function kSay(n,key){if(KSK===key)return;KSK=key;if(!kSnd()||(AVa&&!AVa.paused))return;try{KA=KA||new Audio();KA.pause();KA.src=TGAPI+'/w/img/konus/'+(LANG==='ru'?'ru':'uz')+'_'+n+'.mp3?v=1';KA.volume=1;const p=KA.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
+acts.konussnd=()=>{const v=kSnd()?0:1;st.set('konus_snd',v);if(!v&&KA)KA.pause();toast(v?tx('🔊 Konus usta ovozi yoqildi','🔊 Голос Конуса включён'):tx("🔇 Konus usta ovozi o'chirildi",'🔇 Голос Конуса выключен'));render()};
 let KLAST='';const kOn=()=>st.get('konus',1)!==0;acts.konusoff=()=>{st.set('konus',0);toast(tx("Konus usta yashirildi. Profil → sozlamalarda qaytarasiz.","Конус-мастер скрыт. Вернуть можно в профиле."));render()};acts.konuson=()=>{st.set('konus',1);render()};
-{const _q2=vQuiz;vQuiz=function(){let h=_q2();if(!kOn()||!quiz||quiz.done)return h;
+{const _q2=vQuiz;vQuiz=function(){let h=_q2();if(!kOn()||!quiz||quiz.done||quiz.mode==='real')return h;
  const rv=quiz.v!=null&&quiz.v<quiz.i,ix=rv?quiz.v:quiz.i,it=quiz.items[ix],pk=rv?quiz.picks[ix]:quiz.picked,q=it&&QI[it.id];if(!q)return h;
  let mood='q',face='idle';if(pk!=null){const ok=it.opts[pk]===q.o[0];mood=ok?'ok':'no';face=ok?'happy':(ix%2?'angry':'shock')}
  let run=0;for(let k=ix;k>=0;k--){const p2=k===ix?pk:quiz.picks[k];if(p2==null)break;if(quiz.items[k].opts[p2]===QI[quiz.items[k].id].o[0])run++;else break}
- let L=KL[mood];if(mood==='ok'&&run>=3){L=KL.st;face='smug'}const ln=L[(ix*7+run)%L.length];
- const box=`<div class="kbox k-${mood}"><div class="kbub">${esc(tx(ln[0],ln[1]))}</div>${KONUS(face)}<span class="knm">Konus usta</span><button class="kx" data-act="konusoff" aria-label="${tx('Yashirish','Скрыть')}">×</button></div>`;
+ let L=KL[mood];if(mood==='ok'&&run>=3){L=KL.st;face='smug'}const li=(ix*7+run)%L.length,ln=L[li];if(!rv&&(pk!=null||ix===0))kSay((L===KL.st?'st':mood)+li,it.id+':'+pk);
+ const box=`<div class="kbox k-${mood}"><div class="kbub">${esc(tx(ln[0],ln[1]))}</div>${KONUS(face)}<span class="knm">Konus usta</span><button class="ksn" data-act="konussnd" aria-label="${tx('Ovoz','Звук')}">${kSnd()?'🔊':'🔇'}</button><button class="kx" data-act="konusoff" aria-label="${tx('Yashirish','Скрыть')}">×</button></div>`;
  if(pk==null)return h.replace('<div class="qbody',box+'<div class="qbody');
  const k2=it.id+':'+pk,anim=KLAST!==k2;KLAST=k2;if(!anim)return h;
  return h+`<div class="kfloat k-${mood} kin"><div class="kbub">${esc(tx(ln[0],ln[1]))}</div>${KONUS(face)}</div>`}}
