@@ -6,7 +6,7 @@ OUT = os.path.join(BASE, "site", "img", "ai")
 STATE = os.path.join(BASE, "tts_state.json")
 MODELS = ["gemini-3.8-flash-tts", "gemini-3.1-flash-tts-preview", "gemini-3.8-flash-lite-tts", "gemini-2.5-flash-preview-tts"]
 U = "https://generativelanguage.googleapis.com/v1beta/models/"
-SYS = "Quyidagi matnni o'zbek tilida, tushunarli va xotirjam o'qituvchi ovozida o'qi: "
+SYS = "Quyidagi matnni o'zbek tilida mayin, iliq va do'stona ohangda, yaqin do'sting yonida shoshmasdan tushuntirayotgandek o'qi. Qattiq gapirma: "
 
 
 class Quota(RuntimeError):
@@ -96,13 +96,20 @@ def mp3(pcm):
 
 
 def name_of(k):
-    return hashlib.sha1(k.encode()).hexdigest()[:16] + ".mp3"
+    return hashlib.sha1((k + "|mayin1").encode()).hexdigest()[:16] + ".mp3"
 
 
 def save(k, text):
     p = os.path.join(OUT, name_of(k))
     if not (os.path.exists(p) and os.path.getsize(p) > 5000):
-        b = mp3(tts(SYS + text[:1600], timeout=110))
+        try:
+            b = mp3(tts(SYS + text[:1600], voice="Sulafat", timeout=80))
+        except Exception:   # TTS limiti tugasa — jonli model (sekinroq, lekin limiti keng)
+            import livelib
+            pcm, tr = livelib.say(text, livelib.MODELS[int(time.time()) % 4], keys()[int(time.time()) % len(keys())], timeout=110)
+            if livelib.ratio(text, tr) < 0.8:
+                raise RuntimeError("matn mos emas")
+            b = mp3(pcm)
         with open(p + ".tmp", "wb") as f:
             f.write(b)
         os.replace(p + ".tmp", p)

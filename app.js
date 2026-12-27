@@ -1511,7 +1511,7 @@ const KL={ok:[["Mana bu boshqa gap!","Вот это другое дело!"],["B
  st:[["Ketma-ket 3 ta! Instruktor bo'lasanmi?","3 подряд! В инструкторы метишь?"],["Zo'r ketyapsan, to'xtama!","Отлично идёшь, не останавливайся!"]]};
 /* Konus ovozi: oldindan yozilgan mp3; bitta Audio element (iOS'da birinchi bosishdan keyin ochiladi) */
 let KA=null,KSK='';const kSnd=()=>st.get('konus_snd',1)!==0;
-function kSay(n,key){if(KSK===key)return;KSK=key;if(!kSnd()||(AVa&&!AVa.paused))return;try{KA=KA||new Audio();KA.pause();KA.src=TGAPI+'/w/img/konus/'+(LANG==='ru'?'ru':'uz')+'_'+n+'.mp3?v=1';KA.volume=1;const p=KA.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
+function kSay(n,key){if(KSK===key)return;KSK=key;if(!kSnd()||(AVa&&!AVa.paused))return;try{KA=KA||new Audio();KA.pause();KA.src=TGAPI+'/w/img/konus2/'+(LANG==='ru'?'ru':'uz')+'_'+n+'.mp3?v=1';KA.volume=1;const p=KA.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
 acts.konussnd=()=>{const v=kSnd()?0:1;st.set('konus_snd',v);if(!v&&KA)KA.pause();toast(v?tx('🔊 Konus usta ovozi yoqildi','🔊 Голос Конуса включён'):tx("🔇 Konus usta ovozi o'chirildi",'🔇 Голос Конуса выключен'));render()};
 let KLAST='';const kOn=()=>st.get('konus',1)!==0;acts.konusoff=()=>{st.set('konus',0);toast(tx("Konus usta yashirildi. Profil → sozlamalarda qaytarasiz.","Конус-мастер скрыт. Вернуть можно в профиле."));render()};acts.konuson=()=>{st.set('konus',1);render()};
 {const _q2=vQuiz;vQuiz=function(){let h=_q2();if(!kOn()||!quiz||quiz.done||quiz.mode==='real')return h;
