@@ -111,9 +111,12 @@ def stamps(pcm, texts):
     body = {"contents": [{"role": "user", "parts": [{"inlineData": {"mimeType": "audio/mp3", "data": b64}}, {"text": ask}]}],
             "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}}
     last = None
-    for k in KEYS:
-        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{TXT}:generateContent", json=body,
-                          headers={"x-goog-api-key": k}, timeout=300)
+    for md, k in [(m, k) for m in ("gemini-flash-lite-latest", TXT) for k in KEYS]:
+        try:
+            r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{md}:generateContent", json=body,
+                              headers={"x-goog-api-key": k}, timeout=100)
+        except requests.RequestException as ex:
+            last = type(ex).__name__; continue
         if r.status_code == 200:
             t = "".join(x.get("text", "") for x in r.json()["candidates"][0]["content"]["parts"])
             st = [float(x) for x in json.loads(t)["starts"]]
@@ -157,12 +160,13 @@ def batch(items):
     prompt = ("Quyidagi " + str(len(texts)) + " ta qismni o'zbek tilida, tushunarli va xotirjam o'qituvchi ovozida birin-ketin o'qi. "
               "Har bir qism tugagach, keyingisini boshlashdan oldin to'liq 3 soniya jim tur. Qism raqamlari va «QISM» so'zini o'qima.\n\n")
     prompt += "\n\n".join(f"QISM {i + 1}:\n{t[:1400]}" for i, t in enumerate(texts))
-    if RETEST and os.path.exists(CACHE):
+    # tayyor audio diskda saqlanadi: bo'lish bosqichi yiqilsa, TTS limiti qayta sarflanmaydi
+    tag = hashlib.sha1("|".join(k for k, _ in items).encode()).hexdigest(); meta = CACHE + ".tag"
+    if os.path.exists(CACHE) and os.path.exists(meta) and open(meta).read() == tag:
         pcm = open(CACHE, "rb").read()
     else:
         pcm = tts(prompt)
-        if TEST:
-            open(CACHE, "wb").write(pcm)
+        open(CACHE, "wb").write(pcm); open(meta, "w").write(tag)
     tot = len(pcm) / 2 / RATE; exp = sum(len(t) for t in texts) / 14.5
     if tot < exp * 0.6:
         return False, f"audio qisqa: {round(tot)}s, kutilgan ~{round(exp)}s (matn o'tkazib yuborilgan)"
@@ -200,7 +204,7 @@ i = 0; wait = 60
 while i < len(todo):
     try:   # foydalanuvchilar so'ragan izohlar — navbat boshiga
         P = os.path.join(BASE, "gen3_prio.txt")
-        if os.path.exists(P):
+        if wait == 60 and os.path.exists(P):
             want = list(dict.fromkeys(open(P).read().split())); os.remove(P)
             rest = todo[i:]; hot = [x for x in rest if x[0] in want]
             todo[i:] = hot + [x for x in rest if x[0] not in want]

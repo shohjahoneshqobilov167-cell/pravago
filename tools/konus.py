@@ -53,8 +53,8 @@ def hear(parts, lang):
         ps += [{"text": f"Audio {i + 1}:"}, {"inlineData": {"mimeType": "audio/mp3", "data": base64.b64encode(mp3(p)).decode()}}]
     ps.append({"text": ("Har bir audioda aytilgan gapni o'zbekcha lotin yozuvida aynan yoz." if lang == "uz" else "Запиши дословно по-русски, что сказано в каждом аудио.") +
                ' JSON: {"t": ["...", ...]}'})
-    for k in KEYS:
-        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{TXT}:generateContent",
+    for md, k in [(m, k) for m in ("gemini-flash-lite-latest", TXT) for k in KEYS]:
+        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{md}:generateContent",
                           json={"contents": [{"role": "user", "parts": ps}], "generationConfig": {"temperature": 0, "responseMimeType": "application/json"}},
                           headers={"x-goog-api-key": k}, timeout=120)
         if r.status_code == 200:
