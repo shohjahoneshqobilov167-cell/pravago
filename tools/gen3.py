@@ -22,6 +22,15 @@ def key(j):
 def has_audio(m):
     return bool(m and m.get("audio") and os.path.exists(os.path.join(BASE, "site", m["audio"])))
 
+def ready(k):
+    """Foydalanuvchi bosganda jonli yaratilgan fayl ham tayyor hisoblanadi."""
+    m = MANIFEST.get(k) or {}
+    if has_audio(m):
+        return True
+    if m.get("text") and os.path.exists(os.path.join(OUT, voicelib.name_of(k))):
+        m["audio"] = "img/ai/" + voicelib.name_of(k); return True
+    return False
+
 def save():
     tmp = MAN + ".tmp"; json.dump(MANIFEST, open(tmp, "w"), ensure_ascii=False); os.replace(tmp, MAN)
 
@@ -30,22 +39,8 @@ def mp3(pcm):
     e = lameenc.Encoder(); e.set_bit_rate(40); e.set_in_sample_rate(RATE); e.set_channels(1); e.set_quality(5)
     return bytes(e.encode(pcm) + e.flush())
 
-KI = [0]
-def tts(text):
-    body = {"contents": [{"role": "user", "parts": [{"text": text}]}],
-            "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": "Kore"}}}}}
-    last = None
-    for _ in range(len(KEYS)):
-        k = KEYS[KI[0] % len(KEYS)]
-        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{TTS}:generateContent", json=body,
-                          headers={"x-goog-api-key": k}, timeout=900)
-        if r.status_code == 200:
-            return base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-        last = f"{r.status_code} {r.text[:150]}"
-        if r.status_code == 429:
-            KI[0] += 1; continue
-        break
-    raise RuntimeError(last)
+import voicelib
+tts = lambda text: voicelib.tts(text, timeout=600)
 
 def frames(pcm, win=0.05):
     a = array.array("h"); a.frombytes(pcm[:len(pcm) // 2 * 2]); w = int(RATE * win); out = []
@@ -197,7 +192,7 @@ def single(k):
     name = hashlib.sha1(k.encode()).hexdigest()[:16] + ".mp3"
     open(os.path.join(OUT, name), "wb").write(mp3(pcm)); MANIFEST[k]["audio"] = "img/ai/" + name; save()
 
-todo = [(key(j), j) for j in JOBS if (MANIFEST.get(key(j)) or {}).get("text") and not has_audio(MANIFEST.get(key(j)))]
+todo = [(key(j), j) for j in JOBS if (MANIFEST.get(key(j)) or {}).get("text") and not ready(key(j))]
 todo.sort(key=lambda x: 0 if x[1]["kind"] != "sign" else 1)   # avval chorraha savollari
 print("NAVBAT", len(todo), "ta; guruh", N, flush=True)
 i = 0; wait = 60
@@ -210,6 +205,10 @@ while i < len(todo):
             todo[i:] = hot + [x for x in rest if x[0] not in want]
     except OSError:
         pass
+    if wait == 60:
+        todo[i:] = [x for x in todo[i:] if not ready(x[0])]
+    if i >= len(todo):
+        break
     g = todo[i:i + N]; t0 = time.time()
     try:
         ok, msg = batch(g)
@@ -224,5 +223,5 @@ while i < len(todo):
         e = str(ex); print(f"{i + 1}/{len(todo)} XATO {e[:160]}", flush=True)
         if TEST:
             break
-        time.sleep(3600 if "429" in e else wait); wait = min(wait * 2, 3600)
+        time.sleep(1800 if "429" in e else wait); wait = min(wait * 2, 3600)
 print("TUGADI", sum(1 for v in MANIFEST.values() if has_audio(v)), flush=True)

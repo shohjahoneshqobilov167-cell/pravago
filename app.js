@@ -1181,16 +1181,25 @@ const fmtT=s=>{s=Math.max(0,Math.round(s||0));return Math.floor(s/60)+':'+String
 function aplayer(key,req,label){AV[key]=AV[key]||{req};AV[key].req=req;const a=AV[key],r=rng(hash(key));
  const bars=Array.from({length:34},(_,i)=>`<i style="height:${Math.round(25+r()*75)}%"></i>`).join('');
  const st=a.loading?'<span class="apsp"></span>':(AVk===key&&AVa&&!AVa.paused?IPAUSE:IPLAY);
- return `<div class="aplay ${a.loading?'ld':''}" data-k="${key}"><button class="apb" data-act="apl" data-v="${key}" aria-label="AI ovozli izoh">${st}</button><div class="apw" data-k="${key}">${bars}</div><span class="apt" data-k="${key}">${a.loading?'AI tayyorlamoqda…':a.dur?fmtT(a.dur):label||'AI izoh'}</span><button class="apx" data-act="aptx" data-v="${key}" aria-label="Matnini ko'rish">?</button></div>${a.open&&a.text?`<div class="aptxt">${mdx(a.text)}${AIWARN}</div>`:a.open&&a.err?`<div class="aptxt err">${esc(a.err)}</div>`:''}`}
+ return `<div class="aplay ${a.loading?'ld':''}" data-k="${key}"><button class="apb" data-act="apl" data-v="${key}" aria-label="AI ovozli izoh">${st}</button><div class="apw" data-k="${key}">${bars}</div><span class="apt" data-k="${key}">${a.loading?tx('Ovoz tayyorlanmoqda…','Готовлю озвучку…'):a.dur?fmtT(a.dur):label||'AI izoh'}</span><button class="apx" data-act="aptx" data-v="${key}" aria-label="Matnini ko'rish">?</button></div>${a.open&&a.text?`<div class="aptxt">${mdx(a.text)}${AIWARN}</div>`:a.open&&a.err?`<div class="aptxt err">${esc(a.err)}</div>`:''}`}
 function apSync(){const k=AVk;if(!k||!AVa)return;const p=AVa.duration?AVa.currentTime/AVa.duration:0;document.querySelectorAll(`.apw[data-k="${k}"]`).forEach(w=>{const b=w.children,n=Math.round(p*b.length);for(let i=0;i<b.length;i++)b[i].classList.toggle('on',i<n)});
  document.querySelectorAll(`.apt[data-k="${k}"]`).forEach(t=>t.textContent=fmtT(AVa.currentTime)+' / '+fmtT(AVa.duration))}
-async function apPlay(key){const a=AV[key];if(!a)return;
- if(AVk===key&&AVa){if(AVa.paused){AVa.play()}else{AVa.pause()}render();return}
- if(AVa){AVa.pause();AVa=null}
- if(!a.audio&&!a.text){a.loading=1;render();try{const r=await fetch(TGAPI+'/api/ai/voice',{method:'POST',headers:{...authH(),'Content-Type':'application/json'},body:JSON.stringify(a.req)});const j=await r.json().catch(()=>({}));if(!r.ok||j.pending)throw new Error(j.error||'Xato '+r.status);a.text=j.text;a.audio=j.audio;a.err=''}catch(e){a.err=e.message;a.open=1;toast(e.message||"AI bilan bog'lanib bo'lmadi")}a.loading=0;render()}
- if(!a.audio){if(a.text){a.open=1;render();toast("Ovoz tez orada qo'shiladi — hozircha matnini o'qing")}return}
- AVk=key;AVa=new Audio(TGAPI+'/w/'+a.audio);AVa.addEventListener('timeupdate',apSync);AVa.addEventListener('loadedmetadata',()=>{a.dur=AVa.duration;apSync()});AVa.addEventListener('ended',()=>{render()});AVa.addEventListener('pause',()=>render());AVa.addEventListener('play',()=>render());
- try{await AVa.play()}catch(e){toast("Ovozni ijro etib bo'lmadi")}}
+/* bitta Audio element: telefonda birinchi bosish paytida ochiladi, ovoz keyinroq tayyor bo'lsa ham ijro etadi */
+const APE=new Audio();const SIL='data:audio/wav;base64,UklGRigAAABXQVZFZm10IBAAAAABAAEAQB8AAIA+AAACABAAZGF0YQQAAAAAAAAA';
+APE.addEventListener('timeupdate',()=>AVk&&apSync());APE.addEventListener('loadedmetadata',()=>{if(AVk&&AV[AVk]){AV[AVk].dur=APE.duration;apSync()}});['ended','pause','play'].forEach(e=>APE.addEventListener(e,()=>{if(AVk)render()}));
+async function apStart(key){const a=AV[key];AVa=APE;AVk=key;if(KA)KA.pause();APE.src=TGAPI+'/w/'+a.audio;try{await APE.play()}catch(e){render();toast(tx("Ovoz tayyor — ▶ ni bosing","Готово — нажмите ▶"))}}
+async function apPlay(key){const a=AV[key];if(!a||a.loading)return;
+ if(AVk===key&&AVa&&a.audio){if(AVa.paused){AVa.play().catch(()=>{})}else{AVa.pause()}render();return}
+ AVk=null;APE.pause();
+ if(a.audio)return apStart(key);
+ try{APE.src=SIL;APE.play().catch(()=>{})}catch(e){}
+ a.loading=1;render();const H={...authH(),'Content-Type':'application/json'};
+ try{const r=await fetch(TGAPI+'/api/ai/voice',{method:'POST',headers:H,body:JSON.stringify({...a.req,live:1,async:1})});let j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.error||'Xato '+r.status);
+  if(j.job){const id=j.job;j=null;for(let i=0;i<90&&!j;i++){await new Promise(z=>setTimeout(z,1300));let q,k;try{q=await fetch(TGAPI+'/api/ai/job?id='+id,{headers:authH()});k=await q.json()}catch(e){continue}if(k.pending&&!k.error)continue;if(!q.ok||k.error)throw new Error(k.error||'Xato '+q.status);j=k}if(!j)throw new Error(tx("Ovoz tayyorlash cho'zilib ketdi. Qayta bosing.","Озвучка затянулась. Нажмите ещё раз."))}
+  a.text=j.text;a.audio=j.audio;a.err=''}catch(e){a.err=e.message;a.open=1;toast(e.message||"AI bilan bog'lanib bo'lmadi")}
+ a.loading=0;render();
+ if(a.audio){if(document.querySelector(`.aplay[data-k="${key}"]`))apStart(key);return}
+ if(a.text){a.open=1;render();toast(tx("Bugungi ovoz limiti tugadi — matnini o'qing","Лимит озвучки на сегодня исчерпан — читайте текст"))}}
 const qImgPath=q=>{const m=(q.img||'').match(/src="(img\/(?:q|cq)\/[^"]+)"/);return m?m[1]:''};
 const qPlayer=q=>aplayer('q_'+q.id,{kind:'q',id:q.id,q:q.q,o:q.o,ok:q.o[0],img:qImgPath(q),cross:isCross(q)?1:0},isCross(q)?'Chorraha izohi':'Savol izohi');
 const sPlayer=s=>aplayer('s_'+s.f,{kind:'sign',id:s.f,name:s.n,code:s.code,cat:s.c,m:s.m||''},'Belgi izohi');

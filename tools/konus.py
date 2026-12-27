@@ -13,13 +13,7 @@ def say(lines, lang):
     gap = " Har bir gapdan keyin 2 soniya to'liq jim tur. Raqamlarni aytma.\n\n" if lang == "uz" else " После каждой фразы полная тишина 2 секунды. Номера не произноси.\n\n"
     body = {"contents": [{"role": "user", "parts": [{"text": mood + gap + "\n\n".join(lines)}]}],
             "generationConfig": {"responseModalities": ["AUDIO"], "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": VOICE}}}}}
-    last = None
-    for k in KEYS:
-        r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{TTS}:generateContent", json=body, headers={"x-goog-api-key": k}, timeout=180)
-        if r.status_code == 200:
-            return base64.b64decode(r.json()["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
-        last = f"{r.status_code} {r.text[:100]}"
-    raise RuntimeError(last)
+    return voicelib.pcm_of(voicelib.generate(body, 180))
 
 def trim(p):
     en, w = frames(p, 0.02); m = max(en) if en else 0
