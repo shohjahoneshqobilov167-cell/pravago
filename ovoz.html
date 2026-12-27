@@ -1,7 +1,0 @@
-<!DOCTYPE html><html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Ovoz tanlash</title>
-<style>body{margin:0;background:#0b1230;color:#fbf5ea;font:18px/1.45 system-ui,sans-serif}main{max-width:560px;margin:auto;padding:24px 16px 48px}h1{font-size:26px;margin:0 0 6px}p{margin:0 0 18px;color:#b9c2dc}
-.r{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:center;padding:12px 0;border-top:1px solid #26315c}.n{font-size:28px;font-weight:800;color:#f5a03a;text-align:center}audio{width:100%;height:44px;display:block}audio+audio{margin-top:8px}</style></head>
-<body><main><h1>Qaysi ovoz yoqdi?</h1><p>Har raqamda ikkita yozuv: chorraha va yo'l belgisi. Eshitib, chatga raqamini yozing.</p><div id="l"></div></main>
-<script>const V=['38_Charon','31_Charon','38_Orus','31_Orus','38_Iapetus','31_Iapetus','38_Algieba','31_Algieba'],B='https://00001111.pythonanywhere.com/w/img/vox/';
-l.innerHTML=V.map((v,i)=>`<div class="r"><div class="n">${i+1}</div><div>${[0,1].map(n=>`<audio controls preload="none" src="${B+v}_${n}.mp3"></audio>`).join('')}</div></div>`).join('');
-document.addEventListener('play',e=>document.querySelectorAll('audio').forEach(a=>a!==e.target&&a.pause()),true)</script></body></html>

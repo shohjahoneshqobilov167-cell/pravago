@@ -1524,14 +1524,14 @@ const KL={ok:[["Mana bu boshqa gap!","Вот это другое дело!"],["B
  st:[["Ketma-ket 3 ta! Instruktor bo'lasanmi?","3 подряд! В инструкторы метишь?"],["Zo'r ketyapsan, to'xtama!","Отлично идёшь, не останавливайся!"]]};
 /* Konus ovozi: oldindan yozilgan mp3; bitta Audio element (iOS'da birinchi bosishdan keyin ochiladi) */
 let KA=null,KSK='';const kSnd=()=>st.get('konus_snd',1)!==0;
-function kSay(n,key){if(KSK===key)return;KSK=key;if(!kSnd()||(AVa&&!AVa.paused))return;try{KA=KA||new Audio();KA.pause();KA.src=TGAPI+'/w/img/konus2/'+(LANG==='ru'?'ru':'uz')+'_'+n+'.mp3?v=1';KA.volume=1;const p=KA.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
+function kSay(n,key){if(KSK===key)return;KSK=key;if(!kSnd()||(AVa&&!AVa.paused))return;try{KA=KA||new Audio();KA.pause();KA.src=TGAPI+'/w/img/konus2/'+(LANG==='ru'?'ru':'uz')+'_'+n+'.mp3?v=1';KA.volume=.75;const p=KA.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
 acts.konussnd=()=>{const v=kSnd()?0:1;st.set('konus_snd',v);if(!v&&KA)KA.pause();toast(v?tx('🔊 Konus usta ovozi yoqildi','🔊 Голос Конуса включён'):tx("🔇 Konus usta ovozi o'chirildi",'🔇 Голос Конуса выключен'));render()};
 let KLAST='';const kOn=()=>st.get('konus',1)!==0;acts.konusoff=()=>{st.set('konus',0);toast(tx("Konus usta yashirildi. Profil → sozlamalarda qaytarasiz.","Конус-мастер скрыт. Вернуть можно в профиле."));render()};acts.konuson=()=>{st.set('konus',1);render()};
 {const _q2=vQuiz;vQuiz=function(){let h=_q2();if(!kOn()||!quiz||quiz.done||quiz.mode==='real')return h;
  const rv=quiz.v!=null&&quiz.v<quiz.i,ix=rv?quiz.v:quiz.i,it=quiz.items[ix],pk=rv?quiz.picks[ix]:quiz.picked,q=it&&QI[it.id];if(!q)return h;
  let mood='q',face='idle';if(pk!=null){const ok=it.opts[pk]===q.o[0];mood=ok?'ok':'no';face=ok?'happy':(ix%2?'angry':'shock')}
  let run=0;for(let k=ix;k>=0;k--){const p2=k===ix?pk:quiz.picks[k];if(p2==null)break;if(quiz.items[k].opts[p2]===QI[quiz.items[k].id].o[0])run++;else break}
- let L=KL[mood];if(mood==='ok'&&run>=3){L=KL.st;face='smug'}const li=(ix*7+run)%L.length,ln=L[li];if(!rv&&(pk!=null||ix===0))kSay((L===KL.st?'st':mood)+li,it.id+':'+pk);
+ let L=KL[mood];if(mood==='ok'&&run>=3){L=KL.st;face='smug'}const li=(ix*7+run)%L.length,ln=L[li];if(!rv&&(pk!=null||(ix===0&&!h.includes('class="aplay'))))kSay((L===KL.st?'st':mood)+li,it.id+':'+pk);
  const box=`<div class="kbox k-${mood}"><div class="kbub">${esc(tx(ln[0],ln[1]))}</div>${KONUS(face)}<span class="knm">Konus usta</span><button class="ksn" data-act="konussnd" aria-label="${tx('Ovoz','Звук')}">${kSnd()?'🔊':'🔇'}</button><button class="kx" data-act="konusoff" aria-label="${tx('Yashirish','Скрыть')}">×</button></div>`;
  if(pk==null)return h.replace('<div class="qbody',box+'<div class="qbody');
  const k2=it.id+':'+pk,anim=KLAST!==k2;KLAST=k2;if(!anim)return h;
