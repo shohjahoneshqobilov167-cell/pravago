@@ -1433,6 +1433,30 @@ vPaywall=function(){const s=cvStats();return `<div class="grab"></div><h2 style=
  <div class="cvbar"><i style="width:${Math.max(2,pct)}%"></i></div><small>${t2}</small></button>`;
  const W='<div class="wrap hm hm2">',i=h.indexOf(W);return i>=0?h.slice(0,i+W.length)+b+h.slice(i+W.length):b+h}}
 acts.nudge=()=>openSheet(vNudge);
+/* v78: maskot «Konus usta» — javobga qarab yuz ifodasi, gap va fon rangi o'zgaradi */
+const KONUS=(f)=>{const eyes={idle:'<circle cx="38" cy="60" r="4"/><circle cx="62" cy="60" r="4"/>',happy:'<path d="M32 60q6-7 12 0M56 60q6-7 12 0" stroke="#0B132B" stroke-width="4" fill="none" stroke-linecap="round"/>',
+ angry:'<path d="M30 52l14 6M70 52l-14 6" stroke="#0B132B" stroke-width="4" stroke-linecap="round"/><circle cx="38" cy="62" r="4"/><circle cx="62" cy="62" r="4"/>',
+ shock:'<circle cx="38" cy="60" r="5.5"/><circle cx="62" cy="60" r="5.5"/>',smug:'<path d="M31 59h13M56 59h13" stroke="#0B132B" stroke-width="4" stroke-linecap="round"/>'}[f]||'';
+ const mouth={idle:'<path d="M42 74q8 5 16 0" stroke="#0B132B" stroke-width="3.5" fill="none" stroke-linecap="round"/>',happy:'<path d="M38 70q12 14 24 0z" fill="#0B132B"/>',
+ angry:'<path d="M40 79q10-8 20 0" stroke="#0B132B" stroke-width="4" fill="none" stroke-linecap="round"/>',shock:'<ellipse cx="50" cy="77" rx="6" ry="7" fill="#0B132B"/>',smug:'<path d="M42 75q10 4 17-3" stroke="#0B132B" stroke-width="3.5" fill="none" stroke-linecap="round"/>'}[f]||'';
+ return `<svg class="kn kn-${f}" viewBox="0 0 100 110" aria-hidden="true"><defs><linearGradient id="kng" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#FF8A3D"/><stop offset="1" stop-color="#E5531A"/></linearGradient></defs>
+ <path d="M44 6h12l30 84H14z" fill="url(#kng)"/><path d="M36 30h28l5 14H31z" fill="#F7F1E8"/><path d="M26 62h48l4 11H22z" fill="#F7F1E8" opacity=".0"/>
+ <rect x="6" y="88" width="88" height="14" rx="5" fill="#C9410F"/><g fill="#0B132B">${eyes}</g>${mouth}</svg>`};
+const KL={ok:[["Mana bu boshqa gap!","Вот это другое дело!"],["Barakalla, usta!","Молодец, мастер!"],["Ha, aynan shunday!","Да, именно так!"],["Imtihonchi ham qoyil qoladi.","Экзаменатор оценит."],["Ko'rdingmi? O'qisang bo'ladi!","Видишь? Можешь, когда учишь!"]],
+ no:[["Shu bilan guvohnoma olmoqchimisan?!","И с этим ты хочешь получить права?!"],["Svetoforni ham shunday ko'rasanmi?","Ты и светофор так видишь?"],["Imtihonda shunday qilsang — avtobusda yurasan!","Так на экзамене — будешь ездить на автобусе!"],["Yana bir bor o'qi. Diqqat bilan!","Прочитай ещё раз. Внимательно!"],["Rulni men bermayman hali!","Руль я тебе пока не доверю!"]],
+ q:[["Savolga diqqat!","Внимание на вопрос!"],["Shoshma, o'ylab javob ber.","Не спеши, подумай."],["Qani, ko'raylik-chi…","Ну-ка, посмотрим…"],["Bu savolda ko'pchilik adashadi.","На этом вопросе многие ошибаются."]],
+ st:[["Ketma-ket 3 ta! Instruktor bo'lasanmi?","3 подряд! В инструкторы метишь?"],["Zo'r ketyapsan, to'xtama!","Отлично идёшь, не останавливайся!"]]};
+let KLAST='';const kOn=()=>st.get('konus',1)!==0;acts.konusoff=()=>{st.set('konus',0);toast(tx("Konus usta yashirildi. Profil → sozlamalarda qaytarasiz.","Конус-мастер скрыт. Вернуть можно в профиле."));render()};acts.konuson=()=>{st.set('konus',1);render()};
+{const _q2=vQuiz;vQuiz=function(){let h=_q2();if(!kOn()||!quiz||quiz.done)return h;
+ const rv=quiz.v!=null&&quiz.v<quiz.i,ix=rv?quiz.v:quiz.i,it=quiz.items[ix],pk=rv?quiz.picks[ix]:quiz.picked,q=it&&QI[it.id];if(!q)return h;
+ let mood='q',face='idle';if(pk!=null){const ok=it.opts[pk]===q.o[0];mood=ok?'ok':'no';face=ok?'happy':(ix%2?'angry':'shock')}
+ let run=0;for(let k=ix;k>=0;k--){const p2=k===ix?pk:quiz.picks[k];if(p2==null)break;if(quiz.items[k].opts[p2]===QI[quiz.items[k].id].o[0])run++;else break}
+ let L=KL[mood];if(mood==='ok'&&run>=3){L=KL.st;face='smug'}const ln=L[(ix*7+run)%L.length];
+ const box=`<div class="kbox k-${mood}"><div class="kbub">${esc(tx(ln[0],ln[1]))}</div>${KONUS(face)}<span class="knm">Konus usta</span><button class="kx" data-act="konusoff" aria-label="${tx('Yashirish','Скрыть')}">×</button></div>`;
+ if(pk==null)return h.replace('<div class="qbody',box+'<div class="qbody');
+ const k2=it.id+':'+pk,anim=KLAST!==k2;KLAST=k2;if(!anim)return h;
+ return h+`<div class="kfloat k-${mood} kin"><div class="kbub">${esc(tx(ln[0],ln[1]))}</div>${KONUS(face)}</div>`}}
+
 /* v76: AI yordamchi — yuqori paneldagi ixcham tugma */
 {const _rr=render;render=function(){_rr();try{const tb=document.querySelector('.tbar');if(!tb||tb.querySelector('#aitop'))return;
  const ref=[...tb.querySelectorAll('button,a')].find(b=>b.querySelector('svg')&&b.getBoundingClientRect().left>innerWidth*0.4&&!b.classList.contains('tbrand'));
@@ -1557,7 +1581,7 @@ const passLine=pp=>pp<50?tx(`Agar imtihon bugun bo'lsa, o'tish ehtimolingiz <b>~
  h=h.replace('<div class="qbody',chip+'<div class="qbody');
  const rv=quiz.v!=null&&quiz.v<quiz.i,ix=rv?quiz.v:quiz.i,it=quiz.items[ix],pk=rv?quiz.picks[ix]:quiz.picked,q=it&&QI[it.id];
  if(q&&pk!=null&&it.opts[pk]!==q.o[0]&&!quiz._cvw){quiz._cvw=ix}
- if(quiz._cvw===ix){const k=h.lastIndexOf('</div>');if(k>0)h=h.slice(0,k)+`<button class="card cvw" data-act="nudge"><b>${tx('Bu xato saqlandi','Эта ошибка сохранена')}</b><small>${tx(`Imtihonda shunga o'xshash savol tushsa, yana adashish mumkin. PRO'da barcha xatolaringizni alohida qayta yechib, yopib qo'yasiz.`,`Если на экзамене попадётся похожий вопрос, можно ошибиться снова. В PRO вы отдельно прорешаете все ошибки и закроете их.`)}</small><span>PRO →</span></button>`+h.slice(k)}
+ if(quiz._cvw===ix){const k=h.indexOf('<div class="next');if(k>0)h=h.slice(0,k)+`<button class="card cvw" data-act="nudge"><b>${tx('Bu xato saqlandi','Эта ошибка сохранена')}</b><small>${tx(`Imtihonda shunga o'xshash savol tushsa, yana adashish mumkin. PRO'da barcha xatolaringizni alohida qayta yechib, yopib qo'yasiz.`,`Если на экзамене попадётся похожий вопрос, можно ошибиться снова. В PRO вы отдельно прорешаете все ошибки и закроете их.`)}</small><span>PRO →</span></button>`+h.slice(k)}
  return h}}
 {const _r=vResult;vResult=function(){let h=_r();if(isPro())return h;const pp=passP();const s=cvStats();
  const box=`<div class="card cvr"><h3>${tx('Imtihonga qanchalik tayyorsiz?','Насколько вы готовы к экзамену?')}</h3>${pp!=null?`<div class="cvbig">~${pp}%</div><p>${passLine(pp)}</p>`:''}<p class="mut">${tx(`${s.tot} ta savoldan ${s.seen} tasini ko'rdingiz.`,`Вы видели ${s.seen} из ${s.tot} вопросов.`)}${s.wr?tx(` ${s.wr} ta xato hali yopilmagan.`,` ${s.wr} ошибок ещё не закрыто.`):''}</p><button class="btn acc full" data-act="nudge">${tx('PRO bilan tayyorlanishni tezlashtirish','Ускорить подготовку с PRO')}</button></div>`;
